@@ -1,75 +1,507 @@
 [
     {
+        "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
+        "source": "RAND Corporation",
+        "title": "Behavioral Threat Assessment and Management at Institutions of Higher Education",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Researchers conducted a mixed-methods study to examine how institutions of higher education structure and operate their behavioral threat assessment and management programs, what challenges they face, and where additional support is needed.",
+        "url": "https://www.rand.org/pubs/research_reports/RRA4391-1.html"
+    },
+    {
+        "id": "https://www.rand.org/pubs/research_reports/RRA5324-1.html",
+        "source": "RAND Corporation",
+        "title": "Evaluation of Yolo County Connections to CARE",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "This report presents findings from an evaluation of a Yolo County, California, effort to expand services for adults with a history of substance use and recent justice system involvement, with an emphasis on individuals experiencing homelessness.",
+        "url": "https://www.rand.org/pubs/research_reports/RRA5324-1.html"
+    },
+    {
+        "id": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
+        "source": "Council on Foreign Relations",
+        "title": "What the NSA’s Post-Quantum Encryption Warning Really Means",
+        "publicationDate": "2026-12-03",
+        "category": "Article",
+        "summary": "U.S. government and tech company warnings have raised further, urgent questions about the security of the cryptographic systems underpinning much of modern life. CFR’s Adam Segal gives his take on what to make of the announcements.",
+        "url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means"
+    },
+    {
+        "id": "https://www.cfr.org/articles/the-next-chip-race-why-america-must-look-beyond-silicon",
+        "source": "Council on Foreign Relations",
+        "title": "The Next Chip Race: Why America Must Look Beyond Silicon",
+        "publicationDate": "2026-12-03",
+        "category": "Foreign Policy",
+        "summary": "Silicon’s physical limitations and China’s growing influence over alternative semiconductor technologies threaten U.S. technological leadership. Washington should prioritize research, domestic manufacturing, and commercialization of emerging semiconductor materials to strengthen national security and maintain America’s competitive edge.",
+        "url": "https://www.cfr.org/articles/the-next-chip-race-why-america-must-look-beyond-silicon"
+    },
+    {
+        "id": "https://www.cfr.org/articles/is-ai-breaking-the-internet",
+        "source": "Council on Foreign Relations",
+        "title": "Is AI Breaking the Internet?",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Artificial intelligence may be uncovering software vulnerabilities faster than governments and companies can patch them.",
+        "url": "https://www.cfr.org/articles/is-ai-breaking-the-internet"
+    },
+    {
+        "id": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war",
+        "source": "Council on Foreign Relations",
+        "title": "How Congress Can Use the Funding Deadline to Constrain the Iran War",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Voters made the Iran war a central issue in November, and the December 11 funding deadline is Congress’s first chance to respond. A carefully drafted funding limit would let Democrats act on that verdict without compromising the defense of U.S. forces and allies.",
+        "url": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war"
+    },
+    {
+        "id": "https://www.heritage.org/american-history/commentary/propublicas-smithsonian-expose-good-news-americans",
+        "source": "Heritage Foundation",
+        "title": "ProPublica’s Smithsonian “Expose” Is Good News for Americans",
+        "publicationDate": "2026-12-03",
+        "category": "Economy",
+        "summary": "Hold the presses! There is a conscientious public servant in Washington who works so hard for his bosses and the taxpayers that he takes his work home and even labors on it while riding the Metro. This should be the norm, of course. But it’s not, for the simple reason that bureaucrats aren’t known for their commitment to mission. “Good enough for government work” is an expression for a reason. When I came to work...",
+        "url": "https://www.heritage.org/american-history/commentary/propublicas-smithsonian-expose-good-news-americans"
+    },
+    {
+        "id": "https://www.heritage.org/american-history/commentary/the-theology-thanksgiving",
+        "source": "Heritage Foundation",
+        "title": "The Theology of Thanksgiving",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "An extended family crowds around a well-appointed table spread with a spotless and sharply creased white cloth. Sunlight, diffused by sheer white curtains, brightens every corner. The grandparents, in suit and tie and dress and apron, preside over the gathering; the grandmother lowers a large roasted turkey to the table; the carving knife waits close by the grandfather’s weathered hands. The guests all beam with...",
+        "url": "https://www.heritage.org/american-history/commentary/the-theology-thanksgiving"
+    },
+    {
+        "id": "https://www.heritage.org/energy/commentary/the-energy-anchor-around-manufacturings-neck",
+        "source": "Heritage Foundation",
+        "title": "The Energy Anchor Around Manufacturing’s Neck",
+        "publicationDate": "2026-12-03",
+        "category": "Economy",
+        "summary": "The manufacturing sector has been on a tear this year, adding jobs for the first time since the economy was reopening after the COVID lockdowns. Yet despite soaring orders for factory products and a surge in investment, higher energy prices are beginning to derail this recovery. If the situation isn’t resolved soon, the boom could turn into a bust. For context, the manufacturing sector went through a considerable...",
+        "url": "https://www.heritage.org/energy/commentary/the-energy-anchor-around-manufacturings-neck"
+    },
+    {
+        "id": "https://www.hudson.org/foreign-policy/architecture-discontent-walter-russell-mead-bill-drexel",
+        "source": "Hudson Institute",
+        "title": "The Architecture of Discontent",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "The Architecture of Discontent bbert@hudson.org Thu, 12/03/2026 - 13:42 SVG Podcast Dec 2, 2026 Hudson Institute The Architecture of Discontent Walter Russell Mead Ravenel B. Curry III Distinguished Fellow in Strategy and Statesmanship Bill Drexel Senior Fellow Walter Russell Mead & Bill Drexel Podcast Caption (What Really Matters logo) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to...",
+        "url": "https://www.hudson.org/foreign-policy/architecture-discontent-walter-russell-mead-bill-drexel"
+    },
+    {
+        "id": "https://www.hudson.org/national-security-defense/european-security-risks-war-escalation-mary-kissel",
+        "source": "Hudson Institute",
+        "title": "European Security Risks and War Escalation",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "European Security Risks and War Escalation bbert@hudson.org Thu, 12/03/2026 - 13:08 SVG Podcast Dec 2, 2026 John Batchelor Show European Security Risks and War Escalation Mary Kissel Senior Fellow (Nonresident) Mary Kissel Podcast Caption US Secretary of State Marco Rubio speaks to the press during the G7 foreign ministers summit in Paris on November 10, 2026. (Getty Images) Toggle Table of Contents Contents...",
+        "url": "https://www.hudson.org/national-security-defense/european-security-risks-war-escalation-mary-kissel"
+    },
+    {
+        "id": "https://www.hudson.org/technology/chinese-corruption-government-control-companies-mary-kissel",
+        "source": "Hudson Institute",
+        "title": "Chinese Corruption and Government Control of Companies",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Chinese Corruption and Government Control of Companies bbert@hudson.org Thu, 12/03/2026 - 12:58 SVG Podcast Dec 2, 2026 John Batchelor Show Chinese Corruption and Government Control of Companies Mary Kissel Senior Fellow (Nonresident) Mary Kissel Podcast Caption Chinese President Xi Jinping addresses a gathering at the Great Hall of the People in Beijing, China, on November 12, 2026. (Getty Images) Toggle Table of...",
+        "url": "https://www.hudson.org/technology/chinese-corruption-government-control-companies-mary-kissel"
+    },
+    {
+        "id": "https://www.hudson.org/technology/nvidia-just-cant-plead-ignorance-mary-kissel",
+        "source": "Hudson Institute",
+        "title": "Nvidia “Just Can’t Plead Ignorance”",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Nvidia “Just Can’t Plead Ignorance” bbert@hudson.org Thu, 12/03/2026 - 12:51 SVG In the Media Dec 2, 2026 CBS Nvidia “Just Can’t Plead Ignorance” Mary Kissel Senior Fellow (Nonresident) Mary Kissel In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to LinkedIn LinkedIn Share to E-mail E-mail Print Print Mary Kissel joins...",
+        "url": "https://www.hudson.org/technology/nvidia-just-cant-plead-ignorance-mary-kissel"
+    },
+    {
+        "id": "https://www.hudson.org/foreign-policy/prime-minister-netanyahu-close-losing-power-ludovic-hood",
+        "source": "Hudson Institute",
+        "title": "Prime Minister Netanyahu Close to Losing Power",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Prime Minister Netanyahu Close to Losing Power bbert@hudson.org Thu, 12/03/2026 - 12:43 SVG Podcast Dec 3, 2026 Fox News Radio Prime Minister Netanyahu Close to Losing Power Ludovic Hood Senior Fellow, Center for Peace and Security in the Middle East Ludovic Hood Podcast Caption Yashar Party leader Gadi Eisenkot speaks during a party meeting in the Knesset in Jerusalem on November 30, 2026. (Getty Images) Toggle...",
+        "url": "https://www.hudson.org/foreign-policy/prime-minister-netanyahu-close-losing-power-ludovic-hood"
+    },
+    {
+        "id": "https://cms.hoover.org/research/fourth-circuit-returns-chatrie-time-focused-warrant",
+        "source": "Hoover Institution",
+        "title": "The Fourth Circuit Returns To Chatrie—This Time Focused On The Warrant",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Possibly setting up Chatrie II?",
+        "url": "https://cms.hoover.org/research/fourth-circuit-returns-chatrie-time-focused-warrant"
+    },
+    {
+        "id": "https://cms.hoover.org/research/trumps-foreign-policy-one",
+        "source": "Hoover Institution",
+        "title": "Trump’s Foreign Policy Of One",
+        "publicationDate": "2026-12-03",
+        "category": "Foreign Policy",
+        "summary": "The Nvidia saga is the latest example of the president putting personal relationships over national security.",
+        "url": "https://cms.hoover.org/research/trumps-foreign-policy-one"
+    },
+    {
+        "id": "https://cms.hoover.org/research/ai-macroeconomics",
+        "source": "Hoover Institution",
+        "title": "AI Macroeconomics",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Jason Furman wrote a superb 5 part essay on AI macroeconomics. By “macroeconomics” I mean questions like, “Will an AI bust provoke a recession?” That’s separate from AI growth and microeconomics with questions like, “will productivity skyrocket”, “Will robots take all the jobs?” and so on. Here are some of the points I found most salient, with background.",
+        "url": "https://cms.hoover.org/research/ai-macroeconomics"
+    },
+    {
+        "id": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/",
+        "source": "European Council on Foreign Relations",
+        "title": "Two years on: How Europeans can help Syria’s transition hold",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Syria has made significant progress in the two years since Assad’s fall, but economic hardship, centralised power and Israeli military action are feeding ongoing challenges",
+        "url": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/"
+    },
+    {
+        "id": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/",
+        "source": "European Council on Foreign Relations",
+        "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
+        "publicationDate": "2026-12-03",
+        "category": "Foreign Policy",
+        "summary": "An American-led consortium is buying Lukoil’s foreign assets—and the buyers make for an intriguing bunch. Europe can still intervene before the sale closes",
+        "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+        "source": "NPR Politics",
+        "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "source": "NPR Politics",
+        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+        "source": "NPR Politics",
+        "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+        "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+        "source": "NPR Politics",
+        "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+        "source": "NPR Politics",
+        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
+        "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "President Donald Trump on Thursday signed a bill to speed up the federal approval process for energy and infrastructure projects and ensure that new artificial intelligence data centers will not increase electricity bills for consumers, lauding bipartisan support for the measure and framing it as a way to help the U.S. compete with China.",
+        "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+        "publicationDate": "2026-12-03",
+        "category": "jensen huang",
+        "summary": "Nvidia CEO Jensen Huang said he believes \"computers are being smuggled with our chips in it.\"",
+        "url": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6258182-thompson-accuses-mullin-lying-congress/",
+        "source": "The Hill",
+        "title": "Mullin accused of lying about removing ICE agents with inadequate training",
+        "publicationDate": "2026-12-03",
+        "category": "Administration",
+        "summary": "Rep. Bennie Thompson (D-Miss.), the top Democrat on the House Homeland Security Committee, accused Homeland Security Secretary Markwayne Mullin of lying to Congress about the extent immigration agents have been retrained after cuts to their education program. The accusation comes on the heels of a report from the Department of Homeland Security’s (DHS) Office of...",
+        "url": "https://thehill.com/homenews/administration/6258182-thompson-accuses-mullin-lying-congress/"
+    },
+    {
+        "id": "https://thehill.com/policy/transportation/6258126-delta-air-lines-it-disruption/",
+        "source": "The Hill",
+        "title": "Delta says brief IT disruption delayed flights",
+        "publicationDate": "2026-12-03",
+        "category": "Transportation",
+        "summary": "Delta Air Lines has said that a quick IT disruption delayed its flights on Thursday morning, an incident that comes after other notable aviation disruptions in the U.S. In a Thursday statement obtained by The Hill’s sister network NewsNation, a spokesperson for the airline said “a small number of early morning flights were delayed Thursday...",
+        "url": "https://thehill.com/policy/transportation/6258126-delta-air-lines-it-disruption/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan/",
+        "source": "The Hill",
+        "title": "Why Jensen Huang is uniting Democrats and Republicans",
+        "publicationDate": "2026-12-03",
+        "category": "Economy",
+        "summary": "Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee on Thursday brought bipartisan scrutiny, a rare sight but one indicative of how serious lawmakers are taking the smuggling of his company’s chips to China. Republican and Democratic lawmakers grilled Huang for roughly three hours on Capitol Hill, asking him for specifics regarding Megaspeed’s alleged...",
+        "url": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
+        "source": "The Hill",
+        "title": "Live updates: Jensen Huang takes fire at tense Senate Banking hearing; Trump signs over 60 pardons, commutations",
+        "publicationDate": "2026-12-03",
+        "category": "Economy",
+        "summary": "Nvidia CEO Jensen Huang faced tough questions from senators on both sides of the aisle Thursday in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered stern opening statements. In his own opening remarks, Jensen Huang acknowledged that he...",
+        "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/"
+    },
+    {
+        "id": "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/",
+        "source": "The Hill",
+        "title": "Nevada governor-elect to pay $10,000 fine for ethics violations",
+        "publicationDate": "2026-12-03",
+        "category": "State Watch",
+        "summary": "Incoming Democratic Nevada Gov. Aaron Ford is slated to pay a $10,000 fine for violating the state’s ethics law after going on sponsored trips during his tenure as Nevada’s attorney general. Ford agreed to the Nevada Commission on Ethics that he violated Nevada’s ethics laws when he accepted sponsored trips as part of his role...",
+        "url": "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+        "source": "New York Times Politics",
+        "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+        "publicationDate": "2026-12-03",
+        "category": "United States Politics and Government",
+        "summary": "President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.",
+        "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
+        "source": "New York Times Politics",
+        "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”",
+        "url": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+        "source": "New York Times Politics",
+        "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+        "publicationDate": "2026-12-03",
+        "category": "Decisions and Verdicts",
+        "summary": "The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.",
+        "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
+        "source": "New York Times Politics",
+        "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
+        "publicationDate": "2026-12-03",
+        "category": "Healthcare",
+        "summary": "It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.",
+        "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+        "source": "New York Times Politics",
+        "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+        "publicationDate": "2026-12-03",
+        "category": "Technology",
+        "summary": "The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.",
+        "url": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/03/how-trumps-distaste-wind-farms-led-generational-policy-overhaul/",
+        "source": "Washington Post Politics",
+        "title": "How Trump’s distaste for wind farms led to a generational policy overhaul",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The Trump administration's blockade of wind energy projects helped persuade Democrats to approve sweeping changes to speed up new infrastructure projects.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/03/how-trumps-distaste-wind-farms-led-generational-policy-overhaul/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/",
+        "source": "Washington Post Politics",
+        "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The president declined to pressure Republicans to support Huang as they rebuked him during a Senate hearing Thursday.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/11/28/alan-armstrong-is-leaving-senate-after-helping-it-pass-permitting-bill/",
+        "source": "Washington Post Politics",
+        "title": "How a little-known senator helped pass the permitting bill Trump just signed",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The president signed the legislation days after Alan Armstrong’s time in the Senate came to an end.",
+        "url": "https://www.washingtonpost.com/politics/2026/11/28/alan-armstrong-is-leaving-senate-after-helping-it-pass-permitting-bill/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/03/panel-will-review-trump-promenade-connect-lincoln-memorial-potomac-river/",
+        "source": "Washington Post Politics",
+        "title": "‘Trump promenade’ designs to be released this month, official says",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "The National Capital Planning Commission will review a planned walkway to connect the National Mall with the Potomac River on Dec. 31, its chairman said.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/03/panel-will-review-trump-promenade-connect-lincoln-memorial-potomac-river/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/03/trump-foes-question-administration-honesty-over-plan-dc-park/",
+        "source": "Washington Post Politics",
+        "title": "Two Uzbek gazebos in a D.C. park have Trump opponents calling foul",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Administration officials call the structures temporary; local advocates say they’re part of a stealth plan to take over West Potomac Park for the proposed Garden of Heroes.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/03/trump-foes-question-administration-honesty-over-plan-dc-park/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "publicationDate": "2026-12-03",
+        "category": "Foreign Policy",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "China seeks to regulate relationships between humans and robots",
+        "publicationDate": "2026-12-03",
+        "category": "Foreign Policy",
+        "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Huang hammered by senators over AI chip smuggling and national security",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+        "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
+        "publicationDate": "2026-12-03",
+        "category": "Healthcare",
+        "summary": "Manufacturer Eli Lilly says low prices in Japan are contributing to the flow of medicines to overseas markets",
+        "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
+        "url": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+        "publicationDate": "2026-12-03",
+        "category": "Technology",
+        "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+        "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
+        "publicationDate": "2026-12-03",
+        "category": "Other",
+        "summary": "Pacific Ocean warming cycle fuels extreme events",
+        "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1"
+    },
+    {
+        "id": "R42037",
+        "source": "Congressional Research Service",
+        "title": "SBA Surety Bond Guarantee Program",
+        "publicationDate": "2026-12-02",
+        "category": "Defense",
+        "summary": "The Small Business Administration’s (SBA’s) Surety Bond Guarantee Program is designed to increase small businesses’ access to federal, state, and local government contracting, as well as private-sector contracts, by guaranteeing bid, performance, and payment bonds for small businesses that cannot obtain surety bonds through regular commercial channels. The program guarantees individual contracts of up to $9...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R42037/R42037.59.pdf"
+    },
+    {
+        "id": "LSB11505",
+        "source": "Congressional Research Service",
+        "title": "Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress",
+        "publicationDate": "2026-12-02",
+        "category": "Defense",
+        "summary": "In recent years, some Members of Congress have considered policy options related to artificial intelligence (AI), social media platforms, and other information and telecommunications technologies. These deliberations may continue to be of interest to the 120th Congress. Members have introduced a wide variety of proposals. Some proposals have focused on competition concerns and sought to amend antitrust and consumer...",
+        "url": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11505/LSB11505.1.pdf"
+    },
+    {
         "id": "R49526",
         "source": "Congressional Research Service",
         "title": "U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook",
         "publicationDate": "2026-12-02",
         "category": "Defense",
         "summary": "The 120th Congress may face competing policy choices on Cuba. Members will assess tools to advance U.S. strategic interests while also considering the country’s worsening humanitarian conditions. The second Trump Administration has sought to increase pressure on Cuba’s one-party authoritarian government, which it assesses presents threats to U.S. national security. The Administration also has sought to promote...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49526/R49526.1.pdf"
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49526/R49526.3.pdf"
     },
     {
-        "id": "IF13365",
-        "source": "Congressional Research Service",
-        "title": "U.S. Trade Policy and the Role of Congress",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Trade policy shapes the lives of Americans in every state and congressional district. Choices about tariffs, import regulations, trade agreements, export promotion and controls, investment restrictions, and economic sanctions may affect the wages Americans earn and the prices they pay, the competitiveness of U.S. farms and businesses at home and abroad, and the United States’ security and relations with other...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13365/IF13365.1.pdf"
-    },
-    {
-        "id": "R49527",
-        "source": "Congressional Research Service",
-        "title": "The United Kingdom: Background and Relations with the United States",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "For decades, many U.S. officials and Members of Congress have viewed the United Kingdom (UK) as the United States’ closest and most reliable ally. This perception stems from a combination of factors, including a sense of shared history, values, and culture; a large and mutually beneficial economic relationship; and extensive cooperation on foreign policy and security issues. Some analysts observe that changing U.S....",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49527/R49527.1.pdf"
-    },
-    {
-        "id": "R41330",
-        "source": "Congressional Research Service",
-        "title": "National Monuments and the Antiquities Act",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "The Antiquities Act of 1906 (54 U.S.C. §§320301-320303) authorizes the President to proclaim national monuments on federal lands that contain historic landmarks, historic and prehistoric structures, or other objects of historic or scientific interest. The President is to reserve “the smallest area compatible with the proper care and management of the objects to be protected” (54 U.S.C. §320301(b)). The act was...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R41330/R41330.51.pdf"
-    },
-    {
-        "id": "https://www.cfr.org/articles/washingtons-indian-ocean-misread",
+        "id": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank",
         "source": "Council on Foreign Relations",
-        "title": "Washington’s Indian Ocean Misread",
-        "publicationDate": "2026-12-02",
-        "category": "Article",
-        "summary": "In its obstinacy over the Chagos Islands, the United States sabotages its own interests in the region.",
-        "url": "https://www.cfr.org/articles/washingtons-indian-ocean-misread"
-    },
-    {
-        "id": "https://www.cfr.org/articles/who-will-be-the-next-un-secretary-general",
-        "source": "Council on Foreign Relations",
-        "title": "Who Will Be the Next UN Secretary-General?",
-        "publicationDate": "2026-12-02",
-        "category": "Article",
-        "summary": "Seven candidates are vying to succeed António Guterres as the United Nations’ tenth leader since 1946. Who are they, how are they selected, and what challenges will they face in the role?",
-        "url": "https://www.cfr.org/articles/who-will-be-the-next-un-secretary-general"
-    },
-    {
-        "id": "https://www.cfr.org/articles/the-1823-monroe-doctrine",
-        "source": "Council on Foreign Relations",
-        "title": "The 1823 Monroe Doctrine",
+        "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO.",
         "publicationDate": "2026-12-02",
         "category": "Foreign Policy",
-        "summary": "The most famous foreign policy doctrine in U.S. history was a bluff born out of a shrewd diplomatic analysis.",
-        "url": "https://www.cfr.org/articles/the-1823-monroe-doctrine"
+        "summary": "As hybrid attacks multiply along NATO’s eastern edge, frontline states are hardening their borders and pressing Washington to reaffirm its Article 5 commitments.",
+        "url": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank"
     },
     {
-        "id": "https://www.cfr.org/podcasts/spillover/mind-the-gaps-the-year-ahead-in-ai",
-        "source": "Council on Foreign Relations",
-        "title": "Mind the Gaps: The Year Ahead in AI",
+        "id": "https://www.heritage.org/markets-and-finance/commentary/gdp-rising-so-why-are-families-feeling-squeezed",
+        "source": "Heritage Foundation",
+        "title": "GDP Is Rising—so Why Are Families Feeling Squeezed?",
         "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "This week on The Spillover, host Rebecca Patterson kicks off a year-ahead miniseries examining the global issues most likely to shape world events in 2027, from foreign policy and economics to monetary policy and commodity markets. To get the crystal ball warmed up, Rebecca’s former cohost, Council on Foreign Relations Senior Fellow Sebastian Mallaby, makes […]",
-        "url": "https://www.cfr.org/podcasts/spillover/mind-the-gaps-the-year-ahead-in-ai"
+        "category": "Defense",
+        "summary": "The midterm elections delivered a message to Washington it had long ignored: People vote on economic realities, not economic datasheets. Affordability was the defining issue that fueled the Democrats’ takeover of Congress. In a Business Insider poll , only 2% of voters described the economy as “excellent.” 59% were “very concerned” about gas prices, 88% were “very or somewhat concerned” about grocery costs, and...",
+        "url": "https://www.heritage.org/markets-and-finance/commentary/gdp-rising-so-why-are-families-feeling-squeezed"
     },
     {
         "id": "https://www.heritage.org/technology/commentary/why-china-wants-nvidia-out-just-not-yet",
@@ -81,130 +513,22 @@
         "url": "https://www.heritage.org/technology/commentary/why-china-wants-nvidia-out-just-not-yet"
     },
     {
-        "id": "https://www.heritage.org/marriage-and-family/commentary/save-the-american-family-start-the-house",
-        "source": "Heritage Foundation",
-        "title": "To Save the American Family, Start With the House",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Last month, the White House issued an executive order aimed at lowering the cost of homeownership, one of the biggest obstacles to family formation. Combined with an earlier order limiting Wall Street buyers from competing with Main Street families, it strengthens the very institution that radical movements want to dismantle: the American family. Take the book “Family Abolition: Capitalism and the Communizing of...",
-        "url": "https://www.heritage.org/marriage-and-family/commentary/save-the-american-family-start-the-house"
-    },
-    {
-        "id": "https://www.heritage.org/energy/commentary/how-the-united-states-and-india-can-shape-new-energy-corridor",
-        "source": "Heritage Foundation",
-        "title": "How the United States and India Can Shape a New Energy Corridor",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "Venezuela has the world’s largest oil reserves , India has the refineries that can process this heavy crude, and the United States oversees the Venezuelan oil trade. Together, this presents the perfect opportunity to build an energy corridor beyond the Gulf's chokepoints. Especially with relations running so smoothly. Marco Rubio’s recent visit to India marked the first time a U.S. Secretary of State skipped New...",
-        "url": "https://www.heritage.org/energy/commentary/how-the-united-states-and-india-can-shape-new-energy-corridor"
-    },
-    {
-        "id": "https://www.heritage.org/defense/commentary/closing-the-missile-defense-gap",
-        "source": "Heritage Foundation",
-        "title": "Closing the Missile (Defense) Gap",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "The past year has seen the Air Force conduct one of its most comprehensive air campaigns in recent memory. Throughout the 38 days of Operation Epic Fury, it sustained an average of 250 sorties per day, enabling it to strike thousands of Iranian targets. But beneath the surface of these successes lies a disquieting record of destructive Iranian strikes against Air Force bases across the Middle East. Using a mix of...",
-        "url": "https://www.heritage.org/defense/commentary/closing-the-missile-defense-gap"
-    },
-    {
-        "id": "https://www.heritage.org/health-care-reform/commentary/rural-hospitals-need-more-stable-and-predictable-funding",
-        "source": "Heritage Foundation",
-        "title": "Rural Hospitals Need More Stable and Predictable Funding",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "More than 100 rural hospitals closed during the past decade. According to one analysis of hospital financial data, over 25% of current rural hospitals are at risk of closing, and in 11 states, 50% or more are at risk. Many rural hospitals have also reduced the services they provide to stay solvent. For instance, when Greene County General Hospital in Indiana closed its obstetrics department, the decision was made...",
-        "url": "https://www.heritage.org/health-care-reform/commentary/rural-hospitals-need-more-stable-and-predictable-funding"
-    },
-    {
-        "id": "https://www.hudson.org/experts/yayedior-mbengue",
-        "source": "Hudson Institute",
-        "title": "Yayedior Mbengue",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Yayedior Mbengue bbert@hudson.org Wed, 12/02/2026 - 15:58 Yayedior Mbengue Academic Specialist and Program Manager, Africa Center for Strategic Studies At A Glance: Yayedior Mbengue is an Academic Specialist and Program Manager at the Africa Center for Strategic Studies. Biography Yayedior Mbengue is an Academic Specialist and Program Manager at the Africa Center for Strategic Studies, where she leads academic...",
-        "url": "https://www.hudson.org/experts/yayedior-mbengue"
-    },
-    {
-        "id": "https://www.hudson.org/experts/daisy-muibu",
-        "source": "Hudson Institute",
-        "title": "Daisy Muibu",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Daisy Muibu bbert@hudson.org Wed, 12/02/2026 - 15:57 Daisy Muibu Associate Professor of Security Studies, Africa Center for Strategic Studies. At A Glance: Dr. Daisy Muibu is an Associate Professor of Security Studies at the Africa Center for Strategic Studies. Biography Dr. Daisy Muibu is an Associate Professor of Security Studies at the Africa Center for Strategic Studies. Her work is focused on counterterrorism,...",
-        "url": "https://www.hudson.org/experts/daisy-muibu"
-    },
-    {
-        "id": "https://www.hudson.org/technology/how-get-nvidia-hearings-right-david-feith",
-        "source": "Hudson Institute",
-        "title": "How to Get the Nvidia Hearings Right",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "How to Get the Nvidia Hearings Right bbert@hudson.org Wed, 12/02/2026 - 14:47 SVG Commentary Nov 30, 2026 The Free Press How to Get the Nvidia Hearings Right Sex and spying are tempting distractions from what lawmakers really need to find out: Did Nvidia evade US law and help China? David Feith Senior Fellow David Feith Commentary Caption Nvidia CEO Jensen Huang goes through security as he arrives to testify to a...",
-        "url": "https://www.hudson.org/technology/how-get-nvidia-hearings-right-david-feith"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/should-trump-back-another-round-israeli-strikes-iran-ludovic-hood",
-        "source": "Hudson Institute",
-        "title": "Should Trump Back Another Round of Israeli Strikes on Iran?",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Should Trump Back Another Round of Israeli Strikes on Iran? bbert@hudson.org Wed, 12/02/2026 - 14:19 SVG In the Media Dec 2, 2026 Daily Wire Should Trump Back Another Round of Israeli Strikes on Iran? Ludovic Hood Senior Fellow, Center for Peace and Security in the Middle East Ludovic Hood In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to...",
-        "url": "https://www.hudson.org/national-security-defense/should-trump-back-another-round-israeli-strikes-iran-ludovic-hood"
-    },
-    {
-        "id": "https://www.hudson.org/technology/who-should-track-nvidias-chips-after-sale-mary-kissel",
-        "source": "Hudson Institute",
-        "title": "Who Should Track Nvidia’s Chips after the Sale?",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Who Should Track Nvidia’s Chips after the Sale? bbert@hudson.org Wed, 12/02/2026 - 12:52 SVG In the Media Dec 1, 2026 Yahoo Finance Who Should Track Nvidia’s Chips after the Sale? Mary Kissel Senior Fellow (Nonresident) Mary Kissel In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to LinkedIn LinkedIn Share to E-mail...",
-        "url": "https://www.hudson.org/technology/who-should-track-nvidias-chips-after-sale-mary-kissel"
-    },
-    {
-        "id": "https://cms.hoover.org/news/new-hoover-report-outlines-near-term-agenda-rebuild-trust-frontier-ai-systems",
+        "id": "https://cms.hoover.org/plus/research/who-really-gains-h-1b-visa-program",
         "source": "Hoover Institution",
-        "title": "New Hoover Report Outlines a Near-Term Agenda to Rebuild Trust in Frontier AI Systems",
+        "title": "Who Really Gains from the H-1B Visa Program",
         "publicationDate": "2026-12-02",
         "category": "Technology",
-        "summary": "“The policy is not keeping up with the technology,” begins a new report that Hoover Senior Fellow Philip Zelikow has authored on behalf of a Hoover team. The report draws on months of work at Stanford and in Washington, DC, including private workshops convened with leading companies, the governments most involved, and outside experts.",
-        "url": "https://cms.hoover.org/news/new-hoover-report-outlines-near-term-agenda-rebuild-trust-frontier-ai-systems"
+        "summary": "Do H-1B visas benefit American workers or put their wages and jobs at risk? Two decades of economic evidence reveal unexpected gains for non-STEM workers, temporary wage pressures for US engineers, and productivity benefits extending far beyond the technology sector.",
+        "url": "https://cms.hoover.org/plus/research/who-really-gains-h-1b-visa-program"
     },
     {
-        "id": "https://cms.hoover.org/research/nuclear-threats-are-not-deterring-anyone-any-more",
+        "id": "https://cms.hoover.org/plus/shows/immigration-explained",
         "source": "Hoover Institution",
-        "title": "Nuclear Threats Are Not Deterring Anyone Any More",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "[Subscription Required] Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
-        "url": "https://cms.hoover.org/research/nuclear-threats-are-not-deterring-anyone-any-more"
-    },
-    {
-        "id": "https://cms.hoover.org/research/h-1b-visa-isnt-just-immigration-policy-its-technology-policy-too",
-        "source": "Hoover Institution",
-        "title": "The H-1B Visa Isn’t Just Immigration Policy. It’s Technology Policy, Too",
-        "publicationDate": "2026-12-02",
-        "category": "Technology",
-        "summary": "Data show the visas increase productivity and benefit whole industries. Restricting entry puts that growth at risk.",
-        "url": "https://cms.hoover.org/research/h-1b-visa-isnt-just-immigration-policy-its-technology-policy-too"
-    },
-    {
-        "id": "https://cms.hoover.org/research/uncomfortable-truth-about-economics",
-        "source": "Hoover Institution",
-        "title": "The Uncomfortable Truth About Economics",
+        "title": "Immigration Explained",
         "publicationDate": "2026-12-02",
         "category": "Other",
-        "summary": "Why sound economic principles so often lose out to political appeal and public intuition.",
-        "url": "https://cms.hoover.org/research/uncomfortable-truth-about-economics"
-    },
-    {
-        "id": "https://cms.hoover.org/research/assessing-indias-undersea-unmanned-vehicles-sector-and-potential-india-us-partnership",
-        "source": "Hoover Institution",
-        "title": "Assessing India’s Undersea Unmanned Vehicles Sector And The Potential For India-US Partnership",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "The essay examines India’s development of unmanned underwater vehicles (UUVs) and their growing role in the country’s maritime security. It reviews systems developed by India’s Defence Research and Development Organisation and the Indian Navy, identifies continuing challenges in sensors, communications, autonomy, endurance, and indigenous manufacturing, and explores how India-US collaboration can help address them.",
-        "url": "https://cms.hoover.org/research/assessing-indias-undersea-unmanned-vehicles-sector-and-potential-india-us-partnership"
+        "summary": "Description not available from the source feed.",
+        "url": "https://cms.hoover.org/plus/shows/immigration-explained"
     },
     {
         "id": "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/",
@@ -225,328 +549,31 @@
         "url": "https://www.cer.eu/media/unpacking-europe-eu-uk-summit-what-happens-next"
     },
     {
-        "id": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
-        "source": "NPR Politics",
-        "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-        "source": "NPR Politics",
-        "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-        "source": "NPR Politics",
-        "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-        "source": "NPR Politics",
-        "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
-        "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
-        "source": "NPR Politics",
-        "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Since his first term, President Trump has sought to restrict a policy that allows millions of people with incomes slightly above the federal eligibility limit to gain access to food benefits.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
+        "id": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds",
         "source": "PBS NewsHour Politics",
-        "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
+        "title": "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds",
         "publicationDate": "2026-12-02",
-        "category": "brooke rollins",
-        "summary": "The two moves are steps toward addressing national rates of obesity and other chronic diseases, Kennedy told reporters at a briefing in the Department of Agriculture's headquarters in downtown Washington.",
-        "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
+        "category": "ice",
+        "summary": "The Department of Homeland Security moved too quickly to hire and train deportation officers after President Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve expansion targets, according to an internal watchdog report released Wednesday.",
+        "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds"
     },
     {
-        "id": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+        "id": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
         "source": "PBS NewsHour Politics",
-        "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+        "title": "News Wrap: Congress approves bill to force release of more Epstein records",
         "publicationDate": "2026-12-02",
         "category": "Foreign Policy",
-        "summary": "The United States on Wednesday warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
-        "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+        "summary": "In our news wrap Wednesday, the House and Senate have passed a bill to force the release of more Epstein records by giving states and victims the ability to sue the federal government, Transportation Secretary Sean Duffy made his plea for an additional $50 billion to build a new air traffic control system and Secretary of State Marco Rubio warned that the Russia-Ukraine war could spread.",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
+        "id": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
         "source": "PBS NewsHour Politics",
-        "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
+        "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
         "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "The world-renowned innovator, who abruptly resigned from Nvidia last month under scrutiny over his affair and the diversion of chips to China, only to be swiftly reinstated after an unusual push from President Donald Trump, faces deepening tumult ahead.",
-        "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo",
-        "source": "PBS NewsHour Politics",
-        "title": "How a cryptic message from the Trump administration is keeping these TPS beneficiaries in limbo",
-        "publicationDate": "2026-12-02",
-        "category": "Department of Homeland Security",
-        "summary": "More than 270,000 immigrants are living in limbo, after the Trump administration failed to extend or terminate their countries' Temporary Protected Status.",
-        "url": "https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/rep-ayanna-pressley-is-released-from-a-hospital-after-being-treated-for-acute-severe-hypertension",
-        "source": "PBS NewsHour Politics",
-        "title": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension",
-        "publicationDate": "2026-12-02",
-        "category": "Healthcare",
-        "summary": "Pressley, 52, was transported to a hospital from the Capitol on Tuesday evening after experiencing debilitating head pain during House votes.",
-        "url": "https://www.pbs.org/newshour/politics/rep-ayanna-pressley-is-released-from-a-hospital-after-being-treated-for-acute-severe-hypertension"
-    },
-    {
-        "id": "https://thehill.com/policy/defense/6255278-air-force-officer-released/",
-        "source": "The Hill",
-        "title": "Air Force ordered to release officer held after criticizing Trump",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "A military judge has ordered the Air Force to release an active-duty officer who in August was arrested and charged after publicly calling forPresident Trump’s impeachment both on the steps of the Capitol Building and on CNN. Maj. Jason Watson was charged under three articles of the Uniform Code of Military Justice for making “contemptuous”...",
-        "url": "https://thehill.com/policy/defense/6255278-air-force-officer-released/"
-    },
-    {
-        "id": "https://thehill.com/newsletters/business-economy/6255227-house-financial-services-panel-remembers-buffett/",
-        "source": "The Hill",
-        "title": "House Financial Services panel remembers Buffett",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "Welcome to The Hill's Business & Economy newsletter {beacon} Business & Economy Business & Economy The Big Story House Financial Services panel remembers Buffett The House Financial Services Committee paid tribute to the late billionaire investor Warren Buffett with his favorite soft drink, Cherry Coke. © AP Photo/Nati Harnik Lawmakers opened a hearing Wednesday...",
-        "url": "https://thehill.com/newsletters/business-economy/6255227-house-financial-services-panel-remembers-buffett/"
-    },
-    {
-        "id": "https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/",
-        "source": "The Hill",
-        "title": "Democrat flips Ohio state House seat after county finds uncounted ballots",
-        "publicationDate": "2026-12-02",
-        "category": "Campaign",
-        "summary": "A Democrat flipped a state House seat in Ohio after the district’s largest county admitted an error leading to the discovery of more than 2,500 uncounted ballots, the county board of elections said Tuesday. In the race for Ohio’s 44th state House district, Democrat David Fournier now leads Republican Edward Schimmel by 312 votes after...",
-        "url": "https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/"
-    },
-    {
-        "id": "https://thehill.com/homenews/house/6255154-sean-spicer-house-gop-infighting/",
-        "source": "The Hill",
-        "title": "Sean Spicer says he's 'fed up' with House Republicans",
-        "publicationDate": "2026-12-02",
-        "category": "House",
-        "summary": "Former White House press secretary Sean Spicer tore into House Republicans on Wednesday over party infighting, saying lawmakers are squandering their final weeks in the majority on a fight over conference rules rather than addressing the fallout from the party’s bruising midterm defeats. Spicer, who served during President Trump’s first term, took issue with a...",
-        "url": "https://thehill.com/homenews/house/6255154-sean-spicer-house-gop-infighting/"
-    },
-    {
-        "id": "https://thehill.com/homenews/house/6255121-mace-epstein-files-transparency-act/",
-        "source": "The Hill",
-        "title": "Nancy Mace on Epstein bill: 'People need to go to f‑‑‑ing prison'",
-        "publicationDate": "2026-12-02",
-        "category": "House",
-        "summary": "Rep. Nancy Mace (R-S.C.) said Wednesday that “people need to go to f‑‑‑ing prison” during a press conference for a new bill centered around files linked to convicted sex offender Jeffrey Epstein. \"The way that the Epstein victims have been treated by the American government is shameful. It is horrific and people need to go...",
-        "url": "https://thehill.com/homenews/house/6255121-mace-epstein-files-transparency-act/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
-        "source": "New York Times Politics",
-        "title": "Trump Calls Schumer, Hinting at Possible Deals in New Congress",
-        "publicationDate": "2026-12-02",
-        "category": "Healthcare",
-        "summary": "The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.",
-        "url": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
-        "source": "New York Times Politics",
-        "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.",
-        "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-        "source": "New York Times Politics",
-        "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-        "publicationDate": "2026-12-02",
-        "category": "Gun Control",
-        "summary": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
-        "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
-        "source": "New York Times Politics",
-        "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.",
-        "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html",
-        "source": "New York Times Politics",
-        "title": "F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says",
-        "publicationDate": "2026-12-02",
-        "category": "Airlines and Airplanes",
-        "summary": "But the transportation secretary again blamed the contractor L3Harris for the incident, which led to widespread flight delays.",
-        "url": "https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/02/chicagos-us-attorney-testify-judge-probes-failed-case-against-anti-ice-protesters/",
-        "source": "Washington Post Politics",
-        "title": "Chicago’s U.S. attorney says he has ‘nothing to hide’ amid misconduct inquiry",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Andrew Boutros has denied knowingly misleading the court about grand jury missteps that prompted the dismissal of a case against six anti-ICE protesters.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/02/chicagos-us-attorney-testify-judge-probes-failed-case-against-anti-ice-protesters/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/02/g-20-summit-will-shut-down-huge-swath-main-florida-highway-state-warns/",
-        "source": "Washington Post Politics",
-        "title": "G-20 Summit will shut down huge swath of main Florida highway, state warns",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Drivers in South Florida should expect major delays when world leaders gather at President Donald Trump’s golf resort.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/02/g-20-summit-will-shut-down-huge-swath-main-florida-highway-state-warns/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/",
-        "source": "Washington Post Politics",
-        "title": "Commerce secretary will testify to senators in private, not public, hearing",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "Commerce Secretary Howard Lutnick will now testify to the Senate Banking Committee in a closed-door meeting on Dec. 17 after backing out of public testimony.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/",
-        "source": "Washington Post Politics",
-        "title": "Supreme Court appears skeptical that bans on AR-15 rifles are constitutional",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "The justices heard arguments in two important gun cases, setting up a blockbuster ruling on firearms that have deeply divided Americans.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/02/congressional-black-caucus-elects-rep-troy-carter-new-chair/",
-        "source": "Washington Post Politics",
-        "title": "Congressional Black Caucus elects Rep. Troy Carter as new chair",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Carter will lead the largest and most influential CBC in history.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/02/congressional-black-caucus-elects-rep-troy-carter-new-chair/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Rubio warns Ukraine war risks spreading into other countries",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-        "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-        "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-        "publicationDate": "2026-12-02",
-        "category": "Economy",
-        "summary": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
-        "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "BlackRock to launch ‘superfund’ to vie for British pensions",
-        "publicationDate": "2026-12-02",
-        "category": "Other",
-        "summary": "New consolidator would compete with North American rivals Apollo and Brookfield",
-        "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US tech stocks fall after Huang’s testimony in Washington",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China",
-        "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
-        "publicationDate": "2026-12-02",
-        "category": "Technology",
-        "summary": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
-        "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
-        "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1"
-    },
-    {
-        "id": "R49524",
-        "source": "Congressional Research Service",
-        "title": "U.S. Arms Sales Reform: Issues for the 120th Congress",
-        "publicationDate": "2026-12-01",
-        "category": "Defense",
-        "summary": "The U.S. government principally transfers U.S.-origin defense articles (in general terms, weapons, military equipment, and related items), services, and training to foreign partners through Foreign Military Sales (FMS) and Direct Commercial Sales (DCS) pursuant to the Foreign Assistance Act (22 U.S.C. §2151 et seq.) and the Arms Export Control Act (AECA; 22 U.S.C. §2751 et seq.), as amended. In FY2025, FMS...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49524/R49524.2.pdf"
+        "category": "AR-15",
+        "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms. Geoff Bennett discussed the case and arguments with News Hour Supreme Court Analyst and SCOTUSblog co-founder Amy Howe.",
+        "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4794-1-v2.html",
@@ -556,15 +583,6 @@
         "category": "Healthcare",
         "summary": "This report presents findings about Project imPACT, a reentry program for adults who had been involved in the justice system that focused on holistic programs and approaches to expand access to behavioral health services and reduce recidivism.",
         "url": "https://www.rand.org/pubs/research_reports/RRA4794-1-v2.html"
-    },
-    {
-        "id": "https://www.cfr.org/articles/the-council-of-councils-seventeenth-annual-conference",
-        "source": "Council on Foreign Relations",
-        "title": "The Council of Councils Seventeenth Annual Conference",
-        "publicationDate": "2026-12-01",
-        "category": "Article",
-        "summary": "Mexico City, Mexico October 11-13, 2026",
-        "url": "https://www.cfr.org/articles/the-council-of-councils-seventeenth-annual-conference"
     },
     {
         "id": "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas/",
@@ -594,24 +612,6 @@
         "url": "https://www.rand.org/pubs/research_reports/RRA5067-1.html"
     },
     {
-        "id": "https://www.rand.org/pubs/research_reports/RRA4840-1.html",
-        "source": "RAND Corporation",
-        "title": "Chronic Disease Prevention Across Rural States",
-        "publicationDate": "2026-11-30",
-        "category": "Other",
-        "summary": "This RAND report presents findings from 38 stakeholder interviews across eight highly rural states, identifying common barriers to chronic disease prevention and implementation facilitators that enable programs to endure beyond initial grant funding.",
-        "url": "https://www.rand.org/pubs/research_reports/RRA4840-1.html"
-    },
-    {
-        "id": "https://www.rand.org/pubs/research_reports/RRA5067-2.html",
-        "source": "RAND Corporation",
-        "title": "Outcomes of the Los Angeles County Department of Mental Health’s Anti-Racism, Inclusion, Solidarity, and Empowerment (ARISE) Training",
-        "publicationDate": "2026-11-30",
-        "category": "Healthcare",
-        "summary": "This report presents findings from the third phase of a training program designed to build anti-racist leadership skills and make workplaces across the Los Angeles County Department of Mental Health more inclusive and psychologically safe.",
-        "url": "https://www.rand.org/pubs/research_reports/RRA5067-2.html"
-    },
-    {
         "id": "https://www.cer.eu/media/euronews-new-eu-uk-deal-really-win-win",
         "source": "Centre for European Reform",
         "title": "Euronews: Is the new EU-UK deal really a win-win?",
@@ -628,24 +628,6 @@
         "category": "European Neighbourhood Policy",
         "summary": "Jessica Hendrick welcomes Damir Kapidžić and Dunja Mijatović to discuss how the political system that secured peace in Bosnia and Herzegovina may now be standing in its way",
         "url": "https://ecfr.eu/podcasts/episode/bosnia-and-herzegovina-the-price-of-peace/"
-    },
-    {
-        "id": "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/",
-        "source": "European Council on Foreign Relations",
-        "title": "Haitham al-Huwajari",
-        "publicationDate": "2026-11-27",
-        "category": "Defense",
-        "summary": "Haitham al-Huwajari (هيثم الحواجري) is a senior commander in Hamas’s Izz al-Din al-Qassam Brigades and a member of its Military Council. He previously led the armed group’s Shati Brigades.",
-        "url": "https://ecfr.eu/special/mapping_palestinian_politics/haitham-al-huwajari/"
-    },
-    {
-        "id": "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/",
-        "source": "European Council on Foreign Relations",
-        "title": "Mohannad Rajab",
-        "publicationDate": "2026-11-27",
-        "category": "Defense",
-        "summary": "Mohannad Rajab (مهند رجب), born c. 1979, is a member of Hamas’s Military Council and commander of the Izz al-Din al-Qassam Brigades in Gaza City. He was previously a member of the group’s intelligence division. According to Israeli sources, he took over as head of the Qassam Brigades following Israel’s assassination of Ezz al-Din Hadad […]",
-        "url": "https://ecfr.eu/special/mapping_palestinian_politics/mohannad-rajab/"
     },
     {
         "id": "https://www.cer.eu/media/cnn-eu-and-uk-leaders-reach-landmark-deal",
@@ -673,5 +655,23 @@
         "category": "Other",
         "summary": "Description not available from the source feed.",
         "url": "https://www.cer.eu/php-mailing-issue"
+    },
+    {
+        "id": "IF10247",
+        "source": "Congressional Research Service",
+        "title": "U.S.-Indonesia Relations",
+        "publicationDate": "2026-03-05",
+        "category": "Defense",
+        "summary": "Overview With over 280 million citizens, Indonesia is the most populous country in Southeast Asia, the world’s most populous Muslim-majority nation, and the world’s third-largest democracy (after India and the United States). It has the world’s 16th-largest economy—the 7th-largest when ranked by purchasing power parity. The country straddles vital sea lanes and borders the Strait of Malacca, one of the world’s...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10247/IF10247.59.pdf"
+    },
+    {
+        "id": "IF10515",
+        "source": "Congressional Research Service",
+        "title": "Defense Primer: The NDAA Process",
+        "publicationDate": "2025-12-04",
+        "category": "Defense",
+        "summary": "The National Defense Authorization Act (NDAA) provides authorization of appropriations for the Department of Defense (DOD), nuclear weapons programs of the Department of Energy, and other defense-related activities. In addition to serving as an authorization of appropriations, the NDAA establishes defense policies and restrictions, and addresses organizational administrative matters related to the DOD. Unlike an...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10515/IF10515.24.pdf"
     }
 ]
