@@ -1,5 +1,77 @@
 [
     {
+        "id": "R47639",
+        "source": "Congressional Research Service",
+        "title": "Presidential Medal of Freedom",
+        "publicationDate": "2026-12-04",
+        "category": "Technology",
+        "summary": "The Presidential Medal of Freedom is considered the U.S. government’s highest civilian honor. Awarded by the President, it is often presented to individuals to recognize a lifetime of significant achievements in the arts, public service, science, or other fields. Created by President Harry S. Truman in 1945 as the Medal of Freedom, the medal was renamed by President John F. Kennedy in 1963 as the Presidential Medal...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R47639/R47639.24.pdf"
+    },
+    {
+        "id": "IF13067",
+        "source": "Congressional Research Service",
+        "title": "Defense Primer: U.S. Southern Command (SOUTHCOM)",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "U.S. Southern Command (USSOUTHCOM, commonly referred to as SOUTHCOM) is 1 of 11 unified combatant commands (CCMDs) within the Department of Defense (DOD, which is “using a secondary Department of War designation,” under Executive Order 14347 of September 5, 2025). SOUTHCOM is responsible for command and control of U.S. military forces, contingency planning, and security cooperation across the Caribbean, Central...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13067/IF13067.2.pdf"
+    },
+    {
+        "id": "https://www.cfr.org/articles/america-just-passed-the-most-important-energy-law-in-a-generation",
+        "source": "Council on Foreign Relations",
+        "title": "America Just Passed the Most Important Energy Law in a Generation",
+        "publicationDate": "2026-12-04",
+        "category": "Healthcare",
+        "summary": "The new permitting law could prove to be a bigger deal for energy and climate than Obamacare was for health reform. It could lower electricity costs, speed up clean energy, and modernize the grid—but only if the Trump administration implements it in good faith.",
+        "url": "https://www.cfr.org/articles/america-just-passed-the-most-important-energy-law-in-a-generation"
+    },
+    {
+        "id": "https://www.cfr.org/articles/of-affordability-and-oversight-congress-on-the-case",
+        "source": "Council on Foreign Relations",
+        "title": "Of Affordability and Oversight: Congress on the Case",
+        "publicationDate": "2026-12-04",
+        "category": "Article",
+        "summary": "CFR President Michael Froman unpacks the challenges and opportunities facing Congress in the year ahead.",
+        "url": "https://www.cfr.org/articles/of-affordability-and-oversight-congress-on-the-case"
+    },
+    {
+        "id": "https://www.cfr.org/articles/ten-anniversaries-to-note-in-2027",
+        "source": "Council on Foreign Relations",
+        "title": "Ten Anniversaries to Note in 2027",
+        "publicationDate": "2026-12-04",
+        "category": "Article",
+        "summary": "As 2026 closes, here are ten notable historical anniversaries to mark in 2027.",
+        "url": "https://www.cfr.org/articles/ten-anniversaries-to-note-in-2027"
+    },
+    {
+        "id": "https://www.cfr.org/articles/colombias-peace-deal-is-under-strain-why-is-violence-rising",
+        "source": "Council on Foreign Relations",
+        "title": "Colombia’s Peace Deal Is Under Strain. Why Is Violence Rising?",
+        "publicationDate": "2026-12-04",
+        "category": "Article",
+        "summary": "A decade after the signing of the historic 2016 peace accord, Colombia is grappling with growing insecurity and a fractured armed landscape. Against this backdrop, expanded cooperation with the United States has become a prominent feature of the new de la Espriella government’s security strategy.",
+        "url": "https://www.cfr.org/articles/colombias-peace-deal-is-under-strain-why-is-violence-rising"
+    },
+    {
+        "id": "https://www.cfr.org/articles/sebastian-mallaby-wins-the-financial-times-business-book-of-the-year-for-a-second-time",
+        "source": "Council on Foreign Relations",
+        "title": "Sebastian Mallaby Wins the Financial Times Business Book of the Year for a Second Time",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "Sebastian Mallaby, Paul A. Volcker senior fellow for international economics at the Council on Foreign Relations (CFR), has been awarded the 2026 Financial Times and Standard Chartered Business Book of the Year Award for his book The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence. Mallaby is the only author to have won […]",
+        "url": "https://www.cfr.org/articles/sebastian-mallaby-wins-the-financial-times-business-book-of-the-year-for-a-second-time"
+    },
+    {
+        "id": "https://www.heritage.org/crime-and-justice/commentary/justice-department-enforcing-antitrust-law-not-attacking-the-press",
+        "source": "Heritage Foundation",
+        "title": "Justice Department Enforcing Antitrust Law, Not Attacking the Press",
+        "publicationDate": "2026-12-04",
+        "category": "Economy",
+        "summary": "The Justice Department recently announced an antitrust investigation into ABC, CBS, CNN, NBC and Fox News. These outlets responded to President Trump’s attempted ban on their fellow journalists by boycotting the White House press pool, an arrangement in which reporters from various outlets take turns covering events in small venues such as the Oval Office and then share their reporting with the rest of the press...",
+        "url": "https://www.heritage.org/crime-and-justice/commentary/justice-department-enforcing-antitrust-law-not-attacking-the-press"
+    },
+    {
         "id": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/",
         "source": "European Council on Foreign Relations",
         "title": "The new right’s vision for Europe",
@@ -9,148 +81,256 @@
         "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/"
     },
     {
-        "id": "https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/",
-        "source": "The Hill",
-        "title": "Lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes",
-        "publicationDate": "2026-12-04",
-        "category": "House",
-        "summary": "Congressional investigators argue a recent executive order instructing government contractors to first consult the White House before complying with lawmakers’ probes could violate the law and even a little-known component of the federal racketeering statute. The order signed by President Trump last month puts government contractors in the middle of a brewing battle between the...",
-        "url": "https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/"
-    },
-    {
-        "id": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
-        "source": "The Hill",
-        "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
-        "publicationDate": "2026-12-04",
-        "category": "Economy",
-        "summary": "Sen. Elizabeth Warren (D-Mass.) said on Thursday that Nvidia CEO Jensen Huang’s answers during the Senate Banking Committee hearing do not let him \"off the hook\" as she calls for further accountability. The Massachusetts Democrat, a ranking member of the Banking Committee, said earlier on Thursday that the Nvidia chief “demonstrably lied to Congress,” and...",
-        "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/"
-    },
-    {
-        "id": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
-        "source": "The Hill",
-        "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
-        "publicationDate": "2026-12-04",
-        "category": "House",
-        "summary": "Rep. Marlin Stutzman (R-Ind.) said Thursday Attorney General Todd Blanche and the Department of Justice (DOJ) should consider pursuing charges against Nvidia CEO Jensen Huang if Democrats send a criminal referral following a week of fiery hearings on Capitol Hill. \"I think they should. I mean, I think that the hearings and the questioning that...",
-        "url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/"
-    },
-    {
-        "id": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/",
-        "source": "The Hill",
-        "title": "US military leaders press Congress to pass NDAA",
-        "publicationDate": "2026-12-04",
-        "category": "Defense",
-        "summary": "Welcome to The Hill's Defense & NatSec newsletter {beacon} Defense &National Security Defense &National Security The Big Story US military leaders press Congress to pass NDAA U.S. military leaders, including Joint Chiefs of Staff Gen. Dan Caine, are pressing Congress to pass the National Defense Authorization Act (NDAA), warning that China’s military growth and...",
-        "url": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/"
-    },
-    {
-        "id": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
-        "source": "The Hill",
-        "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
-        "publicationDate": "2026-12-04",
-        "category": "Economy",
-        "summary": "Nvidia’s embattled CEO Jensen Huang appeared before the Senate Banking Committee on Thursday following reports of his extramarital affairs, one of which involved a Chinese spy. The recently reinstated tech leader faced questions from senators on both sides of the aisle during Thursday’s hearing. The hearing came after his brief resignation from Nvidia following reports...",
-        "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-        "source": "New York Times Politics",
-        "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-        "publicationDate": "2026-12-04",
-        "category": "Midterm Elections (2026)",
-        "summary": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
-        "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-        "source": "New York Times Politics",
-        "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-        "publicationDate": "2026-12-04",
-        "category": "Trump",
-        "summary": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
-        "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
-        "source": "New York Times Politics",
-        "title": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
-        "publicationDate": "2026-12-04",
-        "category": "United States Politics and Government",
-        "summary": "A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.",
-        "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-        "source": "New York Times Politics",
-        "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-        "publicationDate": "2026-12-04",
-        "category": "Midterm Elections (2026)",
-        "summary": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
-        "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
-        "source": "New York Times Politics",
-        "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+        "id": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+        "source": "NPR Politics",
+        "title": "FBI interviews former USAID officials about documents newly posted on agency website",
         "publicationDate": "2026-12-04",
         "category": "Foreign Policy",
-        "summary": "The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”",
-        "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html"
+        "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+        "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/04/how-trumps-300-judges-cement-his-legacy/",
-        "source": "Washington Post Politics",
-        "title": "How Trump’s 300 judges ‘cement his legacy’",
+        "id": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+        "source": "NPR Politics",
+        "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
         "publicationDate": "2026-12-04",
         "category": "Other",
-        "summary": "Trump’s impact on the judiciary cannot be overstated.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/04/how-trumps-300-judges-cement-his-legacy/"
+        "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/04/trump-return-reagans-library-where-his-vision-collides-with-legacy/",
-        "source": "Washington Post Politics",
-        "title": "Trump to return to Reagan’s library, where his vision collides with a legacy",
+        "id": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+        "source": "NPR Politics",
+        "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
         "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "The two Republican presidents have presented vastly different conceptions of America’s place in the world.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-return-reagans-library-where-his-vision-collides-with-legacy/"
+        "category": "Foreign Policy",
+        "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/04/democrats-accuse-white-house-witness-intimidation-congressional-investigations/",
-        "source": "Washington Post Politics",
-        "title": "Democrats accuse White House of witness intimidation in congressional investigations",
+        "id": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "source": "NPR Politics",
+        "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
         "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "Two incoming committee chairmen fired the latest volley in a fight over President Donald Trump’s executive privilege claims.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/04/democrats-accuse-white-house-witness-intimidation-congressional-investigations/"
+        "category": "Foreign Policy",
+        "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+        "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/",
-        "source": "Washington Post Politics",
-        "title": "Trump’s arch blocked, as federal judge sides with D.C. and Virginia",
+        "id": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+        "source": "NPR Politics",
+        "title": "U.S. employers cut more jobs in November than they added",
         "publicationDate": "2026-12-04",
         "category": "Other",
-        "summary": "U.S. District Judge Tanya S. Chutkan also said members of the Kennedy family could join a lawsuit to stop the planned 250-foot structure, which would be built near Arlington National Cemetery.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/"
+        "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+        "source": "PBS NewsHour Politics",
+        "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+        "publicationDate": "2026-12-04",
+        "category": "maine",
+        "summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+        "source": "PBS NewsHour Politics",
+        "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+        "publicationDate": "2026-12-04",
+        "category": "John F. Kennedy Center of Performing Arts",
+        "summary": "The decision comes days before the Kennedy Center Honors ceremony on Monday, Dec. 7. The ceremony has already been scheduled to take place at the Capital One Arena in Washington D.C.",
+        "url": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+        "source": "PBS NewsHour Politics",
+        "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+        "publicationDate": "2026-12-04",
+        "category": "Donald Trump news",
+        "summary": "A second federal judge late Thursday blocked President Donald Trump's proposed memorial arch, putting up an additional legal barrier against one of the administration's most contentious projects meant to reshape the nation's capital.",
+        "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+        "source": "PBS NewsHour Politics",
+        "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+        "publicationDate": "2026-12-04",
+        "category": "2026 midterm elections",
+        "summary": "Democrat Jake Johnson was elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad.",
+        "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "The moment gives President Donald Trump an opportunity to begin defining his legacy on foreign policy as he sees it, even as the Iran war remains unresolved and his attempts to broker peace in Ukraine and Gaza have been unsuccessful.",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum"
+    },
+    {
+        "id": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+        "source": "The Hill",
+        "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "The Supreme Court on Friday declined to stop the execution of convicted Fort Hood shooter Nidal Hasan, clearing the way for the U.S. military's first execution by firing squad since World War II. Hasan, 56, is set to be executed at 1 p.m. CST on Saturday at Fort Hood, Texas, the same military base where he fatally shot 13 people...",
+        "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+        "source": "The Hill",
+        "title": "Watch live: Trump helps break ground on Arizona chip factory",
+        "publicationDate": "2026-12-04",
+        "category": "Technology",
+        "summary": "President Trump will deliver remarks in Phoenix on Friday afternoon at a groundbreaking ceremony for the multibillion-dollar expansion of Taiwan Semiconductor Manufacturing Company's Arizona campus. The project is expected to support more than 21,000 direct and indirect jobs, according to a White House official. Trump’s trip to chip country comes amid mounting scrutiny of Nvidia...",
+        "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy/",
+        "source": "The Hill",
+        "title": "Digital IDs raise underage drinking and privacy concerns",
+        "publicationDate": "2026-12-04",
+        "category": "Technology",
+        "summary": "Currently, 22 states offer digital IDs that residents can use instead of a physical driver's license at airports across the country.",
+        "url": "https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy/"
+    },
+    {
+        "id": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/",
+        "source": "The Hill",
+        "title": "John Bolton sentenced to 6 months in prison in classified documents case",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "Former national security adviser John Bolton will not avoid prison time after pleading guilty this summer to retaining sensitive national defense information after leaving the White House, a federal judge in Maryland decided on Friday. Bolton, 78, was sentenced to six months in prison and ordered to pay a $2.25 million fine. He must also forfeit...",
+        "url": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
+        "source": "The Hill",
+        "title": "Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "John Bolton, the former national security adviser for President Trump, received a sentence of six months in prison on Friday after pleading guilty in June to one count of retaining national defense information. Bolton, 78, will be sentenced in federal court in Greenbelt, Md. The former national security adviser sent emails that contained information from classified...",
+        "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+        "source": "New York Times Politics",
+        "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+        "publicationDate": "2026-12-04",
+        "category": "United States Politics and Government",
+        "summary": "The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+        "source": "New York Times Politics",
+        "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+        "source": "New York Times Politics",
+        "title": "Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China",
+        "publicationDate": "2026-12-04",
+        "category": "Foreign Policy",
+        "summary": "The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+        "source": "New York Times Politics",
+        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+        "publicationDate": "2026-12-04",
+        "category": "Foreign Policy",
+        "summary": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+    },
+    {
+        "id": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+        "source": "New York Times Politics",
+        "title": "The Key Moment of Jensen Huang’s Hearing",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "Contradicting his earlier assurances, Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China. Cecilia Kang, who reports on technology and regulatory policy, explains why lawmakers questioned that defense.",
+        "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/",
+        "source": "Washington Post Politics",
+        "title": "Supreme Court declines to halt Fort Hood shooter’s execution by firing squad",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "The Fort Hood gunman was convicted of 13 counts of premeditated murder for the 2009 massacre in Texas.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/04/former-trump-adviser-john-bolton-sentenced-six-months-prison/",
+        "source": "Washington Post Politics",
+        "title": "Former Trump adviser John Bolton sentenced to six months in prison",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "Bolton, who admitted to mishandling classified information, served as national security adviser in Donald Trump’s first term before becoming a critic of the president.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/04/former-trump-adviser-john-bolton-sentenced-six-months-prison/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/04/trumps-maga-inc-super-pac-spent-471-million-before-big-gop-losses/",
+        "source": "Washington Post Politics",
+        "title": "Trump’s super PAC exhausted hundreds of millions before devastating GOP losses",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "In total, MAGA Inc. poured $471 million into midterms races.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-maga-inc-super-pac-spent-471-million-before-big-gop-losses/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/04/trump-says-jensen-huangs-future-should-largely-be-determined-by-lawmakers/",
+        "source": "Washington Post Politics",
+        "title": "Trump says Jensen Huang’s future should largely be determined by lawmakers",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "The statement marked a shift from the president's unbridled support for the Nvidia CEO, whom he continues to defend.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-says-jensen-huangs-future-should-largely-be-determined-by-lawmakers/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/04/trump-tout-us-chipmaking-he-defends-embattled-nvidia-chief/",
+        "source": "Washington Post Politics",
+        "title": "Trump to tout U.S. chipmaking as he defends embattled Nvidia chief",
+        "publicationDate": "2026-12-04",
+        "category": "Technology",
+        "summary": "Trump is scheduled to speak at Taiwan Semiconductor Manufacturing Co.’s sprawling Phoenix campus, where the company already makes Nvidia’s Blackwell chips.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-tout-us-chipmaking-he-defends-embattled-nvidia-chief/"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
         "publicationDate": "2026-12-04",
         "category": "Foreign Policy",
-        "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+        "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
         "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "publicationDate": "2026-12-04",
-        "category": "Foreign Policy",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        "category": "Other",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
@@ -162,58 +342,31 @@
         "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-        "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-        "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-        "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Wall Street set to open lower after new AI fears spook investors",
-        "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
-        "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "FirstFT: Crypto crash",
-        "publicationDate": "2026-12-04",
-        "category": "Other",
-        "summary": "Also in today’s newsletter: Anthropic prepares to join Nasdaq 100 and gold’s weirdness",
-        "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
-        "publicationDate": "2026-12-04",
-        "category": "Defense",
-        "summary": "Paris-based forecaster says artificial intelligence can cause ‘real-world harm’ even as it is driving global economic growth",
-        "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "UK’s growth upgraded most of any G7 country",
+        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
         "publicationDate": "2026-12-04",
         "category": "Foreign Policy",
-        "summary": "OECD now expects GDP to expand 1.6% this year despite Iran war",
-        "url": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1"
+        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+        "publicationDate": "2026-12-04",
+        "category": "Other",
+        "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+        "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "India overhauls tax relief system for offshore transactions",
+        "publicationDate": "2026-12-04",
+        "category": "Economy",
+        "summary": "Narendra Modi’s government is trying to assuage overseas investors who were alarmed about a case involving US investment firm Tiger Global",
+        "url": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
@@ -225,13 +378,22 @@
         "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
     },
     {
-        "id": "R49530",
-        "source": "Congressional Research Service",
-        "title": "Federal Research and Development (R&D) Funding: FY2027 Appropriations",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "The federal government has played a key role in supporting research and development (R&D) efforts that have led to scientific breakthroughs and new technologies, from the internet and communications satellites to defenses against disease. Congress plays a central role in defining the nation’s R&D priorities. Through the appropriations process, in particular, Congress may make decisions affecting the level and...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49530/R49530.2.pdf"
+        "id": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US economy unexpectedly loses 6,000 jobs in November",
+        "publicationDate": "2026-12-04",
+        "category": "Economy",
+        "summary": "Report comes ahead of Federal Reserve meeting next week",
+        "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
+        "source": "Financial Times World",
+        "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+        "publicationDate": "2026-12-04",
+        "category": "Economy",
+        "summary": "Our experts discuss which companies to buy, sell or hold this week",
+        "url": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104"
     },
     {
         "id": "R49529",
@@ -240,7 +402,7 @@
         "publicationDate": "2026-12-03",
         "category": "Other",
         "summary": "Revenues from coal leasing on federal lands support a range of federal and state programs and activities. The Bureau of Land Management (BLM) is the primary federal agency responsible for administering coal lease sales, revenues, and disbursements on federal lands, including on lands managed by other agencies. Over the years, Congress has enacted various laws directing how BLM manages leases, most recently with...",
-        "url": "https://www.congress.gov/crs_external_products/R/HTML/R49529.html"
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49529/R49529.3.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
@@ -259,42 +421,6 @@
         "category": "Other",
         "summary": "This report presents findings from an evaluation of a Yolo County, California, effort to expand services for adults with a history of substance use and recent justice system involvement, with an emphasis on individuals experiencing homelessness.",
         "url": "https://www.rand.org/pubs/research_reports/RRA5324-1.html"
-    },
-    {
-        "id": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
-        "source": "Council on Foreign Relations",
-        "title": "What the NSA’s Post-Quantum Encryption Warning Really Means",
-        "publicationDate": "2026-12-03",
-        "category": "Article",
-        "summary": "U.S. government and tech company warnings have raised further, urgent questions about the security of the cryptographic systems underpinning much of modern life. CFR’s Adam Segal gives his take on what to make of the announcements.",
-        "url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means"
-    },
-    {
-        "id": "https://www.cfr.org/articles/the-next-chip-race-why-america-must-look-beyond-silicon",
-        "source": "Council on Foreign Relations",
-        "title": "The Next Chip Race: Why America Must Look Beyond Silicon",
-        "publicationDate": "2026-12-03",
-        "category": "Foreign Policy",
-        "summary": "Silicon’s physical limitations and China’s growing influence over alternative semiconductor technologies threaten U.S. technological leadership. Washington should prioritize research, domestic manufacturing, and commercialization of emerging semiconductor materials to strengthen national security and maintain America’s competitive edge.",
-        "url": "https://www.cfr.org/articles/the-next-chip-race-why-america-must-look-beyond-silicon"
-    },
-    {
-        "id": "https://www.cfr.org/articles/is-ai-breaking-the-internet",
-        "source": "Council on Foreign Relations",
-        "title": "Is AI Breaking the Internet?",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "Artificial intelligence may be uncovering software vulnerabilities faster than governments and companies can patch them.",
-        "url": "https://www.cfr.org/articles/is-ai-breaking-the-internet"
-    },
-    {
-        "id": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war",
-        "source": "Council on Foreign Relations",
-        "title": "How Congress Can Use the Funding Deadline to Constrain the Iran War",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "Voters made the Iran war a central issue in November, and the December 11 funding deadline is Congress’s first chance to respond. A carefully drafted funding limit would let Democrats act on that verdict without compromising the defense of U.S. forces and allies.",
-        "url": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war"
     },
     {
         "id": "https://www.heritage.org/american-history/commentary/propublicas-smithsonian-expose-good-news-americans",
@@ -432,139 +558,13 @@
         "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/"
     },
     {
-        "id": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-        "source": "NPR Politics",
-        "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-        "publicationDate": "2026-12-03",
-        "category": "Other",
-        "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-        "source": "NPR Politics",
-        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-        "source": "NPR Politics",
-        "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-        "publicationDate": "2026-12-03",
-        "category": "Other",
-        "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
-        "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-        "source": "NPR Politics",
-        "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-        "source": "NPR Politics",
-        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-        "publicationDate": "2026-12-03",
-        "category": "Other",
-        "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
-        "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
-        "source": "PBS NewsHour Politics",
-        "title": "Washington judge halts new ban on transgender girls from girls school sports",
-        "publicationDate": "2026-12-03",
-        "category": "transgender ban",
-        "summary": "Initiative 638 passed in November with 56% of the vote, as Washington joined Arizona, Colorado and Nebraska as the first states with voter-approved measures barring transgender girls and women from some school sports competitions.",
-        "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
-        "source": "PBS NewsHour Politics",
-        "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
-        "publicationDate": "2026-12-03",
-        "category": "Foreign Policy",
-        "summary": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and Republicans suspicious of his testimony and underscored the stakes for American national security. Lisa Desjardins reports.",
-        "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
-        "source": "PBS NewsHour Politics",
-        "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
-        "publicationDate": "2026-12-03",
-        "category": "Foreign Policy",
-        "summary": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks accused Huang of dismissing national security warnings. Sen. Banks joined Geoff Bennett to discuss Huang's testimony and his concerns.",
-        "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
-        "source": "PBS NewsHour Politics",
-        "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
-        "publicationDate": "2026-12-03",
-        "category": "Foreign Policy",
-        "summary": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump.",
-        "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "President Donald Trump on Thursday signed a bill to speed up the federal approval process for energy and infrastructure projects and ensure that new artificial intelligence data centers will not increase electricity bills for consumers, lauding bipartisan support for the measure and framing it as a way to help the U.S. compete with China.",
-        "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/03/jeffries-forms-democratic-task-force-corruption/",
-        "source": "Washington Post Politics",
-        "title": "Jeffries forms Democratic task force on corruption",
-        "publicationDate": "2026-12-03",
-        "category": "Other",
-        "summary": "Democrats promised to investigate the Trump administration, as well as allegations of corruption and abuses of power, while on the campaign trail.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/03/jeffries-forms-democratic-task-force-corruption/"
-    },
-    {
-        "id": "IF13365",
+        "id": "LSB11505",
         "source": "Congressional Research Service",
-        "title": "U.S. Trade Policy and the Role of Congress",
+        "title": "Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress",
         "publicationDate": "2026-12-02",
         "category": "Defense",
-        "summary": "Trade policy shapes the lives of Americans in every state and congressional district. Choices about tariffs, import regulations, trade agreements, export promotion and controls, investment restrictions, and economic sanctions may affect the wages Americans earn and the prices they pay, the competitiveness of U.S. farms and businesses at home and abroad, and the United States’ security and relations with other...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13365/IF13365.3.pdf"
-    },
-    {
-        "id": "R48642",
-        "source": "Congressional Research Service",
-        "title": "U.S. Export Controls and China: Advanced Semiconductors",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "Semiconductors are strategic and uniquely important electronic devices. They are fundamental to most industrial and national security activities and serve as essential building blocks of other technologies, such as artificial intelligence (AI). Policymakers, including top leaders in the United States, the People’s Republic of China (PRC, or China), and elsewhere see semiconductors and AI technologies as critical to...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48642/R48642.10.pdf"
-    },
-    {
-        "id": "R48946",
-        "source": "Congressional Research Service",
-        "title": "National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief",
-        "publicationDate": "2026-12-02",
-        "category": "Defense",
-        "summary": "The National Nuclear Security Administration (NNSA) is a semiautonomous agency within the U.S. Department of Energy (DOE). NNSA is responsible for maintaining the U.S. nuclear weapons stockpile, carrying out nuclear nonproliferation activities and nuclear and radiological emergency response, and providing nuclear reactors and fuel to the U.S. Navy. (For additional information on NNSA and its sites, see CRS Report...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48946/R48946.7.pdf"
-    },
-    {
-        "id": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank",
-        "source": "Council on Foreign Relations",
-        "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO.",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "As hybrid attacks multiply along NATO’s eastern edge, frontline states are hardening their borders and pressing Washington to reaffirm its Article 5 commitments.",
-        "url": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank"
+        "summary": "In recent years, some Members of Congress have considered policy options related to artificial intelligence (AI), social media platforms, and other information and telecommunications technologies. These deliberations may continue to be of interest to the 12th Congress. Members have introduced a wide variety of proposals. Some proposals have focused on competition concerns and sought to amend antitrust and consumer...",
+        "url": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11505/LSB11505.2.pdf"
     },
     {
         "id": "https://www.heritage.org/markets-and-finance/commentary/gdp-rising-so-why-are-families-feeling-squeezed",
@@ -574,15 +574,6 @@
         "category": "Defense",
         "summary": "The midterm elections delivered a message to Washington it had long ignored: People vote on economic realities, not economic datasheets. Affordability was the defining issue that fueled the Democrats’ takeover of Congress. In a Business Insider poll , only 2% of voters described the economy as “excellent.” 59% were “very concerned” about gas prices, 88% were “very or somewhat concerned” about grocery costs, and...",
         "url": "https://www.heritage.org/markets-and-finance/commentary/gdp-rising-so-why-are-families-feeling-squeezed"
-    },
-    {
-        "id": "https://www.heritage.org/technology/commentary/why-china-wants-nvidia-out-just-not-yet",
-        "source": "Heritage Foundation",
-        "title": "Why China Wants Nvidia Out, Just Not Yet",
-        "publicationDate": "2026-12-02",
-        "category": "Foreign Policy",
-        "summary": "Does China desperately want to obtain more advanced U.S. semiconductor chips? Or does it desperately want to keep them out of the country? If you answered “both,” you’d be correct. Shortly before Jensen Huang returned as Nvidia CEO in the wake of reporting about his affair with a Chinese executive at Megaspeed, a Singapore firm suspected of funneling Nvidia chips to China, Anduril founder Palmer Luckey weighed in....",
-        "url": "https://www.heritage.org/technology/commentary/why-china-wants-nvidia-out-just-not-yet"
     },
     {
         "id": "https://ecfr.eu/article/after-the-aftermath-what-chinas-response-to-the-shenzhen-meeting-tells-europe/",
@@ -601,6 +592,15 @@
         "category": "Other",
         "summary": "Charles Grant, director of the Centre for European Reform, spoke to Stella Creasy, MP for Walthamstow and chair of the Labour Movement for Europe about the EU-UK summit. They discussed the potential of the new deal, and what the options are for the future on going beyond the so-called reset. Charles Grant , Stella Creasy 02 December 2026",
         "url": "https://www.cer.eu/media/unpacking-europe-eu-uk-summit-what-happens-next"
+    },
+    {
+        "id": "R49524",
+        "source": "Congressional Research Service",
+        "title": "U.S. Arms Sales Reform: Issues for the 120th Congress",
+        "publicationDate": "2026-12-01",
+        "category": "Defense",
+        "summary": "The U.S. government principally transfers U.S.-origin defense articles (in general terms, weapons, military equipment, and related items), services, and training to foreign partners through Foreign Military Sales (FMS) and Direct Commercial Sales (DCS) pursuant to the Foreign Assistance Act (22 U.S.C. §2151 et seq.) and the Arms Export Control Act (AECA; 22 U.S.C. §2751 et seq.), as amended. In FY2025, FMS...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49524/R49524.2.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4794-1-v2.html",
