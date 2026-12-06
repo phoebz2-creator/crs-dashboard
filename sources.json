@@ -1,5 +1,23 @@
 [
     {
+        "id": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+        "source": "The Hill",
+        "title": "Democratic governors pick Hobbs to lead their campaign arm",
+        "publicationDate": "2026-12-06",
+        "category": "Campaign",
+        "summary": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the DGA with Gov. Maura Healey (Mass.) as her vice chair, the first time two women have led the Democrats’ gubernatorial campaign arm. “After winning...",
+        "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+        "source": "The Hill",
+        "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+        "publicationDate": "2026-12-06",
+        "category": "Defense",
+        "summary": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. “I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure...",
+        "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+    },
+    {
         "id": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
         "source": "The Hill",
         "title": "US military investigating if friendly fire downed F-16 near Iran",
@@ -16,6 +34,24 @@
         "category": "Defense",
         "summary": "The Environmental Protection Agency (EPA) said Saturday that its scientists did not detect an increase in lead after the U.S. Army performed a controlled detonation of old lead munitions in Iowa just before Thanksgiving, prompting backlash from locals and some lawmakers. In a post on the social platform X, the EPA said tests of air,...",
         "url": "https://thehill.com/policy/energy-environment/6261705-iowa-army-munitions-blast-results/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+        "source": "New York Times Politics",
+        "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+        "publicationDate": "2026-12-06",
+        "category": "Defense",
+        "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
+        "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+        "source": "New York Times Politics",
+        "title": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
+        "publicationDate": "2026-12-06",
+        "category": "Defense",
+        "summary": "John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I. over Beijing.",
+        "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
@@ -36,22 +72,85 @@
         "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-        "source": "New York Times Politics",
-        "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
-        "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
-    },
-    {
-        "id": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
-        "source": "Financial Times World",
-        "title": "Venezuelan opposition leader Machado targeted by violent protesters",
+        "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
         "publicationDate": "2026-12-06",
         "category": "Other",
-        "summary": "Government supporters pelt motorcade with stones and throw projectiles in church as formerly exiled leader pushes for elections",
-        "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c"
+        "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+        "publicationDate": "2026-12-06",
+        "category": "Defense",
+        "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "publicationDate": "2026-12-06",
+        "category": "Other",
+        "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "publicationDate": "2026-12-06",
+        "category": "Foreign Policy",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
+        "publicationDate": "2026-12-06",
+        "category": "Other",
+        "summary": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
+        "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Could Buffett have thrived in a post-American world?",
+        "publicationDate": "2026-12-06",
+        "category": "Other",
+        "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+        "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+        "publicationDate": "2026-12-06",
+        "category": "Technology",
+        "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+        "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Le Pen to meet Meloni in surprise rapprochement",
+        "publicationDate": "2026-12-06",
+        "category": "Other",
+        "summary": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
+        "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Wall Street prepares to pull an all-nighter on stock trading",
+        "publicationDate": "2026-12-06",
+        "category": "Other",
+        "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+        "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
@@ -153,24 +252,6 @@
         "url": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
-        "source": "The Hill",
-        "title": "Shrinking US population projection linked to Trump policies sparks alarm",
-        "publicationDate": "2026-12-05",
-        "category": "Administration",
-        "summary": "An analysis finding the U.S. population is projected to shrink for the first time ever, due in part to President Trump’s immigration policies has alarmed lawmakers on both sides of the aisle — even as the GOP disputes the role the White House has played. The report, a joint venture from the center-left Brookings Institution...",
-        "url": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/"
-    },
-    {
-        "id": "https://thehill.com/blogs/blog-briefing-room/6261591-tpusa-expands-phoenix-headquarters/",
-        "source": "The Hill",
-        "title": "Turning Point USA to build new campus Kirk planned before assassination",
-        "publicationDate": "2026-12-05",
-        "category": "Briefing Room",
-        "summary": "Turning Point USA (TPUSA) is planning a large-scale expansion of its Phoenix headquarters, a plan the organization’s late founder, Charlie Kirk, conceptualized, his widow announced Saturday. “One of Charlie’s biggest dreams was to establish a permanent headquarters for TPUSA that would be a destination for people all over the world to visit,” Erika Kirk, TPUSA's...",
-        "url": "https://thehill.com/blogs/blog-briefing-room/6261591-tpusa-expands-phoenix-headquarters/"
-    },
-    {
         "id": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
         "source": "New York Times Politics",
         "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
@@ -178,15 +259,6 @@
         "category": "Defense",
         "summary": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
         "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
-        "source": "New York Times Politics",
-        "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
-        "publicationDate": "2026-12-05",
-        "category": "Defense",
-        "summary": "Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.",
-        "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html"
     },
     {
         "id": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
@@ -243,76 +315,13 @@
         "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "publicationDate": "2026-12-05",
-        "category": "Foreign Policy",
-        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-        "publicationDate": "2026-12-05",
-        "category": "Other",
-        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-        "publicationDate": "2026-12-05",
-        "category": "Healthcare",
-        "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "publicationDate": "2026-12-05",
-        "category": "Other",
-        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-        "publicationDate": "2026-12-05",
-        "category": "Economy",
-        "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-        "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US military executes Fort Hood murderer by firing squad",
-        "publicationDate": "2026-12-05",
+        "id": "R45303",
+        "source": "Congressional Research Service",
+        "title": "India: Religious Freedom Issues",
+        "publicationDate": "2026-12-04",
         "category": "Defense",
-        "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-        "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Mercedes workers agree longer hours to avoid closure of German plants",
-        "publicationDate": "2026-12-05",
-        "category": "Other",
-        "summary": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
-        "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-        "publicationDate": "2026-12-05",
-        "category": "Other",
-        "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-        "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+        "summary": "India is the world’s most populous country, with more than 1.4 billion people, and the world’s fifth-largest economy. Recognizing India’s global importance and growing ability to influence world affairs—and assessing that a stronger and more prosperous and democratic India is good for the United States—the U.S. Congress and five successive U.S. presidential Administrations have acted to both broaden and deepen U.S....",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R45303/R45303.16.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/america-just-passed-the-most-important-energy-law-in-a-generation",
@@ -466,6 +475,42 @@
         "category": "120th Congress",
         "summary": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January.",
         "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term"
+    },
+    {
+        "id": "IF10247",
+        "source": "Congressional Research Service",
+        "title": "U.S.-Indonesia Relations",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Overview With over 285 million citizens, Indonesia is the most populous country in Southeast Asia, the world’s most populous Muslim-majority nation, and the world’s third-largest democracy (after India and the United States). It has the world’s 17th-largest economy—the 7th-largest when ranked by purchasing power parity. The country straddles vital sea lanes and borders the Strait of Malacca, one of the world’s...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10247/IF10247.61.pdf"
+    },
+    {
+        "id": "RL31675",
+        "source": "Congressional Research Service",
+        "title": "Arms Sales: Congressional Review Process",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "This report reviews the process and procedures that apply to congressional consideration of foreign arms sales proposed by the President. This includes consideration of proposals to sell major defense equipment, defense articles and services, or the retransfer of such items to third-party states. Under the Arms Export Control Act (AECA; P.L. 90-629; 22 U.S.C. §§2751 et seq.), the President must formally notify...",
+        "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL31675/RL31675.81.pdf"
+    },
+    {
+        "id": "R49528",
+        "source": "Congressional Research Service",
+        "title": "Measuring the Labor Market Impacts of Artificial Intelligence",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Rapid advancements in the capability and availability of artificial intelligence (AI) have been accompanied by concerns some have raised that these technologies willdisrupt labor markets. Congress has seen proposals related to measuring the impacts of AI on labor markets. For example, some Members have introduced bills that would require the collection of additional data from employers about AI’s workforce impacts,...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49528/R49528.2.pdf"
+    },
+    {
+        "id": "IF13366",
+        "source": "Congressional Research Service",
+        "title": "Congress’s Role in Global U.S. Military Infrastructure and Force Posture",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Congress plays a central role in shaping and supporting the U.S. military’s strategic force posture. Strategic force posture refers to how the Department of Defense (DOD) positions and organizes its forces to deter threats and respond to crises. DOD is “using a secondary Department of War designation” under Executive Order 14347 dated September 5, 2025. Strategy documents published by the Trump Administration,...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13366/IF13366.2.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
