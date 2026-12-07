@@ -1,11 +1,29 @@
 [
     {
+        "id": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/",
+        "source": "The Hill",
+        "title": "Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts'",
+        "publicationDate": "2026-12-07",
+        "category": "Foreign Policy",
+        "summary": "Hugging Face CEO Clement Delangue on Sunday said the scandal surrounding Nvidia Jensen Huang, including questions over whether the company's advanced AI chips were diverted to China, has been a \"trial by headlines, not really based on facts.\" CBS News's Margaret Brennan on \"Face the Nation\" asked Delangue if he still trusts Nvidia with acquiring...",
+        "url": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+        "source": "The Hill",
+        "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+        "publicationDate": "2026-12-07",
+        "category": "Administration",
+        "summary": "The Trump administration is planning to use funds from the $300 million settlement TikTok reached with the Department of Justice (DOJ) to pay for President Trump's triumphal arch and other construction projects across Washington, D.C., according to a new report. The Washington Post on Sunday reported that the plan to channel funds toward the projects...",
+        "url": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/"
+    },
+    {
         "id": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
         "source": "The Hill",
         "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
         "publicationDate": "2026-12-07",
         "category": "Economy",
-        "summary": "President Trump on Sunday blamed the Federal Reserve for a \"dead\" housing market and called for an immediate major rate cut ahead of the central bank's meeting this week, when it is likely to raise its benchmark again to tackle inflation. \"U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT!\" Trump...",
+        "summary": "President Trump on Sunday blamed the Federal Reserve for a “dead” housing market and called for an immediate major rate cut ahead of the central bank’s meeting this week, when it is likely to raise its benchmark again to tackle inflation. “U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT!” Trump...",
         "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
     },
     {
@@ -14,7 +32,7 @@
         "title": "Capito predicts Schumer will 'go out big'",
         "publicationDate": "2026-12-07",
         "category": "Senate",
-        "summary": "Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He's been a longtime leader. He's worked hard, and it's not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement...",
+        "summary": "Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He’s been a longtime leader. He’s worked hard, and it’s not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement...",
         "url": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/"
     },
     {
@@ -25,6 +43,96 @@
         "category": "Compensation for Damages (Law)",
         "summary": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
         "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/06/trump-touts-renderings-lincoln-memorial-promenade-next-dc-project/",
+        "source": "Washington Post Politics",
+        "title": "Trump touts renderings of Lincoln Memorial promenade as next D.C. project",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "The president has said his planned pedestrian walkway will connect the National Mall with the Potomac River.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-touts-renderings-lincoln-memorial-promenade-next-dc-project/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+        "publicationDate": "2026-12-07",
+        "category": "Defense",
+        "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Zelensky warns UK that Russia 'hates you'",
+        "publicationDate": "2026-12-07",
+        "category": "Foreign Policy",
+        "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "publicationDate": "2026-12-07",
+        "category": "Defense",
+        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Wall Street begins 23-hour trading",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "Start of US stock exchange activity moves up to Asia morning",
+        "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US insurer Brighthouse walks away from $4.1bn sale",
+        "publicationDate": "2026-12-07",
+        "category": "Healthcare",
+        "summary": "Private credit firm Aquarian failed to provide binding financial commitment as regulators scrutinise insurance takeover boom",
+        "url": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "Far-right leader Ulrich Siegmund hopes to secure backing of Friedrich Merz’s conservatives in secret ballot",
+        "url": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "The real bad news is wages, not payrolls",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "Plus, the sustainability of the market recovery",
+        "url": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Democrats extend olive branch to Europe after midterms victory",
+        "publicationDate": "2026-12-07",
+        "category": "Economy",
+        "summary": "Also in this newsletter: New plans to shape Europe’s circular economy",
+        "url": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.cfr.org/articles/the-1904-roosevelt-corollary-to-the-monroe-doctrine",
@@ -158,26 +266,8 @@
         "title": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
         "publicationDate": "2026-12-06",
         "category": "Defense",
-        "summary": "U.S. Southern Command (Southcom) on Sunday confirmed that a strike on an alleged drug-smuggling boat in the Caribbean killed two onboard. Joint Task Force Western Hemisphere \"executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean\" on Saturday, according to Southcom. Joint Task Force Western Hemisphere was activated...",
+        "summary": "U.S. Southern Command (Southcom) on Sunday confirmed that a strike on an alleged drug-smuggling boat in the Caribbean killed two people onboard. Joint Task Force Western Hemisphere \"executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean\" on Saturday, according to Southcom. Joint Task Force Western Hemisphere was...",
         "url": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/"
-    },
-    {
-        "id": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
-        "source": "The Hill",
-        "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "The U.S. military disabled a commercial tanker that it said was trying to break the Iran blockade, according to U.S. Central Command (Centcom). Centcom said in a press release that on Sunday in the Gulf of Oman, it “disabled” the commercial tanker “after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to...",
-        "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
-    },
-    {
-        "id": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/",
-        "source": "The Hill",
-        "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "U.S. Central Command (Centcom) on Sunday confirmed that friendly fire struck the U.S. military F-16 fighter jet which went down into the Strait of Hormuz last week. Centcom said in a statement that the incident was \"due to incorrect targeting by another U.S. aircraft,\" according to a preliminary assessment. \"The incident occurred in a highly...",
-        "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
     },
     {
         "id": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html",
@@ -252,42 +342,6 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/06/what-schumers-departure-means-future-democratic-party/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/06/mike-waltz-says-background-war-congress-will-guide-press-secretary-approach/",
-        "source": "Washington Post Politics",
-        "title": "Mike Waltz, new press secretary, says Trump wants a fighter in briefing room",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "The 52-year-old ambassador to the U.N. said his experience a U.S. lawmaker would help him in the job of explaining President Donald Trump’s policies to Americans.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/06/mike-waltz-says-background-war-congress-will-guide-press-secretary-approach/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Eisenkot says he's ready to form Israeli government",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "One year on from Bondi Beach shooting, Australia remembers",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-        "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
         "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "New Yorkers march to honour immigrant chef killed in subway attack",
@@ -295,60 +349,6 @@
         "category": "Other",
         "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
         "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Hamas military chief killed in overnight Gaza strike",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-        "source": "Financial Times World",
-        "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
-        "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
-    },
-    {
-        "id": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
-        "publicationDate": "2026-12-06",
-        "category": "Defense",
-        "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
-        "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
-        "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Washington the focus with Fed rate decision and shutdown threat",
-        "publicationDate": "2026-12-06",
-        "category": "Other",
-        "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
-        "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
-        "publicationDate": "2026-12-06",
-        "category": "Foreign Policy",
-        "summary": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
-        "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
@@ -376,6 +376,15 @@
         "category": "california",
         "summary": "California's Orange County voted Tuesday to drop the movie star's name from its airport after discussing his past racist remarks. Trump had called the decision \"terrible\" and said he was looking into possible federal action.",
         "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
+    },
+    {
+        "id": "R45303",
+        "source": "Congressional Research Service",
+        "title": "India: Religious Freedom Issues",
+        "publicationDate": "2026-12-04",
+        "category": "Defense",
+        "summary": "India is the world’s most populous country, with more than 1.4 billion people, and the world’s fifth-largest economy. Recognizing India’s global importance and growing ability to influence world affairs—and assessing that a stronger and more prosperous and democratic India is good for the United States—the U.S. Congress and five successive U.S. presidential Administrations have acted to both broaden and deepen U.S....",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R45303/R45303.16.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/america-just-passed-the-most-important-energy-law-in-a-generation",
@@ -466,6 +475,42 @@
         "category": "European Power",
         "summary": "Mark Leonard and Jeremy Cliffe are launching ELECTIONS 2027, a special ECFR podcast series taking an in-depth look at the significant elections taking place across Europe in the coming months. In this episode, they welcome Balázs Orbán to discuss the future of the EU",
         "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/"
+    },
+    {
+        "id": "IF10247",
+        "source": "Congressional Research Service",
+        "title": "U.S.-Indonesia Relations",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Overview With over 285 million citizens, Indonesia is the most populous country in Southeast Asia, the world’s most populous Muslim-majority nation, and the world’s third-largest democracy (after India and the United States). It has the world’s 17th-largest economy—the 7th-largest when ranked by purchasing power parity. The country straddles vital sea lanes and borders the Strait of Malacca, one of the world’s...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10247/IF10247.61.pdf"
+    },
+    {
+        "id": "RL31675",
+        "source": "Congressional Research Service",
+        "title": "Arms Sales: Congressional Review Process",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "This report reviews the process and procedures that apply to congressional consideration of foreign arms sales proposed by the President. This includes consideration of proposals to sell major defense equipment, defense articles and services, or the retransfer of such items to third-party states. Under the Arms Export Control Act (AECA; P.L. 90-629; 22 U.S.C. §§2751 et seq.), the President must formally notify...",
+        "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL31675/RL31675.81.pdf"
+    },
+    {
+        "id": "R49528",
+        "source": "Congressional Research Service",
+        "title": "Measuring the Labor Market Impacts of Artificial Intelligence",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Rapid advancements in the capability and availability of artificial intelligence (AI) have been accompanied by concerns some have raised that these technologies willdisrupt labor markets. Congress has seen proposals related to measuring the impacts of AI on labor markets. For example, some Members have introduced bills that would require the collection of additional data from employers about AI’s workforce impacts,...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49528/R49528.2.pdf"
+    },
+    {
+        "id": "IF13366",
+        "source": "Congressional Research Service",
+        "title": "Congress’s Role in Global U.S. Military Infrastructure and Force Posture",
+        "publicationDate": "2026-12-03",
+        "category": "Defense",
+        "summary": "Congress plays a central role in shaping and supporting the U.S. military’s strategic force posture. Strategic force posture refers to how the Department of Defense (DOD) positions and organizes its forces to deter threats and respond to crises. DOD is “using a secondary Department of War designation” under Executive Order 14347 dated September 5, 2025. Strategy documents published by the Trump Administration,...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13366/IF13366.2.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
