@@ -1,5 +1,41 @@
 [
     {
+        "id": "IF10830",
+        "source": "Congressional Research Service",
+        "title": "U.S. Health Care Coverage and Spending",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "In 2025, the United States had an estimated population of 338 million individuals. Most of those individuals had private health insurance or were covered under a federal program (such as Medicare or Medicaid). About 7.9% of the U.S. population was uninsured. Individuals (including those who were uninsured), health insurers, and federal and state governments spent approximately $5.0 trillion on various types of...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10830/IF10830.21.pdf"
+    },
+    {
+        "id": "R40424",
+        "source": "Congressional Research Service",
+        "title": "Senate Committee Funding Requests and Authorizations, 106th-119th Congresses",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "In the Senate, a biennial funding process applies to all Senate committees except Appropriations and Ethics, which have permanent authorizations for their staff and operating expenses. The Senate Committee on Rules and Administration has jurisdiction over committee funding resolutions and issues regulations governing committee funding and staff. On February 27, 2025, the Senate adopted by unanimous consent S.Res....",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R40424/R40424.26.pdf"
+    },
+    {
+        "id": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
+        "source": "RAND Corporation",
+        "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "Using an “if-then” framework, the authors explore artificial intelligence–enabled biological tools’ hazardous capabilities and their risk thresholds, mapping these capabilities to associated policy responses, and recommending risk mitigations.",
+        "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html"
+    },
+    {
+        "id": "https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe",
+        "source": "Council on Foreign Relations",
+        "title": "The Gulf’s Guns-and-Butter Problem Could Ripple Across the Globe",
+        "publicationDate": "2026-12-08",
+        "category": "Economy",
+        "summary": "The prolonged, low-grade conflict between the United States and Iran is draining Gulf budgets and keeping oil prices, inflation, and interest rates higher for longer. Gulf capital is still funding the U.S. AI buildout, but on tighter terms, and China is pitching cheaper alternatives.",
+        "url": "https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe"
+    },
+    {
         "id": "https://www.cfr.org/articles/is-singapore-the-next-ireland",
         "source": "Council on Foreign Relations",
         "title": "Is Singapore the Next Ireland?",
@@ -9,202 +45,418 @@
         "url": "https://www.cfr.org/articles/is-singapore-the-next-ireland"
     },
     {
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-        "source": "NPR Politics",
-        "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+        "id": "https://www.heritage.org/markets-and-finance/commentary/trump-accounts-should-bet-america-not-esg",
+        "source": "Heritage Foundation",
+        "title": "Trump Accounts Should Bet on America, Not ESG",
         "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors"
+        "category": "Economy",
+        "summary": "Since their launch on July 4, Trump Accounts have given millions of American children something no previous generation had: an investment account from the cradle, and with it, an ownership stake in the American economy. The question now is whether Washington keeps those accounts focused on building wealth or lets them become yet another playground for environmental, social and governance politics. Fortunately, the...",
+        "url": "https://www.heritage.org/markets-and-finance/commentary/trump-accounts-should-bet-america-not-esg"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/",
-        "source": "The Hill",
-        "title": "Trump calls Liang Jie Cai's killer an 'animal' who should 'pay a much bigger price'",
-        "publicationDate": "2026-12-08",
-        "category": "Administration",
-        "summary": "President Trump called the three killers of a Chinese immigrant, who died after being brutally attacked on a Brooklyn subway platform in November, an “animal” who should “pay a much bigger price” after Brooklyn prosecutors announced they would be pursuing upgraded murder charges. “I think it's terrible. I think it's terrible. I think it's really...",
-        "url": "https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/"
-    },
-    {
-        "id": "https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/",
-        "source": "The Hill",
-        "title": "Trump attends first Kennedy Center Honors held at different venue",
-        "publicationDate": "2026-12-08",
-        "category": "News",
-        "summary": "President Trump attended the 49th Kennedy Center Honors on Monday, marking the first time in history the event was not hosted at the venue bearing its name. Unlike last year, Trump did not host the annual event but walked the red carpet with first lady Melania Trump. The awards come at a tumultuous time for...",
-        "url": "https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/"
-    },
-    {
-        "id": "https://thehill.com/homenews/house/6264883-nvidia-counsel-huang-affair-testimony/",
-        "source": "The Hill",
-        "title": "Nvidia general counsel says he felt 'not good' after learning of Huang affair",
+        "id": "https://www.hudson.org/foreign-policy/five-fallacies-about-americas-china-hawks-miles-yu",
+        "source": "Hudson Institute",
+        "title": "Five Fallacies about America’s “China Hawks”",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "Newly released testimony from Tim Teter, Nvidia’s general counsel, revealed he didn’t feel \"good\" after learning about CEO Jensen Huang’s extramarital affair with former Megaspeed executive Alice Huang, who U.S. intelligence believes was operating as a Chinese intelligence asset. When asked if he was concerned with allegations Huang attempted to use him to “exert influence”...",
-        "url": "https://thehill.com/homenews/house/6264883-nvidia-counsel-huang-affair-testimony/"
+        "summary": "Five Fallacies about America’s “China Hawks” bbert@hudson.org Tue, 12/08/2026 - 10:58 SVG Commentary Dec 8, 2026 The Washington Times Five Fallacies about America’s “China Hawks” Commercial interests and political expediency distort the debate over confronting Beijing. Miles Yu Senior Fellow and Director, China Center Miles Yu Commentary Caption China’s first Type 076 amphibious assault ship, the Sichuan, is...",
+        "url": "https://www.hudson.org/foreign-policy/five-fallacies-about-americas-china-hawks-miles-yu"
     },
     {
-        "id": "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/",
-        "source": "The Hill",
-        "title": "Federal judge blocks Trump from releasing more unredacted USAID documents",
+        "id": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani",
+        "source": "Hudson Institute",
+        "title": "The Emerging Saudi-Pakistan-Turkiye Nexus",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "The Emerging Saudi-Pakistan-Turkiye Nexus bbert@hudson.org Tue, 12/08/2026 - 10:51 SVG Commentary Jul 29, 2026 GIS Reports The Emerging Saudi-Pakistan-Turkiye Nexus Pakistan is capitalizing on its military ties with Saudi Arabia and Turkiye to gain strategic influence amid Middle East rivalries and economic trade-offs. Husain Haqqani Senior Fellow Husain Haqqani Commentary Caption Foreign ministers from Turkiye,...",
+        "url": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani"
+    },
+    {
+        "id": "https://www.hudson.org/foreign-policy/stability-eludes-bangladesh-election-date-set-husain-haqqani",
+        "source": "Hudson Institute",
+        "title": "Stability Eludes Bangladesh as Election Date Is Set",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "Stability Eludes Bangladesh as Election Date Is Set bbert@hudson.org Tue, 12/08/2026 - 10:47 SVG Commentary Nov 6, 2025 GIS Reports Stability Eludes Bangladesh as Election Date Is Set Ahead of elections, Dhaka is struggling to stabilize the political scene, revive the economy, and manage strained relations with its neighbors. Husain Haqqani Senior Fellow Husain Haqqani Commentary Caption Police intercept the hunger...",
+        "url": "https://www.hudson.org/foreign-policy/stability-eludes-bangladesh-election-date-set-husain-haqqani"
+    },
+    {
+        "id": "https://www.hudson.org/national-security-defense/terrorism-political-unrest-undermine-stability-south-asia-husain-haqqani",
+        "source": "Hudson Institute",
+        "title": "Terrorism and Political Unrest Undermine Stability in South Asia",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "Terrorism and Political Unrest Undermine Stability in South Asia bbert@hudson.org Tue, 12/08/2026 - 10:35 SVG Commentary Mar 3, 2026 GIS Reports Terrorism and Political Unrest Undermine Stability in South Asia South Asia is grappling with geopolitical tensions, political unrest and demographic pressures, all of which are straining the region’s stability. Husain Haqqani Senior Fellow Husain Haqqani Commentary...",
+        "url": "https://www.hudson.org/national-security-defense/terrorism-political-unrest-undermine-stability-south-asia-husain-haqqani"
+    },
+    {
+        "id": "https://cms.hoover.org/news/alliance-civics-academy-newsletter-november-2026",
+        "source": "Hoover Institution",
+        "title": "Alliance for Civics in the Academy Newsletter | November 2026",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Welcome to the August issue of the ACA newsletter! Each month, we focus on a central theme and feature related webinar discussions, resources, and ACA members’ work. We also spotlight past webinar discussions from our series.",
+        "url": "https://cms.hoover.org/news/alliance-civics-academy-newsletter-november-2026"
+    },
+    {
+        "id": "https://cms.hoover.org/events/money-beyond-borders-global-currencies-croesus-crypto",
+        "source": "Hoover Institution",
+        "title": "Money Beyond Borders: Global Currencies From Croesus To Crypto",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Description not available from the source feed.",
+        "url": "https://cms.hoover.org/events/money-beyond-borders-global-currencies-croesus-crypto"
+    },
+    {
+        "id": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/",
+        "source": "European Council on Foreign Relations",
+        "title": "Shockwaves from Saxony-Anhalt: The AfD in power and Europe’s German question",
+        "publicationDate": "2026-12-08",
+        "category": "European Power",
+        "summary": "Merz, Germany and Europe will all feel the impact of the new AfD-led government in Saxony-Anhalt",
+        "url": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/"
+    },
+    {
+        "id": "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/",
+        "source": "European Council on Foreign Relations",
+        "title": "Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe",
+        "publicationDate": "2026-12-08",
+        "category": "European Power",
+        "summary": "Giorgia Meloni’s reconciliation with Marine Le Pen shows how the Italian prime minister can adapt according to the political landscape. Europeans should work to ensure that this pragmatism serves their cooperation efforts",
+        "url": "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/"
+    },
+    {
+        "id": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+        "source": "European Council on Foreign Relations",
+        "title": "The jungle playbook: How the EU can adapt to survive",
+        "publicationDate": "2026-12-08",
+        "category": "European Security",
+        "summary": "In a dangerous world, the EU needs both speed and stamina to survive. Here's how it should build up its institutional muscles, starting with quick fixes and working up to treaty change",
+        "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+        "source": "NPR Politics",
+        "title": "How AOC 'exploded the possibility' of who can be in politics",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+        "source": "NPR Politics",
+        "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Alexandria Ocasio Cortez put an end to speculation about her political future on Tuesday, announcing her plans to run for U.S. Senate in 2028.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+        "source": "NPR Politics",
+        "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+        "source": "NPR Politics",
+        "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+        "source": "NPR Politics",
+        "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
+        "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows",
+        "source": "PBS NewsHour Politics",
+        "title": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
         "publicationDate": "2026-12-08",
         "category": "Foreign Policy",
-        "summary": "A federal judge blocked President Trump and his administration from releasing more unredacted documents related to the now-eliminated U.S. Agency for International Development (USAID). U.S. District Judge Amit Mehta, an Obama-era appointee, asserted in a temporary restraining order that former employees of USAID would “suffer immediate and irreparable harm” with the release of more files,...",
-        "url": "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/"
+        "summary": "Nvidia agreed to \"non-public\" conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the company's top lawyer that was released Monday.",
+        "url": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+        "id": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+        "publicationDate": "2026-12-08",
+        "category": "Economy",
+        "summary": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation.",
+        "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
+        "source": "PBS NewsHour Politics",
+        "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
+        "publicationDate": "2026-12-08",
+        "category": "deportations",
+        "summary": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is a key piece of his administration's deportation strategy.",
+        "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
+        "source": "PBS NewsHour Politics",
+        "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+        "publicationDate": "2026-12-08",
+        "category": "arizona",
+        "summary": "The Supreme Court wrestled Tuesday with a strict Arizona law that requires proof of citizenship for voter registration and voter-roll purges aimed at noncitizens, including close to an election.",
+        "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/empty-2029-picture-frame-lets-trump-bring-a-touch-of-the-apprentice-to-the-white-house",
+        "source": "PBS NewsHour Politics",
+        "title": "Empty 2029 picture frame lets Trump bring a touch of 'The Apprentice' to the White House",
+        "publicationDate": "2026-12-08",
+        "category": "2028 elections",
+        "summary": "President Donald Trump is bringing a touch of \"The Apprentice\" to the coming 2028 race to succeed him — spelling it out on the side of the White House.",
+        "url": "https://www.pbs.org/newshour/politics/empty-2029-picture-frame-lets-trump-bring-a-touch-of-the-apprentice-to-the-white-house"
+    },
+    {
+        "id": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
         "source": "The Hill",
-        "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+        "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+        "publicationDate": "2026-12-08",
+        "category": "Campaign",
+        "summary": "Progressive dreams of capturing the White House in 2028 were upended Tuesday when Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced she would run for the Senate, leaving many on the left stunned, deeply disappointed and scrambling for a new presidential standard-bearer. For months, progressives had envisioned the New York congresswoman as the candidate who could carry their...",
+        "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/"
+    },
+    {
+        "id": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/",
+        "source": "The Hill",
+        "title": "Epidemiologists release measles death criteria, urge CDC to use state counts",
+        "publicationDate": "2026-12-08",
+        "category": "Healthcare",
+        "summary": "Coordinating with the Centers for Disease Control and Prevention (CDC), a national group of state epidemiologists released a new definition for measles deaths, recommending federal authorities accept the counts states provide. The Council of State and Territorial Epidemiologists (CSTE) announced on Monday it was adopting a new definition for measles-associated deaths. Under the new definition,...",
+        "url": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/",
+        "source": "The Hill",
+        "title": "Johnson on Trump using TikTok settlement for arch: 'I have not seen that'",
         "publicationDate": "2026-12-08",
         "category": "Administration",
-        "summary": "President Trump said Monday that he’s “entitled” to use the TikTok settlement money for his planned triumphal arch and other D.C. projects. \"I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington and the triumphal arch would be a tremendous enhancement,\" Trump said on the...",
-        "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/"
+        "summary": "House Speaker Mike Johnson (R-La.) said that he wasn't aware that President Trump is using funds from a settlement with TikTok toward the construction of his triumphal arch. “Are you okay with the White House using three hundred million dollars of this TikTok settlement money to pay for the president's beautification projects around D.C.?” CNN’s...",
+        "url": "https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
-        "source": "New York Times Politics",
-        "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+        "id": "https://thehill.com/policy/sports-gaming/6267073-nfl-smucker-uncrustables-shortage-denver-broncos/",
+        "source": "The Hill",
+        "title": "Did the NFL cause an Uncrustables shortage?",
         "publicationDate": "2026-12-08",
-        "category": "Defense",
-        "summary": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
-        "url": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html"
+        "category": "Sports & Gaming",
+        "summary": "The frozen, crustless peanut butter and jelly sandwiches hit $1 billion in annual sales last year.",
+        "url": "https://thehill.com/policy/sports-gaming/6267073-nfl-smucker-uncrustables-shortage-denver-broncos/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html",
-        "source": "New York Times Politics",
-        "title": "Why Even College-Educated Workers Are Falling Behind",
+        "id": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+        "source": "The Hill",
+        "title": "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday",
         "publicationDate": "2026-12-08",
-        "category": "Colleges and Universities",
-        "summary": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.",
-        "url": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html"
+        "category": "Foreign Policy",
+        "summary": "Israeli Prime Minister Benjamin Netanyahu on Tuesday called on his supporters to protest against the new political coalition set up by his political opponent Gadi Eisenkot outside the Knesset Wednesday night. \"We must do everything we can to stop it,\" Israel's longest-serving prime minister said in a video message to supporters, according to The Times...",
+        "url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
+        "id": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
         "source": "New York Times Politics",
-        "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
+        "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
         "publicationDate": "2026-12-08",
         "category": "United States Politics and Government",
-        "summary": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-        "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html"
+        "summary": "The congresswoman sat at a wooden table at the Queensboro in her video posted on social media.",
+        "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
         "source": "New York Times Politics",
-        "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+        "title": "Republicans With 2028 Aspirations Splinter Over Nvidia Scandal",
         "publicationDate": "2026-12-08",
-        "category": "Computers and the Internet",
-        "summary": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
-        "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+        "category": "United States Politics and Government",
+        "summary": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html",
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html",
         "source": "New York Times Politics",
-        "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
+        "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
         "publicationDate": "2026-12-08",
-        "category": "internal-reader-callout",
-        "summary": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
-        "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html"
+        "category": "Elections",
+        "summary": "A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/07/democrats-vow-investigate-trumps-use-tiktok-funds-his-projects/",
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+        "source": "New York Times Politics",
+        "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+        "publicationDate": "2026-12-08",
+        "category": "Ocasio-Cortez",
+        "summary": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+        "source": "New York Times Politics",
+        "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
+        "publicationDate": "2026-12-08",
+        "category": "United States Politics and Government",
+        "summary": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
         "source": "Washington Post Politics",
-        "title": "Democrats vow to investigate Trump’s use of TikTok funds for his projects",
+        "title": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
         "publicationDate": "2026-12-08",
         "category": "Other",
-        "summary": "Lawmakers questioned the legality of diverting $300 million from a federal settlement over children's privacy to fund the president's construction projects.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/07/democrats-vow-investigate-trumps-use-tiktok-funds-his-projects/"
+        "summary": "Rep. Alexandria Ocasio-Cortez of New York has been a leader among the Democrats’ young, progressive stars.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
+        "source": "Washington Post Politics",
+        "title": "U.S.-Israeli security plan likely to be cut from Pentagon policy bill",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "The proposals, seeking to expand intelligence sharing and further integrate the two countries’ defense sectors, have encountered skepticism in Congress.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/",
+        "source": "Washington Post Politics",
+        "title": "Steven Cheung, Trump’s combative communications director, is leaving",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Cheung is one of President Donald Trump’s longest-serving political aides.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/california-gov-gavin-newsom-fundraises-off-aoc-announcement/",
+        "source": "Washington Post Politics",
+        "title": "California Gov. Gavin Newsom fundraises off AOC announcement",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "The donations are split between her Senate run and Newsom’s political action committee that supports Democrats.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/california-gov-gavin-newsom-fundraises-off-aoc-announcement/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/",
+        "source": "Washington Post Politics",
+        "title": "Why Ocasio-Cortez’s Senate run is a big deal in Democratic politics",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "One of the left’s most prominent figures could become even more so.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Germany facing watershed as far-right AfD nears real power for first time",
+        "title": "Far right takes power in German state for first time since World War Two",
         "publicationDate": "2026-12-08",
         "category": "Other",
-        "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
         "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Two years after Assad, optimism gives way to realism in Syria",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "publicationDate": "2026-12-08",
-        "category": "Economy",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "North Koreans told to use app to donate for warships",
-        "publicationDate": "2026-12-08",
-        "category": "Economy",
-        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit",
-        "url": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Australia arrests man over alleged spying for China",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "publicationDate": "2026-12-08",
         "category": "Foreign Policy",
-        "summary": "Federal police say accountant will be charged with providing information to Ministry of State Security",
-        "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1"
+        "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
+        "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
         "publicationDate": "2026-12-08",
         "category": "Other",
-        "summary": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
-        "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+        "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte",
+        "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
         "publicationDate": "2026-12-08",
         "category": "Foreign Policy",
-        "summary": "Also in this newsletter: Europeans are wary of Trump, Putin — and von der Leyen",
-        "url": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1"
+        "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "FirstFT: Chinese smugglers reroute AI chips through Europe",
+        "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+        "publicationDate": "2026-12-08",
+        "category": "Foreign Policy",
+        "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+        "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "MPs approve £3bn plan for first phase of Westminster restoration",
         "publicationDate": "2026-12-08",
         "category": "Other",
-        "summary": "Also in today’s newsletter: Brexit overhaul support and clothing sector crisis",
-        "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1"
+        "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
+        "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Letter bombs fuel fears over dissident Irish republicans",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer’s home",
+        "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+        "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+        "publicationDate": "2026-12-08",
+        "category": "Foreign Policy",
+        "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
+        "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1"
+    },
+    {
+        "id": "IF10015",
+        "source": "Congressional Research Service",
+        "title": "Congressional Oversight and Investigations",
+        "publicationDate": "2026-12-07",
+        "category": "Other",
+        "summary": "Congress conducts oversight through the review, monitoring, and supervision of agencies, programs, and other entities. Oversight can be part of virtually any legislative activity and exercised through a wide variety of channels, organizations, and structures. These activities range from formal activities (e.g., committee hearings, statutorily mandated reviews, and casework on behalf of constituents) to less formal...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10015/IF10015.7.pdf"
     },
     {
         "id": "R49531",
@@ -213,7 +465,7 @@
         "publicationDate": "2026-12-07",
         "category": "Healthcare",
         "summary": "The second Donald Trump Administration has taken various administrative actions—including issuing new agency guidance and rulemaking—intended to reduce access to public benefits for certain noncitizens. These actions have raised questions about the status of noncitizen eligibility for federal housing programs. Noncitizen eligibility for federal housing assistance is largely governed by two laws: Section 214 of the...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49531/R49531.1.pdf"
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49531/R49531.2.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/eisenkot-takes-a-key-step-toward-leading-israel-and-tough-tests-ahead",
@@ -241,15 +493,6 @@
         "category": "Foreign Policy",
         "summary": "Countries like India openly critiqued U.S. hypocrisy long before it was in vogue—and proved that only a liberal order could accommodate such debate.",
         "url": "https://www.cfr.org/articles/how-liberal-is-the-liberal-international-order"
-    },
-    {
-        "id": "https://www.cfr.org/articles/us-china-relations",
-        "source": "Council on Foreign Relations",
-        "title": "U.S.-China Relations",
-        "publicationDate": "2026-12-07",
-        "category": "Foreign Policy",
-        "summary": "1949 – 2026 The United States and China have one of the world’s most important and complex bilateral relationships. Since 1949, the countries have experienced periods of both tension and cooperation over issues including trade, climate change, and Taiwan.",
-        "url": "https://www.cfr.org/articles/us-china-relations"
     },
     {
         "id": "https://www.heritage.org/international-economies/report/brussels-thinks-trump-weakened-the-eus-new-tech-tax-costly",
@@ -284,44 +527,8 @@
         "title": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again",
         "publicationDate": "2026-12-07",
         "category": "Other",
-        "summary": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again bbert@hudson.org Mon, 12/07/2026 - 15:35 SVG Reports Dec 7, 2026 IPWatchdog It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again Devlin Hartline Senior Fellow Devlin Hartline Reports Caption Security guards stand in front of the Ninth US Circuit Court of Appeals on June 12, 2017, in San Francisco, California. (Getty Images) Toggle Table of...",
+        "summary": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again bbert@hudson.org Mon, 12/07/2026 - 15:35 SVG Commentary Dec 7, 2026 IPWatchdog It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again Devlin Hartline Senior Fellow Devlin Hartline Commentary Caption Security guards stand in front of the Ninth US Circuit Court of Appeals on June 12, 2017, in San Francisco, California. (Getty Images) Toggle...",
         "url": "https://www.hudson.org/intellectual-property/its-time-ninth-circuit-rein-rogers-test-again-devlin-hartline"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/west-needs-united-response-russian-hybrid-warfare-damien-cristofari",
-        "source": "Hudson Institute",
-        "title": "The West Needs a United Response to Russian Hybrid Warfare",
-        "publicationDate": "2026-12-07",
-        "category": "Defense",
-        "summary": "The West Needs a United Response to Russian Hybrid Warfare bbert@hudson.org Mon, 12/07/2026 - 14:59 SVG Reports Dec 7, 2026 Hudson Institute The West Needs a United Response to Russian Hybrid Warfare Damien Cristofari Visiting Senior Fellow Damien Cristofari Reports Caption Police and army inspect damage to a house destroyed by debris from a shot-down Russian drone in the village of Wyryki-Wola, Poland, on...",
-        "url": "https://www.hudson.org/national-security-defense/west-needs-united-response-russian-hybrid-warfare-damien-cristofari"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/hr-mcmasters-advice-nato-if-russias-war-ukraine-spreads-hr-mcmaster",
-        "source": "Hudson Institute",
-        "title": "Advice for NATO If Russia’s War in Ukraine Spreads",
-        "publicationDate": "2026-12-07",
-        "category": "Defense",
-        "summary": "Advice for NATO If Russia’s War in Ukraine Spreads bbert@hudson.org Mon, 12/07/2026 - 14:30 SVG In the Media Dec 3, 2026 CBS Advice for NATO If Russia’s War in Ukraine Spreads H.R. McMaster Chair of the Advisory Board, Japan Chair H.R. McMaster In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to LinkedIn LinkedIn Share...",
-        "url": "https://www.hudson.org/national-security-defense/hr-mcmasters-advice-nato-if-russias-war-ukraine-spreads-hr-mcmaster"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/trumps-california-visit-americas-semiconductor-strategy-global-threat-rebeccah-heinrichs",
-        "source": "Hudson Institute",
-        "title": "Trump’s California Visit, America’s Semiconductor Strategy, and the Global Threat Environement",
-        "publicationDate": "2026-12-07",
-        "category": "Defense",
-        "summary": "Trump’s California Visit, America’s Semiconductor Strategy, and the Global Threat Environement bbert@hudson.org Mon, 12/07/2026 - 13:20 SVG In the Media Dec 7, 2026 Scott Jennings Show Trump’s California Visit, America’s Semiconductor Strategy, and the Global Threat Environement Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via...",
-        "url": "https://www.hudson.org/national-security-defense/trumps-california-visit-americas-semiconductor-strategy-global-threat-rebeccah-heinrichs"
-    },
-    {
-        "id": "https://www.hudson.org/foreign-policy/pentagon-funding-peace-through-strength-new-chip-plant-rebeccah-heinrichs",
-        "source": "Hudson Institute",
-        "title": "Pentagon Funding, Peace Through Strength, and a New Chip Plant",
-        "publicationDate": "2026-12-07",
-        "category": "Defense",
-        "summary": "Pentagon Funding, Peace Through Strength, and a New Chip Plant bbert@hudson.org Mon, 12/07/2026 - 12:55 SVG In the Media Dec 4, 2026 Fox News Pentagon Funding, Peace Through Strength, and a New Chip Plant Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via Fox News) Toggle Table of Contents Contents Contents Share to Twitter...",
-        "url": "https://www.hudson.org/foreign-policy/pentagon-funding-peace-through-strength-new-chip-plant-rebeccah-heinrichs"
     },
     {
         "id": "https://cms.hoover.org/research/car-batteries-are-one-thing-life-saving-drugs-are-different",
@@ -351,24 +558,6 @@
         "url": "https://cms.hoover.org/research/fixing-public-pensions-state-example"
     },
     {
-        "id": "https://cms.hoover.org/research/if-youre-against-data-centers-what-are-you",
-        "source": "Hoover Institution",
-        "title": "If You’re Against Data Centers, What Are You For?",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "It seems anti-progressives want America to build nothing.",
-        "url": "https://cms.hoover.org/research/if-youre-against-data-centers-what-are-you"
-    },
-    {
-        "id": "https://cms.hoover.org/plus/research/fragility-tyranny",
-        "source": "Hoover Institution",
-        "title": "The Fragility of Tyranny",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "Beneath their tough, iron-fist exterior, are authoritarian regimes far more fragile than they appear?",
-        "url": "https://cms.hoover.org/plus/research/fragility-tyranny"
-    },
-    {
         "id": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/",
         "source": "European Council on Foreign Relations",
         "title": "Lost in ratification: How to build support for EU enlargement in France",
@@ -378,148 +567,13 @@
         "url": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/"
     },
     {
-        "id": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-        "source": "NPR Politics",
-        "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
-        "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez",
-        "source": "NPR Politics",
-        "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
-        "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-        "source": "NPR Politics",
-        "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-        "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-        "source": "NPR Politics",
-        "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
-        "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
-        "source": "PBS NewsHour Politics",
-        "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
-        "publicationDate": "2026-12-07",
-        "category": "Defense",
-        "summary": "The new majority also wants to \"stop funding that damn war, get people's gas prices lower, and get us out of that mess\" in Iran, Schumer told The Associated Press.",
-        "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
-        "publicationDate": "2026-12-07",
-        "category": "Donald Trump news",
-        "summary": "The Trump administration has secretly tapped at least $300 million in settlement payments from TikTok and other defendants to fund the president's controversial makeover of Washington, including the White House ballroom and his proposed triumphal arch. That's according to a new report from The New York Times. Geoff Bennett discussed the story with its lead reporter, David Fahrenthold.",
-        "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-schumers-retirement-plan",
-        "source": "PBS NewsHour Politics",
-        "title": "Tamara Keith and Amy Walter on Schumer's retirement plan",
-        "publicationDate": "2026-12-07",
-        "category": "Politics Monday",
-        "summary": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join Amna Nawaz to discuss the latest political news, including Senate Democratic Leader Chuck Schumer announcing that he'll retire at the end of his term, the race to avert a government shutdown as Friday's funding deadline approaches and the new White House press secretary.",
-        "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-schumers-retirement-plan"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
-        "source": "PBS NewsHour Politics",
-        "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
-        "publicationDate": "2026-12-07",
-        "category": "Cyril Ramaphosa",
-        "summary": "The U.S. decision stems from a major diplomatic falling-out between the countries since President Donald Trump returned to office.",
-        "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/watch-live-trump-bestows-kennedy-center-honors-medallions-on-this-years-awardees",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: Trump bestows Kennedy Center Honors Medallions on this year's awardees",
-        "publicationDate": "2026-12-07",
-        "category": "Donald Trump news",
-        "summary": "On Monday, in an arena a couple of miles away from the center, the president is set to celebrate the artists receiving the 2026 Kennedy Center Honors.",
-        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-bestows-kennedy-center-honors-medallions-on-this-years-awardees"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/07/schumer-sets-democratic-agenda-economic-populism-with-middle-american-flavor/",
-        "source": "Washington Post Politics",
-        "title": "Schumer sets Democratic agenda: ‘Economic populism with a middle-American flavor’",
-        "publicationDate": "2026-12-07",
-        "category": "Healthcare",
-        "summary": "The incoming Senate majority leader vows to push for Dreamers, ban stock trading by government officials and restore Medicaid cuts in the first 100 days of the session.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/07/schumer-sets-democratic-agenda-economic-populism-with-middle-american-flavor/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/07/chuck-schumer-lays-out-democratic-majoritys-agenda-next-congress/",
-        "source": "Washington Post Politics",
-        "title": "Chuck Schumer lays out Democratic majority’s agenda for next Congress",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "The party’s Senate leader acknowledged President Donald Trump could veto much of the plan.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/07/chuck-schumer-lays-out-democratic-majoritys-agenda-next-congress/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/07/dolan-gives-trump-knicks-finals-ring-players-set-skip-white-house/",
-        "source": "Washington Post Politics",
-        "title": "Trump gets Knicks championship ring as players are set to skip White House",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "James Dolan, the owner of the defending NBA champions, gave the ring and a customized jersey to the president on Monday.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/07/dolan-gives-trump-knicks-finals-ring-players-set-skip-white-house/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/",
-        "source": "Washington Post Politics",
-        "title": "Supreme Court wrestles with parents’ right to challenge law involving runaway trans minors",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "Justices seemed divided on how to move forward on the case, even though the conservative majority has in recent years sympathized with arguments that expanded parental rights.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/"
-    },
-    {
-        "id": "R45303",
+        "id": "IF13369",
         "source": "Congressional Research Service",
-        "title": "India: Religious Freedom Issues",
+        "title": "Country-of-Origin Labeling (COOL) Requirements for Beef Products",
         "publicationDate": "2026-12-04",
-        "category": "Defense",
-        "summary": "India is the world’s most populous country, with more than 1.4 billion people, and the world’s fifth-largest economy. Recognizing India’s global importance and growing ability to influence world affairs—and assessing that a stronger and more prosperous and democratic India is good for the United States—the U.S. Congress and five successive U.S. presidential Administrations have acted to both broaden and deepen U.S....",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R45303/R45303.18.pdf"
-    },
-    {
-        "id": "R47639",
-        "source": "Congressional Research Service",
-        "title": "Presidential Medal of Freedom",
-        "publicationDate": "2026-12-04",
-        "category": "Technology",
-        "summary": "The Presidential Medal of Freedom is considered the U.S. government’s highest civilian honor. Awarded by the President, it is often presented to individuals to recognize a lifetime of significant achievements in the arts, public service, science, or other fields. Created by President Harry S. Truman in 1945 as the Medal of Freedom, the medal was renamed by President John F. Kennedy in 1963 as the Presidential Medal...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R47639/R47639.25.pdf"
-    },
-    {
-        "id": "R48956",
-        "source": "Congressional Research Service",
-        "title": "National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations",
-        "publicationDate": "2026-12-04",
-        "category": "Economy",
-        "summary": "Congress typically considers 12 distinct appropriations measures on an annual basis to fund federal programs and activities. Between FY2008 and FY2025, one of these measures was the Department of State, Foreign Operations, and Related Programs (SFOPS) appropriations. Beginning in FY2026, Congress retitled this measure as the National Security, Department of State, and Related Programs (NSRP) appropriations. The...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48956/R48956.7.pdf"
+        "category": "Foreign Policy",
+        "summary": "Imported beef is subject to U.S. laws and regulations governing the safety and accurate labeling of food products. These laws and regulations are enforced by different agencies, including U.S. Customs and Border Protection (CBP) and the U.S. Department of Agriculture (USDA) Food Safety and Inspection Service (FSIS). For imported beef, CBP enforces the Tariff Act of 1930’s (Tariff Act’s) requirements, while FSIS...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13369/IF13369.2.pdf"
     },
     {
         "id": "https://www.heritage.org/election-integrity/report/documentary-proof-citizenship-and-citizenship-verification-the-states",
@@ -531,15 +585,6 @@
         "url": "https://www.heritage.org/election-integrity/report/documentary-proof-citizenship-and-citizenship-verification-the-states"
     },
     {
-        "id": "https://www.heritage.org/progressivism/commentary/wisconsin-voters-pass-anti-dei-amendment-signaling-merit-and",
-        "source": "Heritage Foundation",
-        "title": "Wisconsin Voters Pass Anti-DEI Amendment, Signaling That Merit Is In and Discrimination Out",
-        "publicationDate": "2026-12-04",
-        "category": "Economy",
-        "summary": "Conservatives didn’t have much to cheer on Election Day, but there were some bright spots, particularly when it came to ballot questions. Take Wisconsin, where voters approved an amendment to their state constitution prohibiting state and local governments from discriminating against or granting preferential treatment based on race, sex, color, ethnicity or national origin. While the constitutional amendment...",
-        "url": "https://www.heritage.org/progressivism/commentary/wisconsin-voters-pass-anti-dei-amendment-signaling-merit-and"
-    },
-    {
         "id": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/",
         "source": "European Council on Foreign Relations",
         "title": "The bear’s new claws: Russia’s military after Ukraine",
@@ -547,15 +592,6 @@
         "category": "Defense",
         "summary": "The war in Ukraine has degraded Russia's army but also forced it to adapt. A mass drone army is emerging, and Europe is not ready for it. Europeans must change how their own forces fight",
         "url": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/"
-    },
-    {
-        "id": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/",
-        "source": "European Council on Foreign Relations",
-        "title": "The new right’s vision for Europe",
-        "publicationDate": "2026-12-04",
-        "category": "European Power",
-        "summary": "Mark Leonard and Jeremy Cliffe are launching ELECTIONS 2027, a special ECFR podcast series taking an in-depth look at the significant elections taking place across Europe in the coming months. In this episode, they welcome Balázs Orbán to discuss the future of the EU",
-        "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
@@ -574,24 +610,6 @@
         "category": "Other",
         "summary": "This report presents findings from an evaluation of a Yolo County, California, effort to expand services for adults with a history of substance use and recent justice system involvement, with an emphasis on individuals experiencing homelessness.",
         "url": "https://www.rand.org/pubs/research_reports/RRA5324-1.html"
-    },
-    {
-        "id": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/",
-        "source": "European Council on Foreign Relations",
-        "title": "Two years on: How Europeans can help Syria’s transition hold",
-        "publicationDate": "2026-12-03",
-        "category": "Defense",
-        "summary": "Syria has made significant progress in the two years since Assad’s fall, but economic hardship, centralised power and Israeli military action are feeding ongoing challenges",
-        "url": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/"
-    },
-    {
-        "id": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/",
-        "source": "European Council on Foreign Relations",
-        "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
-        "publicationDate": "2026-12-03",
-        "category": "Foreign Policy",
-        "summary": "An American-led consortium is buying Lukoil’s foreign assets—and the buyers make for an intriguing bunch. Europe can still intervene before the sale closes",
-        "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/"
     },
     {
         "id": "https://www.cer.eu/media/unpacking-europe-eu-uk-summit-what-happens-next",
@@ -621,15 +639,6 @@
         "url": "https://www.rand.org/pubs/research_reports/RRA4955-1.html"
     },
     {
-        "id": "https://www.rand.org/pubs/research_reports/RRA5067-1.html",
-        "source": "RAND Corporation",
-        "title": "Evaluation of Los Angeles County’s 2026 Take Action for Mental Health Social Marketing Campaign",
-        "publicationDate": "2026-11-30",
-        "category": "Healthcare",
-        "summary": "This report describes the evaluation of the Los Angeles County Department of Mental Health’s 2026 Take Action for Mental Health social marketing campaign. The authors highlight key findings and offer recommendations for future efforts.",
-        "url": "https://www.rand.org/pubs/research_reports/RRA5067-1.html"
-    },
-    {
         "id": "https://www.cer.eu/media/euronews-new-eu-uk-deal-really-win-win",
         "source": "Centre for European Reform",
         "title": "Euronews: Is the new EU-UK deal really a win-win?",
@@ -646,15 +655,6 @@
         "category": "Other",
         "summary": "\"It's nothing very dramatic in the short term. It's just a deal to remove some of the technical barriers that have made life difficult for between the EU and the UK, particularly youth mobility. The trade of agricultural produce, emissions trading and so on. These are fairly minor things. They're not going to change, change the world. But what's more interesting, more important, is that they pave the way for a more...",
         "url": "https://www.cer.eu/media/cnn-eu-and-uk-leaders-reach-landmark-deal"
-    },
-    {
-        "id": "R49498",
-        "source": "Congressional Research Service",
-        "title": "Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions",
-        "publicationDate": "2026-10-30",
-        "category": "Other",
-        "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA; S. 5653) was introduced on September 30, 2026. The bill, as introduced, contains seven titles within two divisions, which aim to reform certain federal environmental review and permitting processes to expedite a wide range of project types, with an emphasis on energy-related projects. Some Members have shown sustained interest over several...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49498/R49498.7.pdf"
     },
     {
         "id": "https://www.cer.eu/friends-cer-notes-brussels-october-2026",
