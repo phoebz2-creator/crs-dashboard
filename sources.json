@@ -1,21 +1,201 @@
 [
     {
-        "id": "IF10830",
-        "source": "Congressional Research Service",
-        "title": "U.S. Health Care Coverage and Spending",
-        "publicationDate": "2026-12-08",
-        "category": "Defense",
-        "summary": "In 2025, the United States had an estimated population of 338 million individuals. Most of those individuals had private health insurance or were covered under a federal program (such as Medicare or Medicaid). About 7.9% of the U.S. population was uninsured. Individuals (including those who were uninsured), health insurers, and federal and state governments spent approximately $5.0 trillion on various types of...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10830/IF10830.21.pdf"
+        "id": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+        "source": "The Hill",
+        "title": "Senate unveils text of bill to avert shutdown",
+        "publicationDate": "2026-12-09",
+        "category": "Healthcare",
+        "summary": "Senate leaders Tuesday night released the legislative text for a short-term funding measure, or continuing resolution, that also contains some health care provisions. Lawmakers are racing against the clock to pull a bipartisan deal together on funding extensions and some additional measures before a Friday deadline. But senators had discussed attaching other major legislation including...",
+        "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
     },
     {
-        "id": "R40424",
+        "id": "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/",
+        "source": "The Hill",
+        "title": "State Department responding to cyberattack on unclassified system",
+        "publicationDate": "2026-12-09",
+        "category": "Technology",
+        "summary": "The State Department has shut down a global payment tool used by U.S. embassies following a cyberattack that could have compromised sensitive information about American government operations overseas. The breach occurred roughly two weeks ago and forced the department to take its Secure HTTP Internet File Transfer System (SHIFTS) offline, NBC News reported Tuesday, citing...",
+        "url": "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/"
+    },
+    {
+        "id": "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/",
+        "source": "The Hill",
+        "title": "Wilmington library asks officials to find another site for Biden Presidential Center",
+        "publicationDate": "2026-12-09",
+        "category": "State Watch",
+        "summary": "The Wilmington Public Library’s board is reportedly pushing back on a plan for former President Biden’s presidential library to be housed in the downtown Wilmington, Del. building. In a Tuesday statement, members of the Wilmington Public Library’s board said they thought they and the Joe & Jill Biden Foundation were previously in “good faith discussions”...",
+        "url": "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/",
+        "source": "The Hill",
+        "title": "US agency ends requirement on employers reporting data on race, sex of workers",
+        "publicationDate": "2026-12-09",
+        "category": "Administration",
+        "summary": "The Equal Employment Opportunities Commission (EEOC) voted Tuesday to eliminate a decades-old requirement that employers report the racial and gender makeup of their workforces, marking the latest step in the Trump administration’s crackdown on workplace diversity initiatives. The Republican-led commission voted 2-1 to finalize a rule ending what is known as EEO-1 reporting, which has...",
+        "url": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/"
+    },
+    {
+        "id": "https://thehill.com/homenews/house/6267708-pelosi-farewell-speech-ai-warning/",
+        "source": "The Hill",
+        "title": "Pelosi bids farewell after historic run with warning about AI and tech ‘elite’: ‘We must be clear-eyed'",
+        "publicationDate": "2026-12-09",
+        "category": "Defense",
+        "summary": "Rep. Nancy Pelosi (D-Calif.) bid a formal farewell to Congress on Tuesday, capping a historic career on Capitol Hill with a warning about the dangers of artificial intelligence. Pelosi has represented San Francisco, the global epicenter of computer technology, for almost 40 years, throughout which she has largely championed the industry as a machine of...",
+        "url": "https://thehill.com/homenews/house/6267708-pelosi-farewell-speech-ai-warning/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html",
+        "source": "New York Times Politics",
+        "title": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
+        "publicationDate": "2026-12-09",
+        "category": "Biden",
+        "summary": "A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
+        "source": "New York Times Politics",
+        "title": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
+        "publicationDate": "2026-12-09",
+        "category": "United States Politics and Government",
+        "summary": "The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+        "source": "New York Times Politics",
+        "title": "How AOC Decided to Run for Senate Instead of for President",
+        "publicationDate": "2026-12-09",
+        "category": "live-detached",
+        "summary": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+        "source": "Washington Post Politics",
+        "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+        "publicationDate": "2026-12-09",
+        "category": "Defense",
+        "summary": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
+        "source": "Washington Post Politics",
+        "title": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Rep. Alexandria Ocasio-Cortez of New York has been a leader among the Democrats’ young, progressive stars.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/",
+        "source": "Washington Post Politics",
+        "title": "Pelosi bids farewell to Congress after nearly 40 years in the House",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "The former House speaker celebrated the swelling ranks of women in the chamber and urged a focus on working families.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/",
+        "source": "Washington Post Politics",
+        "title": "Justice Dept. moves to wipe Peter Navarro’s convictions over Jan. 6 subpoena",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "The motion comes as Democrats are on the verge of reclaiming subpoena power in Congress.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
+        "source": "Washington Post Politics",
+        "title": "Netanyahu-backed proposal cut from Pentagon policy bill",
+        "publicationDate": "2026-12-09",
+        "category": "Defense",
+        "summary": "The Israeli leader and pro-Israel lobbyists lost a major battle to integrate the defense industries of Israel and U.S., a plan that critics in Congress called a security risk.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
+    },
+    {
+        "id": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Also in today’s newsletter: NSA’s AI warning and Polymarket’s fundraising",
+        "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Pakistan and Afghanistan trade attacks after copper mine assault",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Dozens killed after Islamabad blames Taliban for backing attack on Reko Diq project",
+        "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "The rating agencies fuelling the AI boom",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Investment grade-rated deals are helping private capital pour into AI. How sturdy are the ratings?",
+        "url": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "‘Like the Mary Celeste’: English mayoralty’s inactivity sparks concern",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Local government officials have launched a formal ‘best value’ probe following complaints of inaction and stonewalling",
+        "url": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/4794d11a-11b6-46c0-b6d6-a0074860a61e?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "M&S is giving British board pay a helpful makeover",
+        "publicationDate": "2026-12-09",
+        "category": "Other",
+        "summary": "Directors’ pay in the UK trails peers in most of Europe as well as across the Atlantic",
+        "url": "https://www.ft.com/content/4794d11a-11b6-46c0-b6d6-a0074860a61e?syn-25a6b1a6=1"
+    },
+    {
+        "id": "R49532",
         "source": "Congressional Research Service",
-        "title": "Senate Committee Funding Requests and Authorizations, 106th-119th Congresses",
+        "title": "Long-Duration Energy Storage and the Electric Grid: Considerations for Congress",
+        "publicationDate": "2026-12-08",
+        "category": "Economy",
+        "summary": "Electricity is central to modern life and the economy, yet the United States is projected to be at increased risk of power supply shortfalls in the next decade that could lead to outages and rising electricity costs. Congress could explore whether, and to what extent, long-duration energy storage (LDES) may contribute to improved grid reliability and help avoid or offset rising electricity costs for the electric...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49532/R49532.2.pdf"
+    },
+    {
+        "id": "IN12761",
+        "source": "Congressional Research Service",
+        "title": "2030 Decennial Census: Overview and Recent Developments",
+        "publicationDate": "2026-12-08",
+        "category": "Foreign Policy",
+        "summary": "The U.S. Census Bureau conducts the decennial census of housing and population, which aims to count every person in the United States and its territories every 10 years. The decennial census is mandated by Article I, Section 2 of the U.S. Constitution, to serve as the basis for apportionment of seats in the House of Representatives. Preparations for each decennial census typically begin more than 10 years before...",
+        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12761/IN12761.1.pdf"
+    },
+    {
+        "id": "IF13370",
+        "source": "Congressional Research Service",
+        "title": "Government Service Delivery Improvement Act: Brief Overview",
+        "publicationDate": "2026-12-08",
+        "category": "Economy",
+        "summary": "Congress routinely legislates on topics regarding specific programs and agencies, including their activities, purposes, organization, and budgetary resources. Collectively, these kinds of statutory provisions provide for the design and delivery of services, often in detail. With enactment in 2025 of the Government Service Delivery Improvement Act (GSDIA), Congress established an additional statutory framework that...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13370/IF13370.1.pdf"
+    },
+    {
+        "id": "RS20722",
+        "source": "Congressional Research Service",
+        "title": "The First Day of a New Congress: A Guide to Proceedings on the Senate Floor",
         "publicationDate": "2026-12-08",
         "category": "Other",
-        "summary": "In the Senate, a biennial funding process applies to all Senate committees except Appropriations and Ethics, which have permanent authorizations for their staff and operating expenses. The Senate Committee on Rules and Administration has jurisdiction over committee funding resolutions and issues regulations governing committee funding and staff. On February 27, 2025, the Senate adopted by unanimous consent S.Res....",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R40424/R40424.26.pdf"
+        "summary": "The Constitution mandates that Congress convene at noon on January 3 unless the preceding Congress, by law, designated a different day. For the 114th Congress, enactment of P.L. 113-201 set January 6, 2015, as the convening date. The 115th through the 119th Congresses convened on January 3. The Senate follows a well-established routine on the opening day of a new Congress. The proceedings include swearing in...",
+        "url": "https://www.congress.gov/crs_external_products/RS/PDF/RS20722/RS20722.32.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
@@ -54,58 +234,94 @@
         "url": "https://www.heritage.org/markets-and-finance/commentary/trump-accounts-should-bet-america-not-esg"
     },
     {
-        "id": "https://www.hudson.org/foreign-policy/five-fallacies-about-americas-china-hawks-miles-yu",
+        "id": "https://www.hudson.org/foreign-policy/counter-china-america-cannot-lose-kazakhstan-ken-moriyasu",
         "source": "Hudson Institute",
-        "title": "Five Fallacies about America’s “China Hawks”",
+        "title": "To Counter China, America Cannot Lose Kazakhstan",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "Five Fallacies about America’s “China Hawks” bbert@hudson.org Tue, 12/08/2026 - 10:58 SVG Commentary Dec 8, 2026 The Washington Times Five Fallacies about America’s “China Hawks” Commercial interests and political expediency distort the debate over confronting Beijing. Miles Yu Senior Fellow and Director, China Center Miles Yu Commentary Caption China’s first Type 076 amphibious assault ship, the Sichuan, is...",
-        "url": "https://www.hudson.org/foreign-policy/five-fallacies-about-americas-china-hawks-miles-yu"
+        "summary": "To Counter China, America Cannot Lose Kazakhstan bbert@hudson.org Tue, 12/08/2026 - 16:38 SVG Commentary Dec 8, 2026 Hudson Institute To Counter China, America Cannot Lose Kazakhstan The stakes in the controversy over a $1.1 billion tungsten deal extend far beyond a single mine Ken Moriyasu Senior Fellow Ken Moriyasu Commentary Caption An aerial photograph shows a general view of a coal mine near the village of...",
+        "url": "https://www.hudson.org/foreign-policy/counter-china-america-cannot-lose-kazakhstan-ken-moriyasu"
     },
     {
-        "id": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani",
+        "id": "https://www.hudson.org/domestic-policy/ends-means-tucker-carlson-michael-doran",
         "source": "Hudson Institute",
-        "title": "The Emerging Saudi-Pakistan-Turkiye Nexus",
+        "title": "The Ends and Means of Tucker Carlson",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "The Emerging Saudi-Pakistan-Turkiye Nexus bbert@hudson.org Tue, 12/08/2026 - 10:51 SVG Commentary Jul 29, 2026 GIS Reports The Emerging Saudi-Pakistan-Turkiye Nexus Pakistan is capitalizing on its military ties with Saudi Arabia and Turkiye to gain strategic influence amid Middle East rivalries and economic trade-offs. Husain Haqqani Senior Fellow Husain Haqqani Commentary Caption Foreign ministers from Turkiye,...",
-        "url": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani"
+        "summary": "The Ends and Means of Tucker Carlson bbert@hudson.org Tue, 12/08/2026 - 14:41 SVG Commentary Feb 22, 2026 The Free Press The Ends and Means of Tucker Carlson How the podcaster repackages ethnic grievance as a defense of American sovereignty. Michael Doran Senior Fellow and Director, Center for Peace and Security in the Middle East Michael Doran Commentary Caption Tucker Carlson attends a meeting with oil executives...",
+        "url": "https://www.hudson.org/domestic-policy/ends-means-tucker-carlson-michael-doran"
     },
     {
-        "id": "https://www.hudson.org/foreign-policy/stability-eludes-bangladesh-election-date-set-husain-haqqani",
+        "id": "https://www.hudson.org/national-security-defense/rebuilding-us-alliances-strengthening-deterrence-revitalizing-defense-rebeccah-heinrichs",
         "source": "Hudson Institute",
-        "title": "Stability Eludes Bangladesh as Election Date Is Set",
+        "title": "Rebuilding US Alliances, Strengthening Deterrence, and Revitalizing the Defense Industrial Base",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "Stability Eludes Bangladesh as Election Date Is Set bbert@hudson.org Tue, 12/08/2026 - 10:47 SVG Commentary Nov 6, 2025 GIS Reports Stability Eludes Bangladesh as Election Date Is Set Ahead of elections, Dhaka is struggling to stabilize the political scene, revive the economy, and manage strained relations with its neighbors. Husain Haqqani Senior Fellow Husain Haqqani Commentary Caption Police intercept the hunger...",
-        "url": "https://www.hudson.org/foreign-policy/stability-eludes-bangladesh-election-date-set-husain-haqqani"
+        "summary": "Rebuilding US Alliances, Strengthening Deterrence, and Revitalizing the Defense Industrial Base bbert@hudson.org Tue, 12/08/2026 - 14:12 SVG In the Media Dec 7, 2026 National Security Institute Rebuilding US Alliances, Strengthening Deterrence, and Revitalizing the Defense Industrial Base Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption...",
+        "url": "https://www.hudson.org/national-security-defense/rebuilding-us-alliances-strengthening-deterrence-revitalizing-defense-rebeccah-heinrichs"
     },
     {
-        "id": "https://www.hudson.org/national-security-defense/terrorism-political-unrest-undermine-stability-south-asia-husain-haqqani",
+        "id": "https://www.hudson.org/national-security-defense/reagan-national-defense-forum-2026-book-talk-peacemaker-rebeccah-heinrichs",
         "source": "Hudson Institute",
-        "title": "Terrorism and Political Unrest Undermine Stability in South Asia",
+        "title": "Reagan National Defense Forum 2026 Book Talk: The Peacemaker",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "Terrorism and Political Unrest Undermine Stability in South Asia bbert@hudson.org Tue, 12/08/2026 - 10:35 SVG Commentary Mar 3, 2026 GIS Reports Terrorism and Political Unrest Undermine Stability in South Asia South Asia is grappling with geopolitical tensions, political unrest and demographic pressures, all of which are straining the region’s stability. Husain Haqqani Senior Fellow Husain Haqqani Commentary...",
-        "url": "https://www.hudson.org/national-security-defense/terrorism-political-unrest-undermine-stability-south-asia-husain-haqqani"
+        "summary": "Reagan National Defense Forum 2026 Book Talk: The Peacemaker bbert@hudson.org Tue, 12/08/2026 - 14:06 SVG In the Media Dec 6, 2026 Reagan Presidential Foundation and Institute Reagan National Defense Forum 2026 Book Talk: The Peacemaker Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents...",
+        "url": "https://www.hudson.org/national-security-defense/reagan-national-defense-forum-2026-book-talk-peacemaker-rebeccah-heinrichs"
     },
     {
-        "id": "https://cms.hoover.org/news/alliance-civics-academy-newsletter-november-2026",
+        "id": "https://www.hudson.org/national-security-defense/building-relevant-us-navy-fleet-bryan-clark",
+        "source": "Hudson Institute",
+        "title": "Building a Relevant US Navy Fleet",
+        "publicationDate": "2026-12-08",
+        "category": "Defense",
+        "summary": "Building a Relevant US Navy Fleet bbert@hudson.org Tue, 12/08/2026 - 13:54 SVG Podcast Dec 7, 2026 Midrats Building a Relevant US Navy Fleet Bryan Clark Senior Fellow and Director, Center for Defense Concepts and Technology Bryan Clark Podcast Caption US Navy Saildrone Surveyor uncrewed surface vehicle departs Joint Base Pearl Harbor-Hickam, Hawaii, during Exercise Rim of the Pacific 2026, July 8, 2026. (US Navy)...",
+        "url": "https://www.hudson.org/national-security-defense/building-relevant-us-navy-fleet-bryan-clark"
+    },
+    {
+        "id": "https://cms.hoover.org/research/how-perfect-storm-fake-news-and-secrecy-could-help-fuel-next-pandemic",
         "source": "Hoover Institution",
-        "title": "Alliance for Civics in the Academy Newsletter | November 2026",
+        "title": "How A Perfect Storm Of Fake News And Secrecy Could Help Fuel The Next Pandemic",
         "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Welcome to the August issue of the ACA newsletter! Each month, we focus on a central theme and feature related webinar discussions, resources, and ACA members’ work. We also spotlight past webinar discussions from our series.",
-        "url": "https://cms.hoover.org/news/alliance-civics-academy-newsletter-november-2026"
+        "category": "Defense",
+        "summary": "A 2025 paper from the Hoover Institution suggests “bioaudits”. This would involve accredited outside auditors carrying out routine checks of laboratories, biotech companies and government facilities. They would look at how they handle biosafety, biosecurity and dual-use research (science that can be used for both civilian and military purposes), much as accountants audit a company’s books.",
+        "url": "https://cms.hoover.org/research/how-perfect-storm-fake-news-and-secrecy-could-help-fuel-next-pandemic"
     },
     {
-        "id": "https://cms.hoover.org/events/money-beyond-borders-global-currencies-croesus-crypto",
+        "id": "https://cms.hoover.org/research/school-phone-bans-show-modest-test-score-gains-and-improved-student-attendance",
         "source": "Hoover Institution",
-        "title": "Money Beyond Borders: Global Currencies From Croesus To Crypto",
+        "title": "School Phone Bans Show Modest Test Score Gains and Improved Student Attendance",
+        "publicationDate": "2026-12-08",
+        "category": "Healthcare",
+        "summary": "Hoover Institution fellow David Filgio said his working hypothesis, \"given what we are learning about mental health effects of cellphones, is that a phone-free school is a less distracting place, and perhaps a place where students feel better than they did when phones were ubiquitous.\"",
+        "url": "https://cms.hoover.org/research/school-phone-bans-show-modest-test-score-gains-and-improved-student-attendance"
+    },
+    {
+        "id": "https://cms.hoover.org/research/preparing-q-day-uae-steps-efforts-guard-against-quantum-powered-threats",
+        "source": "Hoover Institution",
+        "title": "Preparing For 'Q-Day': UAE Steps Up Efforts To Guard Against Quantum-Powered Threats",
+        "publicationDate": "2026-12-08",
+        "category": "Economy",
+        "summary": "Hoover Institution fellow Anne Neuberger warned that delays in upgrading security systems could prove costly and noted that transitioning encryption systems requires co-ordinated efforts between countries and businesses, unlike routine software updates. \"Is anything broken now? No, but it's important that we move to avoid that disruption of trust that would have an impact on everything from banking records to...",
+        "url": "https://cms.hoover.org/research/preparing-q-day-uae-steps-efforts-guard-against-quantum-powered-threats"
+    },
+    {
+        "id": "https://cms.hoover.org/node/396367",
+        "source": "Hoover Institution",
+        "title": "Rural Research Symposium 2026",
         "publicationDate": "2026-12-08",
         "category": "Other",
         "summary": "Description not available from the source feed.",
-        "url": "https://cms.hoover.org/events/money-beyond-borders-global-currencies-croesus-crypto"
+        "url": "https://cms.hoover.org/node/396367"
+    },
+    {
+        "id": "https://cms.hoover.org/news/rural-research-symposium-brings-stanford-scholars-students-and-rural-leaders-together",
+        "source": "Hoover Institution",
+        "title": "Rural Research Symposium Brings Stanford Scholars, Students and Rural Leaders Together",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "The Hoover Institution’s Center for Revitalizing American Institutions (RAI) brought together students, faculty, staff, and community partners on November 17, to discuss how rural communities and the institutions that sustain them can thrive in a rapidly changing world.",
+        "url": "https://cms.hoover.org/news/rural-research-symposium-brings-stanford-scholars-students-and-rural-leaders-together"
     },
     {
         "id": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/",
@@ -135,6 +351,24 @@
         "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/"
     },
     {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+        "source": "NPR Politics",
+        "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+        "source": "NPR Politics",
+        "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
+        "publicationDate": "2026-12-08",
+        "category": "Other",
+        "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents"
+    },
+    {
         "id": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
         "source": "NPR Politics",
         "title": "How AOC 'exploded the possibility' of who can be in politics",
@@ -162,202 +396,67 @@
         "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
     },
     {
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-        "source": "NPR Politics",
-        "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-        "source": "NPR Politics",
-        "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-        "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows",
+        "id": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
         "source": "PBS NewsHour Politics",
-        "title": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
+        "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+        "publicationDate": "2026-12-08",
+        "category": "Donald Trump news",
+        "summary": "The Republican-led Senate voted to effectively affirm the deal with Saudi Arabia, even as some critics argued that the nuclear agreement lacked adequate safeguards and could set the stage for a nuclear arms race in the Middle East. A joint resolution of disapproval Tuesday failed 50-49.",
+        "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+        "source": "PBS NewsHour Politics",
+        "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+        "publicationDate": "2026-12-08",
+        "category": "ballots",
+        "summary": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding.",
+        "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+        "source": "PBS NewsHour Politics",
+        "title": "House and Senate Republicans at odds over how to avoid government shutdown",
         "publicationDate": "2026-12-08",
         "category": "Foreign Policy",
-        "summary": "Nvidia agreed to \"non-public\" conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the company's top lawyer that was released Monday.",
-        "url": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows"
+        "summary": "Congress is racing to avoid a government shutdown with just days left before federal funding runs out. House Republicans unveiled a short-term spending bill that would keep most of the government funded through mid-March. But lawmakers in the Senate are pursuing a broader deal. President Trump is threatening to cut off aid to Ukraine if the government shuts down. Lisa Desjardins reports.",
+        "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
     },
     {
-        "id": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+        "id": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
         "source": "PBS NewsHour Politics",
-        "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-        "publicationDate": "2026-12-08",
-        "category": "Economy",
-        "summary": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation.",
-        "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
-        "source": "PBS NewsHour Politics",
-        "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
-        "publicationDate": "2026-12-08",
-        "category": "deportations",
-        "summary": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is a key piece of his administration's deportation strategy.",
-        "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
-        "source": "PBS NewsHour Politics",
-        "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
-        "publicationDate": "2026-12-08",
-        "category": "arizona",
-        "summary": "The Supreme Court wrestled Tuesday with a strict Arizona law that requires proof of citizenship for voter registration and voter-roll purges aimed at noncitizens, including close to an election.",
-        "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/empty-2029-picture-frame-lets-trump-bring-a-touch-of-the-apprentice-to-the-white-house",
-        "source": "PBS NewsHour Politics",
-        "title": "Empty 2029 picture frame lets Trump bring a touch of 'The Apprentice' to the White House",
-        "publicationDate": "2026-12-08",
-        "category": "2028 elections",
-        "summary": "President Donald Trump is bringing a touch of \"The Apprentice\" to the coming 2028 race to succeed him — spelling it out on the side of the White House.",
-        "url": "https://www.pbs.org/newshour/politics/empty-2029-picture-frame-lets-trump-bring-a-touch-of-the-apprentice-to-the-white-house"
-    },
-    {
-        "id": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
-        "source": "The Hill",
-        "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
-        "publicationDate": "2026-12-08",
-        "category": "Campaign",
-        "summary": "Progressive dreams of capturing the White House in 2028 were upended Tuesday when Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced she would run for the Senate, leaving many on the left stunned, deeply disappointed and scrambling for a new presidential standard-bearer. For months, progressives had envisioned the New York congresswoman as the candidate who could carry their...",
-        "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/"
-    },
-    {
-        "id": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/",
-        "source": "The Hill",
-        "title": "Epidemiologists release measles death criteria, urge CDC to use state counts",
-        "publicationDate": "2026-12-08",
-        "category": "Healthcare",
-        "summary": "Coordinating with the Centers for Disease Control and Prevention (CDC), a national group of state epidemiologists released a new definition for measles deaths, recommending federal authorities accept the counts states provide. The Council of State and Territorial Epidemiologists (CSTE) announced on Monday it was adopting a new definition for measles-associated deaths. Under the new definition,...",
-        "url": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/",
-        "source": "The Hill",
-        "title": "Johnson on Trump using TikTok settlement for arch: 'I have not seen that'",
-        "publicationDate": "2026-12-08",
-        "category": "Administration",
-        "summary": "House Speaker Mike Johnson (R-La.) said that he wasn't aware that President Trump is using funds from a settlement with TikTok toward the construction of his triumphal arch. “Are you okay with the White House using three hundred million dollars of this TikTok settlement money to pay for the president's beautification projects around D.C.?” CNN’s...",
-        "url": "https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/"
-    },
-    {
-        "id": "https://thehill.com/policy/sports-gaming/6267073-nfl-smucker-uncrustables-shortage-denver-broncos/",
-        "source": "The Hill",
-        "title": "Did the NFL cause an Uncrustables shortage?",
-        "publicationDate": "2026-12-08",
-        "category": "Sports & Gaming",
-        "summary": "The frozen, crustless peanut butter and jelly sandwiches hit $1 billion in annual sales last year.",
-        "url": "https://thehill.com/policy/sports-gaming/6267073-nfl-smucker-uncrustables-shortage-denver-broncos/"
-    },
-    {
-        "id": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
-        "source": "The Hill",
-        "title": "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday",
-        "publicationDate": "2026-12-08",
-        "category": "Foreign Policy",
-        "summary": "Israeli Prime Minister Benjamin Netanyahu on Tuesday called on his supporters to protest against the new political coalition set up by his political opponent Gadi Eisenkot outside the Knesset Wednesday night. \"We must do everything we can to stop it,\" Israel's longest-serving prime minister said in a video message to supporters, according to The Times...",
-        "url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/"
-    },
-    {
-        "id": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
-        "source": "New York Times Politics",
-        "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
-        "publicationDate": "2026-12-08",
-        "category": "United States Politics and Government",
-        "summary": "The congresswoman sat at a wooden table at the Queensboro in her video posted on social media.",
-        "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
-        "source": "New York Times Politics",
-        "title": "Republicans With 2028 Aspirations Splinter Over Nvidia Scandal",
-        "publicationDate": "2026-12-08",
-        "category": "United States Politics and Government",
-        "summary": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
-        "url": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html",
-        "source": "New York Times Politics",
-        "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
-        "publicationDate": "2026-12-08",
-        "category": "Elections",
-        "summary": "A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.",
-        "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-        "source": "New York Times Politics",
-        "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
-        "publicationDate": "2026-12-08",
-        "category": "Ocasio-Cortez",
-        "summary": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
-        "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-        "source": "New York Times Politics",
-        "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-        "publicationDate": "2026-12-08",
-        "category": "United States Politics and Government",
-        "summary": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
-        "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
-        "source": "Washington Post Politics",
-        "title": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Rep. Alexandria Ocasio-Cortez of New York has been a leader among the Democrats’ young, progressive stars.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
-        "source": "Washington Post Politics",
-        "title": "U.S.-Israeli security plan likely to be cut from Pentagon policy bill",
+        "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
         "publicationDate": "2026-12-08",
         "category": "Defense",
-        "summary": "The proposals, seeking to expand intelligence sharing and further integrate the two countries’ defense sectors, have encountered skepticism in Congress.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
+        "summary": "The Department of Justice charged a Chinese CEO with smuggling powerful AI chips made by Nvidia into China, on behalf of the Singapore-based cloud computing company Megaspeed. It comes after news broke last month of Jensen Huang's affair with a former Megaspeed executive and alleged Chinese intelligence asset. Amna Nawaz discussed the indictment and its implications with Chris McGuire.",
+        "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/",
-        "source": "Washington Post Politics",
-        "title": "Steven Cheung, Trump’s combative communications director, is leaving",
+        "id": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+        "source": "PBS NewsHour Politics",
+        "title": "How a Supreme Court case could make it harder to register to vote",
         "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Cheung is one of President Donald Trump’s longest-serving political aides.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/"
+        "category": "arizona",
+        "summary": "The Supreme Court heard arguments in a case that could allow states to add new restrictions to voter registration. At issue are provisions of Arizona's election law passed by the state's GOP-led legislature after President Trump's false claims about fraud in the 2020 election. Amna Nawaz discussed the case with News Hour Supreme Court analyst Amy Howe of SCOTUSblog and Jessica Huseman of Votebeat.",
+        "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/08/california-gov-gavin-newsom-fundraises-off-aoc-announcement/",
-        "source": "Washington Post Politics",
-        "title": "California Gov. Gavin Newsom fundraises off AOC announcement",
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
+        "source": "New York Times Politics",
+        "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
         "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "The donations are split between her Senate run and Newsom’s political action committee that supports Democrats.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/08/california-gov-gavin-newsom-fundraises-off-aoc-announcement/"
+        "category": "United States Politics and Government",
+        "summary": "Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/",
-        "source": "Washington Post Politics",
-        "title": "Why Ocasio-Cortez’s Senate run is a big deal in Democratic politics",
+        "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html",
+        "source": "New York Times Politics",
+        "title": "AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?",
         "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "One of the left’s most prominent figures could become even more so.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/"
+        "category": "Politics and Government",
+        "summary": "The New York progressive wasted little time in announcing her big 2028 decision.",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
@@ -405,67 +504,13 @@
         "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
-        "publicationDate": "2026-12-08",
-        "category": "Foreign Policy",
-        "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
-        "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "MPs approve £3bn plan for first phase of Westminster restoration",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
-        "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Letter bombs fuel fears over dissident Irish republicans",
-        "publicationDate": "2026-12-08",
-        "category": "Defense",
-        "summary": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer’s home",
-        "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
-        "publicationDate": "2026-12-08",
-        "category": "Other",
-        "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
-        "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
-        "publicationDate": "2026-12-08",
-        "category": "Foreign Policy",
-        "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
-        "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1"
-    },
-    {
         "id": "IF10015",
         "source": "Congressional Research Service",
         "title": "Congressional Oversight and Investigations",
         "publicationDate": "2026-12-07",
         "category": "Other",
         "summary": "Congress conducts oversight through the review, monitoring, and supervision of agencies, programs, and other entities. Oversight can be part of virtually any legislative activity and exercised through a wide variety of channels, organizations, and structures. These activities range from formal activities (e.g., committee hearings, statutorily mandated reviews, and casework on behalf of constituents) to less formal...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10015/IF10015.7.pdf"
-    },
-    {
-        "id": "R49531",
-        "source": "Congressional Research Service",
-        "title": "Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions",
-        "publicationDate": "2026-12-07",
-        "category": "Healthcare",
-        "summary": "The second Donald Trump Administration has taken various administrative actions—including issuing new agency guidance and rulemaking—intended to reduce access to public benefits for certain noncitizens. These actions have raised questions about the status of noncitizen eligibility for federal housing programs. Noncitizen eligibility for federal housing assistance is largely governed by two laws: Section 214 of the...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49531/R49531.2.pdf"
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10015/IF10015.8.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/eisenkot-takes-a-key-step-toward-leading-israel-and-tough-tests-ahead",
@@ -522,42 +567,6 @@
         "url": "https://www.heritage.org/election-integrity/report/rnc-v-mi-familia-vota-documentary-proof-citizenship-noncitizen-removals"
     },
     {
-        "id": "https://www.hudson.org/intellectual-property/its-time-ninth-circuit-rein-rogers-test-again-devlin-hartline",
-        "source": "Hudson Institute",
-        "title": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again bbert@hudson.org Mon, 12/07/2026 - 15:35 SVG Commentary Dec 7, 2026 IPWatchdog It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again Devlin Hartline Senior Fellow Devlin Hartline Commentary Caption Security guards stand in front of the Ninth US Circuit Court of Appeals on June 12, 2017, in San Francisco, California. (Getty Images) Toggle...",
-        "url": "https://www.hudson.org/intellectual-property/its-time-ninth-circuit-rein-rogers-test-again-devlin-hartline"
-    },
-    {
-        "id": "https://cms.hoover.org/research/car-batteries-are-one-thing-life-saving-drugs-are-different",
-        "source": "Hoover Institution",
-        "title": "Car Batteries Are One Thing. Life-Saving Drugs Are Different.",
-        "publicationDate": "2026-12-07",
-        "category": "Foreign Policy",
-        "summary": "We are at an inflection point where China is moving new drugs into human trials faster than the United States. Since 2021, China has launched a larger share of the world’s early-stage clinical trials than the United States; last year it was 31 percent to our 27, according to IQVIA data presented to a House Energy and Commerce subcommittee in July.",
-        "url": "https://cms.hoover.org/research/car-batteries-are-one-thing-life-saving-drugs-are-different"
-    },
-    {
-        "id": "https://cms.hoover.org/research/robert-e-hall-master-microfoundations",
-        "source": "Hoover Institution",
-        "title": "Robert E. Hall, Master Of “Microfoundations”",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "The Nobel laureate and Hoover fellow created an elegant way to tease out consumer behavior.",
-        "url": "https://cms.hoover.org/research/robert-e-hall-master-microfoundations"
-    },
-    {
-        "id": "https://cms.hoover.org/research/fixing-public-pensions-state-example",
-        "source": "Hoover Institution",
-        "title": "For Fixing Public Pensions, This State Is An Example",
-        "publicationDate": "2026-12-07",
-        "category": "Other",
-        "summary": "[Subscription Required] Hoover Institution fellow Sarah Anzia co-authored \"Labor's Capital: Public Pensions and Private Equity,\" which documents how retirement plans in both red and blue states increasingly lean on private equity to lift returns.",
-        "url": "https://cms.hoover.org/research/fixing-public-pensions-state-example"
-    },
-    {
         "id": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/",
         "source": "European Council on Foreign Relations",
         "title": "Lost in ratification: How to build support for EU enlargement in France",
@@ -565,15 +574,6 @@
         "category": "Foreign Policy",
         "summary": "French leaders have spent the years since Russia’s invasion of Ukraine advocating for EU enlargement in Brussels, while leaving their own voters out of the conversation. Unless they build support at home, public scepticism—and the possibility of a far-right president—could sink enlargement at the ballot box.",
         "url": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/"
-    },
-    {
-        "id": "IF13369",
-        "source": "Congressional Research Service",
-        "title": "Country-of-Origin Labeling (COOL) Requirements for Beef Products",
-        "publicationDate": "2026-12-04",
-        "category": "Foreign Policy",
-        "summary": "Imported beef is subject to U.S. laws and regulations governing the safety and accurate labeling of food products. These laws and regulations are enforced by different agencies, including U.S. Customs and Border Protection (CBP) and the U.S. Department of Agriculture (USDA) Food Safety and Inspection Service (FSIS). For imported beef, CBP enforces the Tariff Act of 1930’s (Tariff Act’s) requirements, while FSIS...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13369/IF13369.2.pdf"
     },
     {
         "id": "https://www.heritage.org/election-integrity/report/documentary-proof-citizenship-and-citizenship-verification-the-states",
