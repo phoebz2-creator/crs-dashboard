@@ -1,39 +1,246 @@
 [
     {
-        "id": "R48642",
-        "source": "Congressional Research Service",
-        "title": "U.S. Export Controls and China: Advanced Semiconductors",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "Semiconductors are strategic and uniquely important electronic devices. They are fundamental to most industrial and national security activities and serve as essential building blocks of other technologies, such as artificial intelligence (AI). Policymakers, including top leaders in the United States, the People’s Republic of China (PRC, or China), and elsewhere see semiconductors and AI technologies as critical to...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48642/R48642.11.pdf"
+        "id": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
+        "source": "The Hill",
+        "title": "Mike Johnson's chaotic final days on shutdown sum up his Speakership",
+        "publicationDate": "2026-12-12",
+        "category": "House",
+        "summary": "The last week has been a fitting legislative swan song for Mike Johnson’s (R-La.) Speakership: A floor holdup, concessions to obstructionist Republicans and historic procedural vote failures. But through all the procedural mess to which he has grown accustomed over the last two years, Johnson — once again — defied expectations on a “clean” stopgap...",
+        "url": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/"
     },
     {
-        "id": "R48574",
+        "id": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/",
+        "source": "The Hill",
+        "title": "Outside health groups step in as federal measles response draws scrutiny",
+        "publicationDate": "2026-12-12",
+        "category": "Healthcare",
+        "summary": "Outside groups are seeking to fill a void by offering their own guidance and recommendations for combatting measles outbreaks as the U.S. nears the end of a year marked by the loss of its elimination status for the disease amid the worst stretch of transmission in over three decades. In the past week, two different...",
+        "url": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/"
+    },
+    {
+        "id": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
+        "source": "The Hill",
+        "title": "GOP looks to stave off blue wave in Louisiana House runoffs",
+        "publicationDate": "2026-12-12",
+        "category": "Campaign",
+        "summary": "Republicans are looking to stave off Democrats’ blue wave in two of Louisiana's reliably red House districts Saturday. The Pelican State is holding the last two House races of the year, with seats represented by Sen.-elect Julia Letlow (R) and Rep. Cleo Fields (D) up for grabs. Republicans and even Democrats expect the GOP to pull...",
+        "url": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/"
+    },
+    {
+        "id": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/",
+        "source": "The Hill",
+        "title": "Waters says congressional career 'will be over when I die'",
+        "publicationDate": "2026-12-12",
+        "category": "House",
+        "summary": "Rep. Maxine Waters (D-Calif.), who was elected earlier this week to chair the House Financial Services Committee for the 120th Congress, said she does not plan to ever take leave from Congress. “My career will be over when I die,” Waters, who's served in the House for just over 35 years, told reporters when asked...",
+        "url": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/"
+    },
+    {
+        "id": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+        "source": "The Hill",
+        "title": "What we know about the Milwaukee mosque shooting",
+        "publicationDate": "2026-12-12",
+        "category": "Healthcare",
+        "summary": "A Friday afternoon shooting at a mosque in Milwaukee, Wis. resulted in the deaths of two people, including the gunman. The attack occurred outside of the Milwaukee Islamic Dawah Center, where the shooter killed one person and injured another before an armed bystander shot him. The gunman died after being transported to the hospital. Here’s...",
+        "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+        "source": "New York Times Politics",
+        "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+        "publicationDate": "2026-12-12",
+        "category": "United States Politics and Government",
+        "summary": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+        "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+        "source": "New York Times Politics",
+        "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+        "publicationDate": "2026-12-12",
+        "category": "Louisiana",
+        "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+        "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+        "source": "New York Times Politics",
+        "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+        "publicationDate": "2026-12-12",
+        "category": "Abortion",
+        "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
+        "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+        "source": "New York Times Politics",
+        "title": "Iran War Could Usher in a New Energy World Order",
+        "publicationDate": "2026-12-12",
+        "category": "Foreign Policy",
+        "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+        "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+        "source": "New York Times Politics",
+        "title": "Trump Expands Use of Political Appointees Across Federal Government",
+        "publicationDate": "2026-12-12",
+        "category": "United States Politics and Government",
+        "summary": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+        "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/",
+        "source": "Washington Post Politics",
+        "title": "Slow-moving Senate braces for big class of freshmen demanding change",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "Newcomers will make up a quarter of the Democratic caucus, giving them considerable sway over their party’s direction.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/",
+        "source": "Washington Post Politics",
+        "title": "Will Democrats have any women candidates in 2028?",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "AOC and Gretchen Whitmer say they won't run for president, Thomas Massie floats a bid, and more 2028 news from this week.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/",
+        "source": "Washington Post Politics",
+        "title": "Trump’s proposed promenade would reshape area by the Lincoln Memorial",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "The president wants a walkway to connect the memorial to the Potomac River. Officials have not publicly estimated the cost.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/",
+        "source": "Washington Post Politics",
+        "title": "Trump appointee at State Department charged with stealing government data",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "Joseph Rittenhouse, a special adviser to the department’s Bureau of Consular Affairs, was arrested in D.C. on Thursday, according to court records.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "A number of people are dead and hundreds injured, local officials say.",
+        "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "The divisions laid bare on Israel’s streets",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society",
+        "url": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+        "source": "Financial Times World",
+        "title": "MPs’ pension fund pulls BlackRock equity investments",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June",
+        "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35"
+    },
+    {
+        "id": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Hizbollah confronts Lebanon’s government in the streets of Beirut",
+        "publicationDate": "2026-12-12",
+        "category": "Foreign Policy",
+        "summary": "Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan",
+        "url": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "The unbearable loneliness of Flávio Bolsonaro",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US",
+        "url": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+        "publicationDate": "2026-12-12",
+        "category": "Other",
+        "summary": "This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured",
+        "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1"
+    },
+    {
+        "id": "R49056",
         "source": "Congressional Research Service",
-        "title": "FY2025 Budget Reconciliation Law: Title I, Farm Safety Net and Miscellaneous Provisions",
+        "title": "Reserve Component Duty Statuses: Background and Issues for Congress",
+        "publicationDate": "2026-12-11",
+        "category": "Defense",
+        "summary": "The Reserve Components (RCs) of the Armed Forces (the Army National Guard, Army Reserve, Navy Reserve, Marine Corps Reserve, Air National Guard, Air Force Reserve, and Coast Guard Reserve) largely consist of personnel who hold full-time civilian positions and are called to duty on a periodic basis. Reservists serve under a range of duty statuses. The status under which a reservist performs duty depends on the...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49056/R49056.5.pdf"
+    },
+    {
+        "id": "IF13375",
+        "source": "Congressional Research Service",
+        "title": "Small Business Legal Structures and Federal Program Access",
         "publicationDate": "2026-12-11",
         "category": "Economy",
-        "summary": "The FY2025 budget reconciliation law (P.L. 119-21), in Title I (“Committee on Agriculture”), Subtitles C-E and Subtitle F, Section 10607, increased funds available for certain farm support programs and miscellaneous programs that support agricultural and related sectors. On July 21, 2025, the Congressional Budget Office (CBO) estimated that these provisions would increase federal outlays by approximately $64...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48574/R48574.7.pdf"
+        "summary": "Overview A small business’s legal structure—how it is organized under state law—affects its access to federal small business programs. Common forms of business structures, including sole proprietorships, partnerships, limited liability companies (LLCs), and corporations, generally qualify for Small Business Administration (SBA) programs as long as they satisfy size, location, ownership, and other requirements. Some...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13375/IF13375.1.pdf"
     },
     {
-        "id": "IN12684",
+        "id": "IF10931",
         "source": "Congressional Research Service",
-        "title": "Changes to CDC Vaccine Recommendations in 2025 and 2026",
+        "title": "U.S. Trade Relations with the European Union",
         "publicationDate": "2026-12-11",
-        "category": "Healthcare",
-        "summary": "Since U.S. Department of Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. (hereinafter, HHS Secretary) was sworn in on February 13, 2025, HHS and one of its operating divisions, the Centers for Disease Control and Prevention (CDC), have changed several long-standing federal vaccine recommendations. In addition, HHS/CDC have issued recommendations for vaccines newly licensed (i.e., approved) by the...",
-        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12684/IN12684.8.pdf"
-    },
-    {
-        "id": "IF10404",
-        "source": "Congressional Research Service",
-        "title": "Iraq",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "The Republic of Iraq (Figure 1) sits at a crossroad in the Middle East region, with ties to Iran, Turkey, the Levant, and the Arabian Peninsula that shape Iraqi interests, create constraints and opportunities, and attract intervention. Iran’s government has longstanding relationships with some Iraqi political actors and armed groups, and successive U.S. Administrations have sought to reduce Iran’s influence in...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10404/IF10404.61.pdf"
+        "category": "Economy",
+        "summary": "The European Union (EU) is a political and economic partnership of 27 countries. As a bloc, the EU is the United States’ largest bilateral trade and foreign direct investment (FDI) partner. During the second Trump Administration, the United States and the EU have had tensions over U.S. tariff actions and held targeted trade negotiations. Congress has a constitutional prerogative to regulate U.S. trade. The 120th...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10931/IF10931.14.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/indias-parliament-expansion-favors-the-bjp-but-wont-decide-2029-election",
@@ -162,31 +369,49 @@
         "url": "https://www.hudson.org/national-security-defense/we-cant-think-straight-about-iran-we-must-ludovic-hood"
     },
     {
-        "id": "https://cms.hoover.org/research/cauldron-simon-sebag-montefiore-making-modern-middle-east",
+        "id": "https://cms.hoover.org/research/securing-freedom-innovation-industry-and-future-deterrence",
         "source": "Hoover Institution",
-        "title": "The Cauldron: Simon Sebag Montefiore On The Making Of The Modern Middle East",
+        "title": "Securing Freedom: Innovation, Industry, And The Future Of Deterrence",
         "publicationDate": "2026-12-11",
         "category": "Other",
-        "summary": "Who made the modern Middle East, and why has a stable balance of power proved so elusive?",
-        "url": "https://cms.hoover.org/research/cauldron-simon-sebag-montefiore-making-modern-middle-east"
+        "summary": "What will it take to preserve peace and secure America’s future, and who will build the technologies and industries that make it possible?",
+        "url": "https://cms.hoover.org/research/securing-freedom-innovation-industry-and-future-deterrence"
     },
     {
-        "id": "https://cms.hoover.org/about/reports/2026/index.html",
+        "id": "https://cms.hoover.org/research/lost-cause-no-way-steve-hilton-lessons-learned-his-run-ca-governor",
         "source": "Hoover Institution",
-        "title": "2026 Annual Report",
+        "title": "Lost Cause? No Way! Steve Hilton On Lessons Learned From His Run For CA Governor",
+        "publicationDate": "2026-12-11",
+        "category": "Other",
+        "summary": "Steve Hilton visited all 58 California counties, lost the governor’s race by two to one, and came away more determined to change the state.",
+        "url": "https://cms.hoover.org/research/lost-cause-no-way-steve-hilton-lessons-learned-his-run-ca-governor"
+    },
+    {
+        "id": "https://cms.hoover.org/research/nsceb-hosts-sunset-workshop-future-biotechnology-policy",
+        "source": "Hoover Institution",
+        "title": "NSCEB Hosts Sunset Workshop on Future of Biotechnology Policy",
+        "publicationDate": "2026-12-11",
+        "category": "Technology",
+        "summary": "NSCEB sunsets at the end of the year, but a significant number of organizations are prepared to continue the work into 2027.",
+        "url": "https://cms.hoover.org/research/nsceb-hosts-sunset-workshop-future-biotechnology-policy"
+    },
+    {
+        "id": "https://cms.hoover.org/holiday-card",
+        "source": "Hoover Institution",
+        "title": "Holiday Card",
         "publicationDate": "2026-12-11",
         "category": "Other",
         "summary": "Description not available from the source feed.",
-        "url": "https://cms.hoover.org/about/reports/2026/index.html"
+        "url": "https://cms.hoover.org/holiday-card"
     },
     {
-        "id": "https://cms.hoover.org/research/california-more-things-change-more-they-stay-same",
+        "id": "https://cms.hoover.org/research/victor-davis-hanson-jd-vance-only-populist",
         "source": "Hoover Institution",
-        "title": "California: The More Things Change, The More They Stay The Same",
+        "title": "Victor Davis Hanson: Is JD Vance ‘Only A Populist?’",
         "publicationDate": "2026-12-11",
         "category": "Other",
-        "summary": "California lately: What awaits Los Angeles' new mayor as she works to deliver on her campaign promises, and what legacy Gavin Newsom leaves behind as he exits the governor's office in January, with a presidential run expected to follow quickly.",
-        "url": "https://cms.hoover.org/research/california-more-things-change-more-they-stay-same"
+        "summary": "Hoover Institution fellow Victor Davis Hanson says Karl Rove’s critique of JD Vance raises a question for conservatives here at home: Why should we care what a billionaire drives when the real test is whether a young family can afford its first home?",
+        "url": "https://cms.hoover.org/research/victor-davis-hanson-jd-vance-only-populist"
     },
     {
         "id": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/",
@@ -207,12 +432,21 @@
         "url": "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision/"
     },
     {
-        "id": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+        "id": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
         "source": "NPR Politics",
-        "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
+        "title": "What we know about the Milwaukee Islamic center shooting",
         "publicationDate": "2026-12-11",
         "category": "Other",
-        "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
+        "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+        "source": "NPR Politics",
+        "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+        "publicationDate": "2026-12-11",
+        "category": "Other",
+        "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
         "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
     },
     {
@@ -227,10 +461,10 @@
     {
         "id": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
         "source": "NPR Politics",
-        "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
+        "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
         "publicationDate": "2026-12-11",
         "category": "Other",
-        "summary": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
+        "summary": "The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline.",
         "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
     },
     {
@@ -243,6 +477,42 @@
         "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
     },
     {
+        "id": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
+        "source": "PBS NewsHour Politics",
+        "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+        "publicationDate": "2026-12-11",
+        "category": "affordability",
+        "summary": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability. But they may run into the same problem as Joe Biden and Donald Trump — there are limits to what the federal government can do to lower prices and lots of ways for leaders to make the problem worse.",
+        "url": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
+        "source": "PBS NewsHour Politics",
+        "title": "What's at stake for the world's major economies at the G20 summit",
+        "publicationDate": "2026-12-11",
+        "category": "Donald Trump news",
+        "summary": "Correction: In this segment we misstated Microsoft President Brad Smith's title. We regret the error. President Trump is preparing to welcome world leaders to the G20 summit, a gathering that comes at a moment of deep divisions over trade, global security and America's role in the world. The two-day summit begins Monday at the president's own golf resort near Miami. Liz Landers has a preview.",
+        "url": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/brooks-and-atkins-stohr-on-the-generational-shift-in-politics",
+        "source": "PBS NewsHour Politics",
+        "title": "Brooks and Atkins Stohr on the generational shift in politics",
+        "publicationDate": "2026-12-11",
+        "category": "Brooks and Capehart",
+        "summary": "New York Times columnist David Brooks and Kimberly Atkins Stohr of the Boston Globe join Geoff Bennett to discuss the week in politics, including Senate Democratic leader Chuck Schumer announcing he'll retire at the end of his term, the generational shift in American politics, the renewed debate over the Senate filibuster and a new government taking power in Israel.",
+        "url": "https://www.pbs.org/newshour/show/brooks-and-atkins-stohr-on-the-generational-shift-in-politics"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
+        "source": "PBS NewsHour Politics",
+        "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+        "publicationDate": "2026-12-11",
+        "category": "Donald Trump news",
+        "summary": "The Supreme Court said Friday it will consider how far the Trump administration can go to keep the president's choices for top federal prosecutor jobs in charge without Senate confirmation, a push that's led to showdowns with courts.",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval"
+    },
+    {
         "id": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
         "source": "PBS NewsHour Politics",
         "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
@@ -252,265 +522,22 @@
         "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/live-results-louisiana-runoff-election-for-u-s-house-seats",
-        "source": "PBS NewsHour Politics",
-        "title": "Live Results: Louisiana runoff election for U.S. House seats",
+        "id": "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/",
+        "source": "Washington Post Politics",
+        "title": "Supreme Court to hear case on Trump’s U.S. attorney picks",
         "publicationDate": "2026-12-11",
-        "category": "Blake Miguez",
-        "summary": "While midterm elections have come and gone across most of the country, Louisiana Republicans hope to flip an additional seat in the U.S. House of Representatives this weekend after they redrew the state's congressional districts to favor their party.",
-        "url": "https://www.pbs.org/newshour/politics/live-results-louisiana-runoff-election-for-u-s-house-seats"
+        "category": "Other",
+        "summary": "The justices will examine Trump’s moves to bypass Congress by using temporary appointments to put loyalists in top prosecutor roles.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects",
-        "source": "PBS NewsHour Politics",
-        "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
-        "publicationDate": "2026-12-11",
-        "category": "senate democrats",
-        "summary": "Sens. Patty Murray of Washington, Jack Reed of Rhode Island, Jeff Merkley of Oregon and Chris Van Hollen of Maryland sent letters to Cabinet secretaries and the tech giant Friday.",
-        "url": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend",
-        "source": "PBS NewsHour Politics",
-        "title": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter",
-        "publicationDate": "2026-12-11",
-        "category": "Donald Trump news",
-        "summary": "The White House announced a \"committee of inquiry\" in October that would consider whether Lisa Cook should be removed because of allegations of mortgage fraud first raised in August 2025. Cook has denied the allegations. No charges have been filed.",
-        "url": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
-        "source": "PBS NewsHour Politics",
-        "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "Defense Secretary Pete Hegseth lacks the authority to punish Democratic Sen. Mark Kelly, a retired Navy captain, for participating in a video that called on troops to resist illegal orders, a divided federal appeals court ruled Friday.",
-        "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders"
-    },
-    {
-        "id": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
-        "source": "The Hill",
-        "title": "Unions, progressive groups press Democrats on AI moratorium",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "A coalition of labor and progressive groups is calling on the soon-to-be leaders of the next Congress to enact a freeze on artificial intelligence development until lawmakers pass safety guardrails. In a letter to Senate Democratic Leader Chuck Schumer (D-N.Y.) and Speaker-designate Hakeem Jeffries (D-N.Y.), leaders from groups like Public Citizen, Guardrails Action and Sunrise...",
-        "url": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/"
-    },
-    {
-        "id": "https://thehill.com/regulation/court-battles/6275866-supreme-court-trump-administration-us-attorneys/",
-        "source": "The Hill",
-        "title": "Supreme Court agrees to review legality of Justice Department's US attorney workaround",
-        "publicationDate": "2026-12-11",
-        "category": "Court Battles",
-        "summary": "The Supreme Court is taking up a request by the Trump administration to review whether a workaround it has used to keep unconfirmed individuals atop U.S. attorney's offices across the country is lawful. Courts have repeatedly rejected the DOJ maneuver as legally invalid, ruling that it cannot sidestep the Senate confirmation process simply by changing someone's...",
-        "url": "https://thehill.com/regulation/court-battles/6275866-supreme-court-trump-administration-us-attorneys/"
-    },
-    {
-        "id": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
-        "source": "The Hill",
-        "title": "30 states plus DC push back federal Medicaid work requirements to July",
-        "publicationDate": "2026-12-11",
-        "category": "Healthcare",
-        "summary": "A majority of states along with Washington, D.C., have decided to delay implementing federal Medicaid work requirements until July next year. Thirty states across the country including California, Oregon, Arizona, Massachusetts and New York, among others, have opted to take advantage of a “hold harmless” transition period announced by the Centers for Medicare &...",
-        "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/"
-    },
-    {
-        "id": "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/",
-        "source": "The Hill",
-        "title": "Mississippi greenlights new GOP-backed state Legislature maps",
-        "publicationDate": "2026-12-11",
-        "category": "State Watch",
-        "summary": "Mississippi lawmakers on Friday greenlighted new redistricting plans that aim to give Republicans an edge in the state Legislature. The state House approved the redistricting plan on Wednesday, expected to eliminate three majority-Black districts in the 144-seat state Legislature and the state Senate passed its own map on Thursday. The maps then cleared the opposite...",
-        "url": "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6275811-carville-predicts-trump-resignation-tax-day/",
-        "source": "The Hill",
-        "title": "Carville now expecting Trump to leave office on April 15",
-        "publicationDate": "2026-12-11",
+        "id": "RL34498",
+        "source": "Congressional Research Service",
+        "title": "Federal Individual Income Tax Brackets, Standard Deductions, and Personal Exemption: 1988 to 2027",
+        "publicationDate": "2026-12-10",
         "category": "Economy",
-        "summary": "Democratic strategist James Carville said this week he now expects President Trump to resign by April 15, Tax Day, later than his previous prediction of Easter Sunday, claiming the president has “hardly any power left.” “He's going to resign,” Carville said in a Thursday episode of his \"Politics War Room\" podcast. “Because it's not just...",
-        "url": "https://thehill.com/homenews/administration/6275811-carville-predicts-trump-resignation-tax-day/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
-        "source": "New York Times Politics",
-        "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
-        "publicationDate": "2026-12-11",
-        "category": "State Legislatures",
-        "summary": "The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.",
-        "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
-        "source": "New York Times Politics",
-        "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
-        "publicationDate": "2026-12-11",
-        "category": "United States Politics and Government",
-        "summary": "The justices will decide whether the president’s appointments violate a federal law outlining the process for filling federal government vacancies.",
-        "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
-        "source": "New York Times Politics",
-        "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
-        "publicationDate": "2026-12-11",
-        "category": "Foreign Policy",
-        "summary": "Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.",
-        "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
-        "source": "New York Times Politics",
-        "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
-        "publicationDate": "2026-12-11",
-        "category": "United States Politics and Government",
-        "summary": "The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.",
-        "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-        "source": "New York Times Politics",
-        "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown",
-        "publicationDate": "2026-12-11",
-        "category": "Foreign Policy",
-        "summary": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.",
-        "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/",
-        "source": "Washington Post Politics",
-        "title": "Blocking ballroom a top priority for new Congress, key lawmaker says",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "Rep. Jared Huffman, the incoming chairman of the House Natural Resources Committee, said Trump would not be “allowed to finish this monstrosity.”",
-        "url": "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
-        "source": "Washington Post Politics",
-        "title": "Pentagon can’t punish Sen. Kelly for message to troops, appeals court rules",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "In a video, the Arizona Democrat and other military veterans in Congress reminded service members they could resist orders they believed to be unlawful.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/",
-        "source": "Washington Post Politics",
-        "title": "Letitia James says she won’t run for Senate as Democrats clear way for AOC",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "The New York attorney general is the latest high-profile Democrat to steer clear of a Senate race against Rep. Alexandria Ocasio-Cortez.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/",
-        "source": "Washington Post Politics",
-        "title": "The fight over how to fund Trump’s projects",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "What happened under the Trump administration this week.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/11/fight-over-how-fund-trumps-projects/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/",
-        "source": "Washington Post Politics",
-        "title": "House passes long-awaited farm bill that delays cuts to SNAP funding",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "The cuts to the Supplemental Nutrition Assistance Program will be delayed two years. The bill now heads to the Senate.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Eritreans flee to the mountains as military call-up intensifies",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-        "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-        "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US stocks recover after sell-off",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
-        "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Oil tumbles to four-month low over Iran peace hopes",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
-        "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out before the Christmas break",
-        "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-        "publicationDate": "2026-12-11",
-        "category": "Foreign Policy",
-        "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
-        "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
-        "publicationDate": "2026-12-11",
-        "category": "Other",
-        "summary": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
-        "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
+        "summary": "This report tracks changes in federal individual income tax brackets, the standard deduction, and the personal exemption since 1988. Individual income tax brackets and the standard deduction have been indexed for inflation since 1981; the personal exemption has been permanently repealed. The report also explains how tax provisions are adjusted for inflation. The table below, which also includes the new temporary...",
+        "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL34498/RL34498.37.pdf"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA5168-1.html",
@@ -540,24 +567,6 @@
         "url": "https://www.hudson.org/national-security-defense/forgotten-ukrainians-living-russia-expose-kremlins-hypocrisy-luke-coffey"
     },
     {
-        "id": "https://cms.hoover.org/profiles/levi-schiffer",
-        "source": "Hoover Institution",
-        "title": "Levi Schiffer",
-        "publicationDate": "2026-12-10",
-        "category": "Other",
-        "summary": "Description not available from the source feed.",
-        "url": "https://cms.hoover.org/profiles/levi-schiffer"
-    },
-    {
-        "id": "https://cms.hoover.org/research/hr-mcmaster-iranian-spy-charged-social-care-summit-afd-takes-power",
-        "source": "Hoover Institution",
-        "title": "H.R. McMaster: Iranian 'Spy' Charged, Social Care Summit, AfD Takes Power",
-        "publicationDate": "2026-12-10",
-        "category": "Foreign Policy",
-        "summary": "(2:11:40) Hoover Institution fellow H.R. McMaster discusses the war in Ukraine.",
-        "url": "https://cms.hoover.org/research/hr-mcmaster-iranian-spy-charged-social-care-summit-afd-takes-power"
-    },
-    {
         "id": "https://ecfr.eu/article/where-does-the-afd-go-next/",
         "source": "European Council on Foreign Relations",
         "title": "Where does the AfD go next?",
@@ -583,15 +592,6 @@
         "category": "Foreign Policy",
         "summary": "China, Russia and Turkey are competing with the EU for influence in the countries between the Adriatic and the Black seas. Enlarging the EU eastward would give Europe more routes to secure its trade, energy and minerals.",
         "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-        "source": "NPR Politics",
-        "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-        "publicationDate": "2026-12-10",
-        "category": "Foreign Policy",
-        "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.",
-        "url": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
