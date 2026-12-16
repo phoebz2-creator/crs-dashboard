@@ -1,192 +1,489 @@
 [
     {
-        "id": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/",
+        "id": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
         "source": "The Hill",
-        "title": "Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’",
-        "publicationDate": "2026-12-15",
-        "category": "House",
-        "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she believed President Trump’s refusal to sign the second iteration of the Epstein Files Transparency Act (EFTA) was because he was “all over the Epstein files.” “Why do you think [Trump won’t sign]? This guy's all over the Epstein files,” she told reporters while walking around Capitol Hill. “We've seen...",
-        "url": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/"
+        "title": "Grand jury rejected Comey indictment in classified leak case",
+        "publicationDate": "2026-12-16",
+        "category": "Defense",
+        "summary": "A grand jury reportedly rejected an indictment against former FBI Director James Comey last week in a case alleging he leaked sensitive national defense information to the media. CBS News reported that on Tuesday, a federal prosecutor said in court that the federal grand jury decided against indicting Comey for the case last Friday. Per...",
+        "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+        "id": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
         "source": "The Hill",
-        "title": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
+        "title": "Jensen Huang admitted to sex with more foreign women: Report",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "Nvidia CEO Jensen Huang told lawmakers in a classified briefing last week he had sex with more foreign nationals than he previously acknowledged in public, The New York Times reported Tuesday. Huang admitted to having sex with a woman in Taiwan and at least one foreign woman, the Times reported, citing people familiar with his...",
+        "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/"
+    },
+    {
+        "id": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+        "source": "The Hill",
+        "title": "House passes Protect College Sports Act, sending bill back to Senate",
+        "publicationDate": "2026-12-16",
+        "category": "House",
+        "summary": "The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules. The bill's passage came less than a week after the House rejected the measure on...",
+        "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/",
+        "source": "The Hill",
+        "title": "Trump fires back at CNN's Collins: 'You're a corrupt person'",
+        "publicationDate": "2026-12-16",
+        "category": "Administration",
+        "summary": "President Trump fired back at CNN chief White House correspondent Kaitlan Collins in a nearly 6-minute-long rant Tuesday, calling her a “corrupt person” and “crooked journalist.” Collins asked Trump at the Group of 20 (G20) summit about voters citing corruption as a key factor in their midterm choices, drawing a connection between the issue and...",
+        "url": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/"
+    },
+    {
+        "id": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/",
+        "source": "The Hill",
+        "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
+        "publicationDate": "2026-12-16",
+        "category": "Defense",
+        "summary": "{beacon} Defense &National Security Defense &National Security The Big Story 6-in-10 want Congress to investigate decision to launch Iran war: Poll More than six-in-10 American voters, 62 percent, want Congress to investigate the Trump administration's late February decision to launch a war against Iran, according to a new poll released Tuesday. © J. Scott...",
+        "url": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+        "source": "New York Times Politics",
+        "title": "5 Takeaways From the G20 Summit",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+        "source": "New York Times Politics",
+        "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+        "publicationDate": "2026-12-16",
+        "category": "United States Politics and Government",
+        "summary": "Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+        "source": "New York Times Politics",
+        "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+        "publicationDate": "2026-12-16",
+        "category": "United States Politics and Government",
+        "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+        "source": "New York Times Politics",
+        "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html",
+        "source": "New York Times Politics",
+        "title": "Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case",
+        "publicationDate": "2026-12-16",
+        "category": "United States Politics and Government",
+        "summary": "In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/",
+        "source": "Washington Post Politics",
+        "title": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "The U.S. president repeatedly praised his Russian counterpart and made clear more explicitly than ever that he blames Ukrainian President Volodymyr Zelensky for the continued war.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/",
+        "source": "Washington Post Politics",
+        "title": "Supreme Court declines teen’s request to upend Wash. rules for trans athletes",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "The high court has said states can ban transgender athletes, but not whether they can allow them to participate.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/15/russias-inclusion-g-20-forces-awkward-diplomatic-workarounds/",
+        "source": "Washington Post Politics",
+        "title": "Russia’s inclusion at G-20 forces awkward diplomatic work-arounds",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "European allies opposed Sergei Lavrov’s presence at a “family photo,” leading Washington to exclude Russia alongside some U.S. partners, too.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/15/russias-inclusion-g-20-forces-awkward-diplomatic-workarounds/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
+        "source": "Washington Post Politics",
+        "title": "Grand jury rejected Justice Dept. attempt to prosecute James Comey, judge says",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "A federal magistrate scolded a prosecutor for failing to disclose that the grand jury declined to indict the former FBI director.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Trump closes G20 summit by defending relationship with Putin",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "publicationDate": "2026-12-16",
+        "category": "Foreign Policy",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Every UK household to pay £150 levy to fund the BBC",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
+        "url": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Asia’s capex supercycle lives on",
+        "publicationDate": "2026-12-16",
+        "category": "Other",
+        "summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+        "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.rand.org/pubs/research_reports/RRA4379-1.html",
+        "source": "RAND Corporation",
+        "title": "Indicators of Readiness for Military Service in State and Local Education Policies",
+        "publicationDate": "2026-12-15",
+        "category": "Defense",
+        "summary": "The authors examine whether state and local education policies—including school accountability systems, college and career readiness frameworks, and military-recruiter access policies—treat military service as a viable postgraduation pathway.",
+        "url": "https://www.rand.org/pubs/research_reports/RRA4379-1.html"
+    },
+    {
+        "id": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman",
+        "source": "Council on Foreign Relations",
+        "title": "A Geoeconomic Knife’s Edge: Forecasting 2027 With Mike Froman",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "This week on The Spillover, host Rebecca Patterson and CFR President Michael Froman discuss the geopolitical and geoeconomic outlook for 2027. The year 2026 had many surprises, from the seizure of Venezuelan President Nicolás Maduro to the start of the Iran war. Froman says the January Maduro raid “surprised just about everybody” and that the […]",
+        "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman"
+    },
+    {
+        "id": "https://www.cfr.org/articles/the-ratification-of-the-bill-of-rights",
+        "source": "Council on Foreign Relations",
+        "title": "The Ratification of the Bill of Rights",
+        "publicationDate": "2026-12-15",
+        "category": "Article",
+        "summary": "The ten amendments that stand as a defining feature of American democracy were born out of a political compromise between the Constitution’s supporters and its opponents.",
+        "url": "https://www.cfr.org/articles/the-ratification-of-the-bill-of-rights"
+    },
+    {
+        "id": "https://www.cfr.org/articles/five-things-congress-needs-to-know-from-lutnick",
+        "source": "Council on Foreign Relations",
+        "title": "Five Things Congress Needs to Know From Howard Lutnick",
         "publicationDate": "2026-12-15",
         "category": "Economy",
-        "summary": "Commerce Secretary Howard Lutnick reportedly will not share his private conversations with President Trump during his upcoming Senate Banking Committee hearing next week, according to a new report. Lutnick is scheduled to testify Thursday after multiple reports alleged he took a softer line on Nvidia and delayed adding Singaporean-based data center and cloud firm Megaspeed...",
-        "url": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/"
+        "summary": "As Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee, lawmakers should press him on export-control lapses that allowed advanced Nvidia AI chips to reach China.",
+        "url": "https://www.cfr.org/articles/five-things-congress-needs-to-know-from-lutnick"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
-        "source": "The Hill",
-        "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+        "id": "https://www.cfr.org/articles/a-guide-to-gadi-eisenkots-policy-vision-for-israel",
+        "source": "Council on Foreign Relations",
+        "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel",
         "publicationDate": "2026-12-15",
         "category": "Foreign Policy",
-        "summary": "President Trump on Monday night is scheduled to host world leaders for a dinner at Mar-a-Lago during the Group of 20 (G20) summit, which is taking place at Trump National Doral Miami. The day started with the traditional “family photo,” which notably included Chinese President Xi Jinping, Russian Foreign Minister Sergey Lavrov and some leaders...",
-        "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/"
+        "summary": "Although Gadi Eisenkot’s ideologically diverse coalition proposes significantly different policies from Benjamin Netanyahu’s government in some respects, the two share many of the same underlying goals. However, a more pragmatic Eisenkot government could help reverse Israel’s growing international isolation and restore its standing abroad.",
+        "url": "https://www.cfr.org/articles/a-guide-to-gadi-eisenkots-policy-vision-for-israel"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
-        "source": "The Hill",
-        "title": "US and India announce trade deal at G20",
-        "publicationDate": "2026-12-15",
-        "category": "Administration",
-        "summary": "Leaders from the United States and India announced they struck a trade deal during this year’s Group of 20 (G20) summit in Doral, Fla. “We’ve had a great relationship from the beginning,” President Trump stated before signing the deal, referring to Indian Prime Minister Narendra Modi. Modi posted to social media that he “had a...",
-        "url": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/"
-    },
-    {
-        "id": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
-        "source": "The Hill",
-        "title": "House passes healthcare package, sending it to Senate",
-        "publicationDate": "2026-12-15",
-        "category": "Healthcare",
-        "summary": "The House overwhelmingly passed a bipartisan healthcare package Monday, sending it to the Senate for consideration. The lower chamber passed the package by a vote of 358-6. The package, dubbed the Health Care Extenders and Improvement Act, was brought to the floor under a fast-track process known as suspension of the rules, which requires two-thirds...",
-        "url": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
-        "source": "New York Times Politics",
-        "title": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
-        "publicationDate": "2026-12-15",
-        "category": "Foreign Policy",
-        "summary": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-        "source": "New York Times Politics",
-        "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+        "id": "https://www.hudson.org/foreign-policy/china-insider-us-tariffs-china-whats-really-stake-international-human-rights-day-china-insider",
+        "source": "Hudson Institute",
+        "title": "US Tariffs on China, International Human Rights Day and Human Rights in US-China Diplomacy, and a Record Seizure of Chinese Drug Precursor Chemicals",
         "publicationDate": "2026-12-15",
         "category": "Defense",
-        "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
-        "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+        "summary": "US Tariffs on China, International Human Rights Day and Human Rights in US-China Diplomacy, and a Record Seizure of Chinese Drug Precursor Chemicals bbert@hudson.org Tue, 12/15/2026 - 15:47 SVG Podcast Dec 15, 2026 Hudson Institute US Tariffs on China, International Human Rights Day and Human Rights in US-China Diplomacy, and a Record Seizure of Chinese Drug Precursor Chemicals Miles Yu Senior Fellow and Director,...",
+        "url": "https://www.hudson.org/foreign-policy/china-insider-us-tariffs-china-whats-really-stake-international-human-rights-day-china-insider"
     },
     {
-        "id": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
-        "source": "Washington Post Politics",
-        "title": "California’s high court says it may reject Newsom’s death row mass commutation",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "The court did not sign off on a blanket commutation of hundreds of prisoners convicted of felonies outside of their capital crimes.",
-        "url": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/",
-        "source": "Washington Post Politics",
-        "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "‘No cars allowed except if you’re the head of the country,’ Trump boasted after DeSantis closed 70-mile stretch of turnpike for Mar-a-Lago event.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/14/trump-aides-want-extend-controversial-exhibit-statues-dc/",
-        "source": "Washington Post Politics",
-        "title": "Trump officials want to extend display of statue honoring an enslaver",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "The exhibit in downtown Washington centers on a statue of Caesar Rodney, a founding father and enslaver that Trump has said should be recognized.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/14/trump-aides-want-extend-controversial-exhibit-statues-dc/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/",
-        "source": "Washington Post Politics",
-        "title": "Senate set to abandon nomination of ex-Hegseth aide to Army’s top post",
-        "publicationDate": "2026-12-15",
-        "category": "Defense",
-        "summary": "Republican lawmakers played a key role in stopping the promotion of Gen. Christopher LaNeve, said people familiar with the matter.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "id": "https://www.hudson.org/foreign-policy/trump-hosts-world-leader-talks-trade-ai-ukraine-ken-moriyasu",
+        "source": "Hudson Institute",
+        "title": "Trump Hosts World Leaders for Talks on Trade, AI, and Ukraine",
         "publicationDate": "2026-12-15",
         "category": "Foreign Policy",
-        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+        "summary": "Trump Hosts World Leaders for Talks on Trade, AI, and Ukraine bbert@hudson.org Tue, 12/15/2026 - 14:58 SVG In the Media Dec 14, 2026 ABC News Trump Hosts World Leaders for Talks on Trade, AI, and Ukraine Ken Moriyasu Senior Fellow Ken Moriyasu In the Media Caption (Screenshot via ABC) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to LinkedIn LinkedIn Share to...",
+        "url": "https://www.hudson.org/foreign-policy/trump-hosts-world-leader-talks-trade-ai-ukraine-ken-moriyasu"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.hudson.org/foreign-policy/holiday-ceasefire-ukraine-state-us-israeli-relations-rebeccah-heinrichs",
+        "source": "Hudson Institute",
+        "title": "Holiday Ceasefire in Ukraine and the State of US-Israeli Relations",
+        "publicationDate": "2026-12-15",
+        "category": "Defense",
+        "summary": "Holiday Ceasefire in Ukraine and the State of US-Israeli Relations bbert@hudson.org Tue, 12/15/2026 - 14:49 SVG In the Media Dec 11, 2026 Fox News Holiday Ceasefire in Ukraine and the State of US-Israeli Relations Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via Fox News) Toggle Table of Contents Contents Contents Share to...",
+        "url": "https://www.hudson.org/foreign-policy/holiday-ceasefire-ukraine-state-us-israeli-relations-rebeccah-heinrichs"
+    },
+    {
+        "id": "https://www.hudson.org/national-security-defense/ukraine-war-looms-large-over-g20-summit-rebeccah-heinrichs",
+        "source": "Hudson Institute",
+        "title": "Ukraine War Looms Large over G20 Summit",
+        "publicationDate": "2026-12-15",
+        "category": "Defense",
+        "summary": "Ukraine War Looms Large over G20 Summit bbert@hudson.org Tue, 12/15/2026 - 14:09 SVG In the Media Dec 14, 2026 Fox News Ukraine War Looms Large over G20 Summit Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via Fox News) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to...",
+        "url": "https://www.hudson.org/national-security-defense/ukraine-war-looms-large-over-g20-summit-rebeccah-heinrichs"
+    },
+    {
+        "id": "https://www.hudson.org/foreign-policy/when-trump-xi-dine-accountability-alliances-will-be-menu-nicholas-snyder",
+        "source": "Hudson Institute",
+        "title": "When Trump and Xi Dine, Accountability and Alliances Will Be on the Menu",
+        "publicationDate": "2026-12-15",
+        "category": "Defense",
+        "summary": "When Trump and Xi Dine, Accountability and Alliances Will Be on the Menu bbert@hudson.org Tue, 12/15/2026 - 14:01 SVG Commentary Dec 15, 2026 Fox News When Trump and Xi Dine, Accountability and Alliances Will Be on the Menu Holding China accountable, including through our alliances, will be the real message at the Trump-Xi dinner. Nick Snyder Senior Fellow (Nonresident) Nick Snyder Commentary Caption US President...",
+        "url": "https://www.hudson.org/foreign-policy/when-trump-xi-dine-accountability-alliances-will-be-menu-nicholas-snyder"
+    },
+    {
+        "id": "https://cms.hoover.org/research/naughty-or-nice-wsjs-kimberley-strassel-corruption-iran-fed-and-ai",
+        "source": "Hoover Institution",
+        "title": "Naughty Or Nice? WSJ’s Kimberley Strassel On Corruption, Iran, The Fed And AI",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "Kimberley Strassel joins the GoodFellows to discuss where things stand regarding embattled Trump cabinet members and the Nvidia scandal (is it about more than export controls?), congressional Democrats breaking ranks and supporting a landmark federal permitting bill, the definition of “victory” in Iran, Kevin Warsh’s performance as the Federal Reserve’s chair. Plus, AI optimism vs. doomsaying.",
+        "url": "https://cms.hoover.org/research/naughty-or-nice-wsjs-kimberley-strassel-corruption-iran-fed-and-ai"
+    },
+    {
+        "id": "https://cms.hoover.org/research/where-are-we-now-and-where-are-we-going",
+        "source": "Hoover Institution",
+        "title": "Where Are We Now, And Where Are We Going?",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "Hoover Institution fellow Michael McFaul is hosting a final live Q&A for 2026. Join his Q&A on December 18 at 11 AM PT via Substack Live on McFaul's World. There’s no need to register in advance. Simply visit McFaul’s World at the scheduled time, and you’ll be able to join the live conversation and submit your questions.",
+        "url": "https://cms.hoover.org/research/where-are-we-now-and-where-are-we-going"
+    },
+    {
+        "id": "https://cms.hoover.org/research/use-ai-peace",
+        "source": "Hoover Institution",
+        "title": "Use AI For Peace",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "Hoover Institution fellow Jacquelyn Schneider noted that the models routinely defaulted to escalation over de-escalation. This comes with the Doomsday Clock standing at 85 seconds to midnight, its closest point in 79 years, while the New START Treaty - a bilateral pact to reduce nuclear arms between the US and Russia - has expired without a successor.",
+        "url": "https://cms.hoover.org/research/use-ai-peace"
+    },
+    {
+        "id": "https://cms.hoover.org/research/victor-davis-hanson-what-happens-israel-after-netanyahu",
+        "source": "Hoover Institution",
+        "title": "Victor Davis Hanson: What Happens To Israel After Netanyahu?",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "Hoover Institution fellow Victor Davis Hanson asks what happens to Israel after Benjamin Netanyahu? Hanson says as Gadi Eisenkot takes the reins, he inherits a window of opportunity—but the threats facing the Jewish state have not disappeared.",
+        "url": "https://cms.hoover.org/research/victor-davis-hanson-what-happens-israel-after-netanyahu"
+    },
+    {
+        "id": "https://cms.hoover.org/research/trump-weak-taiwan-and-has-abandoned-ukraine-fmr-nato-amb-nicholas-burns",
+        "source": "Hoover Institution",
+        "title": "Trump Is 'Weak' On Taiwan And Has 'Abandoned Ukraine': Fmr. NATO Amb. Nicholas Burns",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "Hoover Institution fellow Nicholas Burns shares his thoughts about President Trump's meeting with Chinese President Xi during the G20 in Florida as well as Russian President Putin joining the summit virtually.",
+        "url": "https://cms.hoover.org/research/trump-weak-taiwan-and-has-abandoned-ukraine-fmr-nato-amb-nicholas-burns"
+    },
+    {
+        "id": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/",
+        "source": "European Council on Foreign Relations",
+        "title": "Licence to trade: Why bureaucracy could hobble the EU-India agreement",
+        "publicationDate": "2026-12-15",
+        "category": "Asia",
+        "summary": "The EU and India are signing their biggest free trade agreement this week. But the deal will only live up to its promise if the two vast bureaucracies learn to trust each other’s checks—and certification is where that trust will be tested first",
+        "url": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/"
+    },
+    {
+        "id": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/",
+        "source": "European Council on Foreign Relations",
+        "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+        "publicationDate": "2026-12-15",
+        "category": "European Power",
+        "summary": "The Trump administration is pressing the EU to weaken its digital rules, sanctioning European officials and backing allies in European politics. The EU has the means to resist, but it needs the will to use them.",
+        "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/"
+    },
+    {
+        "id": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous/",
+        "source": "European Council on Foreign Relations",
+        "title": "Are we heading for world war three? No, but maybe for something just as dangerous",
+        "publicationDate": "2026-12-15",
+        "category": "ECFR Council",
+        "summary": "Yes, we should learn from history, but the new deadly threats are very different from those of 1914 or 1939",
+        "url": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous/"
+    },
+    {
+        "id": "https://www.cer.eu/media/unpacking-europe-what-should-europe-expect-2027",
+        "source": "Centre for European Reform",
+        "title": "Unpacking Europe: What should Europe expect in 2027?",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "Armida van Rij is joined by her colleagues, Ian Bond, Charles Grant and Sander Tordoir to look ahead to 2027 and discuss next year's biggest issues and critical moments to look out for. They unpack what to expect of EU-UK relations in 2027, analyse tensions between the EU and China over trade and discuss what to look out for in the war in Ukraine, as well as how these issues will be impacted by Europe's 'year of...",
+        "url": "https://www.cer.eu/media/unpacking-europe-what-should-europe-expect-2027"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+        "source": "NPR Politics",
+        "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+        "source": "NPR Politics",
+        "title": "BBC lawyers to question Trump under oath next month in defamation case",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+        "source": "NPR Politics",
+        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+        "source": "NPR Politics",
+        "title": "Takeaways from the Trump-hosted G20 summit",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+        "source": "NPR Politics",
+        "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+        "publicationDate": "2026-12-15",
+        "category": "Other",
+        "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+        "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "Secretary of State Marco Rubio said Tuesday his conversation with Russian Foreign Minister Sergey Lavrov at a G20 summit dinner was \"mostly casual and social\" after official Russian social media accounts suggested sarcastically it was evidence that attempts to isolate Russia over the war in Ukraine are failing.",
+        "url": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+        "source": "PBS NewsHour Politics",
+        "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+        "publicationDate": "2026-12-15",
+        "category": "Supreme Court",
+        "summary": "The justices denied an emergency appeal from a high school wrestler challenging rules allowing transgender athletes to compete on girls' teams, over a dissent from Justices Samuel Alito and Clarence Thomas.",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+        "source": "PBS NewsHour Politics",
+        "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+        "publicationDate": "2026-12-15",
+        "category": "james comey",
+        "summary": "A federal grand jury declined to return an indictment last week against former FBI Director James Comey, a prosecutor told a judge Tuesday, in yet another setback for President Donald Trump's relentless pursuit of his longtime foe.",
+        "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question",
+        "publicationDate": "2026-12-15",
+        "category": "corruption",
+        "summary": "President Donald Trump said Tuesday during his closing news conference at the G20 summit that he is \"not a corrupt person.\"",
+        "url": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+        "source": "PBS NewsHour Politics",
+        "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+        "publicationDate": "2026-12-15",
+        "category": "Foreign Policy",
+        "summary": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended, a dinner between President Trump and China's Xi Jinping is up next. Liz Landers reports.",
+        "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/15/defense-bill-hits-roadblock-with-little-time-left-houses-calendar/",
+        "source": "Washington Post Politics",
+        "title": "Defense bill hits roadblock with little time left on the House’s calendar",
+        "publicationDate": "2026-12-15",
+        "category": "Defense",
+        "summary": "If Congress fails to pass it this year, Democrats may seek to alter the bill when they take control — potentially setting up a clash with the White House.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/15/defense-bill-hits-roadblock-with-little-time-left-houses-calendar/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "US signs trade deals with Vietnam and India at G20",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
         "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        "category": "Foreign Policy",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
         "publicationDate": "2026-12-15",
         "category": "Other",
-        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-        "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "First major redesign of euro banknotes revealed",
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
         "publicationDate": "2026-12-15",
         "category": "Other",
-        "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-        "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "FirstFT: State Street explores deals for UBS businesses",
+        "title": "Trump-Xi bonhomie conceals deep US-China tensions",
         "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "Also in today’s newsletter: Putin’s G20 appearance and Dubai investors’ woes",
-        "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1"
+        "category": "Foreign Policy",
+        "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+        "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Serbia blast intensifies Europe’s ammunition shortage",
+        "title": "Border patrol agent charged with murder over Minneapolis shooting",
         "publicationDate": "2026-12-15",
         "category": "Other",
-        "summary": "Arms factory in Barič was one of two major facilities in Europe capable of producing chemicals for shells, mines and attack drones",
-        "url": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/6bdd1028-e80d-47cd-80bb-2c6d2d996441?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Westminster’s renovation debate is an unholy mess",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "A combination of excessive nostalgia and financial illiteracy leaves nobody satisfied",
-        "url": "https://www.ft.com/content/6bdd1028-e80d-47cd-80bb-2c6d2d996441?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Masa Son’s AI stress test",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "The SoftBank boss has been forced on to the defensive",
-        "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/63b71a67-05fb-4e45-a589-b53c3253a746?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Burnham’s devolution plan will be undermined by lack of local skills, warns business",
-        "publicationDate": "2026-12-15",
-        "category": "Other",
-        "summary": "Mayors will need to tap private sector experience once extra powers are decentralised, say the CBI and incoming Number 10 North adviser",
-        "url": "https://www.ft.com/content/63b71a67-05fb-4e45-a589-b53c3253a746?syn-25a6b1a6=1"
-    },
-    {
-        "id": "R45000",
-        "source": "Congressional Research Service",
-        "title": "Christian Holidays: Fact Sheet",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "Christianity is one of the three major Abrahamic faiths, alongside Islam and Judaism. The religion is centered on the life, teachings and death of Jesus of Nazareth (The Christ) and is the most practiced of the world’s religions. The Pew Research Center estimates that 63% of U.S. adults self-identify as Christian as of 2024. There are a large number of Christian traditions, with great variation in which holidays...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R45000/R45000.11.pdf"
+        "summary": "State charges follow the killing of Alex Pretti during the immigration enforcement ‘surge’ earlier this year",
+        "url": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA5401-1.html",
@@ -205,33 +502,6 @@
         "category": "Foreign Policy",
         "summary": "November highlighted many of the same tensions, deals, and dependencies that characterize China’s engagement with South Asia.",
         "url": "https://www.cfr.org/articles/china-in-south-asia-november-2026"
-    },
-    {
-        "id": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
-        "source": "Council on Foreign Relations",
-        "title": "Preventing Regional War in the Horn of Africa",
-        "publicationDate": "2026-12-14",
-        "category": "Report",
-        "summary": "Sudan’s civil war risks drawing proxy groups and neighboring states into a wider conflict across the Horn of Africa. EJ Hogendoorn, nonresident senior fellow at the Atlantic Council’s Africa Center, recommends that the United States press external backers to end their support for the combatants while working to contain spillover.",
-        "url": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa"
-    },
-    {
-        "id": "https://www.cfr.org/articles/ten-elections-to-watch-in-2027",
-        "source": "Council on Foreign Relations",
-        "title": "Ten Elections to Watch in 2027",
-        "publicationDate": "2026-12-14",
-        "category": "Article",
-        "summary": "Numerous countries will hold elections in 2027. Here are ten to watch.",
-        "url": "https://www.cfr.org/articles/ten-elections-to-watch-in-2027"
-    },
-    {
-        "id": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics",
-        "source": "Council on Foreign Relations",
-        "title": "The Doral G20: Geopolitics Trumps Economics",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "G20 leaders gathering in Florida this week face economic challenges from Chinese overcapacity to energy security. Geopolitical tensions, particularly involving China and Russia, make genuine breakthroughs unlikely.",
-        "url": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics"
     },
     {
         "id": "https://www.heritage.org/china/report/the-back-door-beijing-what-the-nvidia-megaspeed-scandal-reveals-about-americas-0",
@@ -279,267 +549,6 @@
         "url": "https://www.heritage.org/border-security/commentary/playing-afghan-roulette-american-safety"
     },
     {
-        "id": "https://www.hudson.org/foreign-policy/indian-pm-modi-holds-bilateral-meetings-german-chancellor-merz-uk-pm-burnham-aparna-pande",
-        "source": "Hudson Institute",
-        "title": "Indian PM Modi Holds Bilateral Meetings with German Chancellor Merz, UK PM Burnham",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "Indian PM Modi Holds Bilateral Meetings with German Chancellor Merz, UK PM Burnham bbert@hudson.org Mon, 12/14/2026 - 12:00 SVG In the Media Dec 13, 2026 WION Indian PM Modi Holds Bilateral Meetings with German Chancellor Merz, UK PM Burnham Aparna Pande Senior Fellow Aparna Pande In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook...",
-        "url": "https://www.hudson.org/foreign-policy/indian-pm-modi-holds-bilateral-meetings-german-chancellor-merz-uk-pm-burnham-aparna-pande"
-    },
-    {
-        "id": "https://www.hudson.org/foreign-policy/modi-carney-announce-renewal-nuclear-cooperation-working-group-aparna-pande",
-        "source": "Hudson Institute",
-        "title": "Modi, Carney Announce Renewal of Nuclear Cooperation Working Group",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "Modi, Carney Announce Renewal of Nuclear Cooperation Working Group bbert@hudson.org Mon, 12/14/2026 - 11:50 SVG In the Media Dec 12, 2026 WION Modi, Carney Announce Renewal of Nuclear Cooperation Working Group Aparna Pande Senior Fellow Aparna Pande In the Media Caption (Screenshot via YouTube) Toggle Table of Contents Contents Contents Share to Twitter Twitter Share to Facebook Facebook Share to LinkedIn LinkedIn...",
-        "url": "https://www.hudson.org/foreign-policy/modi-carney-announce-renewal-nuclear-cooperation-working-group-aparna-pande"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/nato-china-future-us-military-alliances",
-        "source": "Hudson Institute",
-        "title": "NATO, China, and the Future of US Military Alliances",
-        "publicationDate": "2026-12-14",
-        "category": "Defense",
-        "summary": "NATO, China, and the Future of US Military Alliances bbert@hudson.org Mon, 12/14/2026 - 11:31 SVG Podcast Dec 11, 2026 Defense and Aerospace Report NATO, China, and the Future of US Military Alliances Patrick M. Cronin Asia-Pacific Security Chair Patrick M. Cronin Podcast Caption The USS George Washington pulls into port in Yokosuka, Japan, December 12, 2026. (US Navy) Toggle Table of Contents Contents Contents...",
-        "url": "https://www.hudson.org/national-security-defense/nato-china-future-us-military-alliances"
-    },
-    {
-        "id": "https://www.hudson.org/national-security-defense/eisenkot-replaces-netanyahu-iran-faces-pressure-us-blockade-rebeccah-heinrichs",
-        "source": "Hudson Institute",
-        "title": "Eisenkot Replaces Netanyahu as Iran Faces Pressure from US Blockade",
-        "publicationDate": "2026-12-14",
-        "category": "Defense",
-        "summary": "Eisenkot Replaces Netanyahu as Iran Faces Pressure from US Blockade bbert@hudson.org Mon, 12/14/2026 - 11:03 SVG In the Media Dec 11, 2026 Fox News Eisenkot Replaces Netanyahu as Iran Faces Pressure from US Blockade Rebeccah L. Heinrichs Senior Fellow and Director, Keystone Defense Initiative Rebeccah L. Heinrichs In the Media Caption (Screenshot via Fox News) Toggle Table of Contents Contents Contents Share to...",
-        "url": "https://www.hudson.org/national-security-defense/eisenkot-replaces-netanyahu-iran-faces-pressure-us-blockade-rebeccah-heinrichs"
-    },
-    {
-        "id": "https://www.hudson.org/human-rights/battle-protect-nigerias-christians-not-won-nina-shea",
-        "source": "Hudson Institute",
-        "title": "The Battle to Protect Nigeria’s Christians Is Not Won",
-        "publicationDate": "2026-12-14",
-        "category": "Defense",
-        "summary": "The Battle to Protect Nigeria’s Christians Is Not Won bbert@hudson.org Mon, 12/14/2026 - 10:36 SVG Commentary Dec 11, 2026 National Review The Battle to Protect Nigeria’s Christians Is Not Won The State Department should double down in standing up for the country’s persecuted Christians. Nina Shea Senior Fellow and Director, Center for Religious Freedom Nina Shea Commentary Caption A destroyed house and a burned...",
-        "url": "https://www.hudson.org/human-rights/battle-protect-nigerias-christians-not-won-nina-shea"
-    },
-    {
-        "id": "https://cms.hoover.org/research/yo-yo-ma-music-american-values-and-human-connection",
-        "source": "Hoover Institution",
-        "title": "Yo-Yo Ma On Music, American Values, And Human Connection",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "Renowned cellist Yo-Yo Ma sits down with Hoover Institution Director Condoleezza Rice to discuss the people, opportunities, and musical traditions that have inspired and guided his unique life and career.",
-        "url": "https://cms.hoover.org/research/yo-yo-ma-music-american-values-and-human-connection"
-    },
-    {
-        "id": "https://cms.hoover.org/research/glenn-loury-new-perspective-drug-addiction",
-        "source": "Hoover Institution",
-        "title": "Glenn Loury: A New Perspective On Drug Addiction",
-        "publicationDate": "2026-12-14",
-        "category": "Healthcare",
-        "summary": "Hoover Institution fellow Glenn Loury talks with Sally Satel, lecturer at the Yale School of Medicine and senior fellow at the American Enterprise Institute, about her forthcoming book, Not a Disease: Rethinking Addiction in the Heart of America’s Overdose Crisis.",
-        "url": "https://cms.hoover.org/research/glenn-loury-new-perspective-drug-addiction"
-    },
-    {
-        "id": "https://cms.hoover.org/research/lanhee-chen-meet-press-full-episode-0",
-        "source": "Hoover Institution",
-        "title": "Lanhee Chen: Meet The Press Full Episode",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "(40:14) Hoover Institution fellow Lanhee Chen joins a panel discussing the 2028 presidential race.",
-        "url": "https://cms.hoover.org/research/lanhee-chen-meet-press-full-episode-0"
-    },
-    {
-        "id": "https://cms.hoover.org/research/vivek-lall-india-us-defence-ties-poised-major-push-2027-co-development-gain-momentum",
-        "source": "Hoover Institution",
-        "title": "Vivek Lall: India-US Defence Ties Poised For Major Push In 2027, Co-Development To Gain Momentum: General Atomics Global Corporation CEO",
-        "publicationDate": "2026-12-14",
-        "category": "Technology",
-        "summary": "Hoover Institution fellow Vivek Lall discusses India's growing capabilities as a strategic technology and manufacturing partner for the US.",
-        "url": "https://cms.hoover.org/research/vivek-lall-india-us-defence-ties-poised-major-push-2027-co-development-gain-momentum"
-    },
-    {
-        "id": "https://cms.hoover.org/research/trump-washington-corruption-and-growing-divide-victor-davis-hanson",
-        "source": "Hoover Institution",
-        "title": "Trump, Washington Corruption And The Growing Divide | Victor Davis Hanson",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "Hoover Institution fellow Victor Davis Hanson examines the Trump administration, government fraud, political corruption, immigration enforcement, and the state of America's criminal justice system.",
-        "url": "https://cms.hoover.org/research/trump-washington-corruption-and-growing-divide-victor-davis-hanson"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-        "source": "NPR Politics",
-        "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-        "source": "NPR Politics",
-        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-        "source": "NPR Politics",
-        "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-        "publicationDate": "2026-12-14",
-        "category": "Defense",
-        "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
-        "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
-        "source": "PBS NewsHour Politics",
-        "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
-        "publicationDate": "2026-12-14",
-        "category": "AI",
-        "summary": "President Trump welcomed world leaders to his Florida golf resort for the annual G20 summit. Trade disputes, rising energy costs and wars abroad loom over the two days of talks. Trump is also set to meet with Chinese President Xi Jinping for the fourth time this year. White House correspondent Liz Landers reports from Doral, Florida.",
-        "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished",
-        "source": "PBS NewsHour Politics",
-        "title": "Tamara Keith and Amy Walter on what the Republican-led Congress accomplished",
-        "publicationDate": "2026-12-14",
-        "category": "Politics Monday",
-        "summary": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join Geoff Bennett to discuss the latest political news, including Republicans winning two House runoffs in Louisiana, what the GOP-led Congress accomplished over two years, the White House \"committee of inquiry\" into Federal Reserve governor Lisa Cook and Democrats pushing for a new Jeffrey Epstein investigation.",
-        "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack",
-        "source": "PBS NewsHour Politics",
-        "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
-        "publicationDate": "2026-12-14",
-        "category": "Benjamin Netanyahu",
-        "summary": "The investigation is expected to take years and will look at decisions taken by former Prime Minister Benjamin Netanyahu and other top officials going back more than a decade.",
-        "url": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
-        "publicationDate": "2026-12-14",
-        "category": "Donald Trump news",
-        "summary": "U.S. and Indian officials signed a trade deal on the sidelines of the G20 summit Monday afternoon after weeks of signaling that a breakthrough was close.",
-        "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
-        "source": "PBS NewsHour Politics",
-        "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who charged that he is the sole person responsible for the conflict.",
-        "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
-        "source": "New York Times Politics",
-        "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-        "source": "New York Times Politics",
-        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
-        "source": "New York Times Politics",
-        "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
-        "publicationDate": "2026-12-14",
-        "category": "Politics and Government",
-        "summary": "She’s leaving the Senate just as Democrats claim a big majority.",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
-        "source": "Washington Post Politics",
-        "title": "Federal charges accusing James Comey of leaking to media are dismissed",
-        "publicationDate": "2026-12-14",
-        "category": "Other",
-        "summary": "The judge’s decision marked the Justice Department’s latest failed attempt to prosecute the longtime critic of President Donald Trump.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Diplomacy and Trump branding collide at G20 summit",
-        "publicationDate": "2026-12-14",
-        "category": "Foreign Policy",
-        "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-        "source": "NPR Politics",
-        "title": "How midterm losses are emboldening Republicans to push back against Trump",
-        "publicationDate": "2026-12-13",
-        "category": "Foreign Policy",
-        "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
-        "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-        "source": "NPR Politics",
-        "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-        "publicationDate": "2026-12-13",
-        "category": "Foreign Policy",
-        "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
-        "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
-    },
-    {
-        "id": "https://www.cfr.org/articles/indias-parliament-expansion-favors-the-bjp-but-wont-decide-2029-election",
-        "source": "Council on Foreign Relations",
-        "title": "India’s Parliament Expansion Favors the BJP—but Won’t Decide 2029 Election",
-        "publicationDate": "2026-12-12",
-        "category": "Article",
-        "summary": "The changes represent the most significant reconfiguration of Parliament since independence in 1947. But they are not without controversy.",
-        "url": "https://www.cfr.org/articles/indias-parliament-expansion-favors-the-bjp-but-wont-decide-2029-election"
-    },
-    {
-        "id": "IF10404",
-        "source": "Congressional Research Service",
-        "title": "Iraq",
-        "publicationDate": "2026-12-11",
-        "category": "Defense",
-        "summary": "The Republic of Iraq (Figure 1) sits at a crossroad in the Middle East region, with ties to Iran, Turkey, the Levant, and the Arabian Peninsula that shape Iraqi interests, create constraints and opportunities, and attract intervention. Iran’s government has long-standing relationships with some Iraqi political actors and armed groups, and successive U.S. Administrations have sought to reduce Iran’s influence in...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10404/IF10404.62.pdf"
-    },
-    {
-        "id": "R48574",
-        "source": "Congressional Research Service",
-        "title": "FY2025 Budget Reconciliation Law: Title I, Farm Safety Net and Miscellaneous Provisions",
-        "publicationDate": "2026-12-11",
-        "category": "Economy",
-        "summary": "The FY2025 budget reconciliation law (P.L. 119-21), in Title I (“Committee on Agriculture”), Subtitles C-E and Subtitle F, Section 10607, increased funds available for certain farm support programs and miscellaneous programs that support agricultural and related sectors. On July 21, 2025, the Congressional Budget Office (CBO) estimated that these provisions would increase federal outlays by approximately $64...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R48574/R48574.8.pdf"
-    },
-    {
-        "id": "IF13375",
-        "source": "Congressional Research Service",
-        "title": "Small Business Legal Structures and Federal Program Access",
-        "publicationDate": "2026-12-11",
-        "category": "Economy",
-        "summary": "Overview A small business’s legal structure—how it is organized under state law—affects its access to federal small business programs. Common forms of business structures, including sole proprietorships, partnerships, limited liability companies (LLCs), and corporations, generally qualify for Small Business Administration (SBA) programs as long as they satisfy size, location, ownership, and other requirements. Some...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13375/IF13375.2.pdf"
-    },
-    {
         "id": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/",
         "source": "European Council on Foreign Relations",
         "title": "Shock treatment: What Europeans should tell Xi in Miami",
@@ -576,33 +585,6 @@
         "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html"
     },
     {
-        "id": "https://ecfr.eu/article/where-does-the-afd-go-next/",
-        "source": "European Council on Foreign Relations",
-        "title": "Where does the AfD go next?",
-        "publicationDate": "2026-12-10",
-        "category": "European Power",
-        "summary": "Rather than thinking they can follow Bertolt Brecht’s ironic injunction to dissolve the people and elect another, German mainstream parties need to understand why so many voters would jump over the establishment’s “firewall” to vote for the far-right Alternative for Germany. Denialism will only make the problem worse",
-        "url": "https://ecfr.eu/article/where-does-the-afd-go-next/"
-    },
-    {
-        "id": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/",
-        "source": "European Council on Foreign Relations",
-        "title": "How Beijing drowned out Tusk’s “voice of Europe”",
-        "publicationDate": "2026-12-10",
-        "category": "Foreign Policy",
-        "summary": "Donald Tusk’s trip to Beijing produced minor bilateral agreements for Poland but little of substance for Europe. EU leaders must link future cooperation to wider European interests, or China will keep dictating the narrative",
-        "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/"
-    },
-    {
-        "id": "https://ecfr.eu/special/the-case-for-a-bigger-eu/",
-        "source": "European Council on Foreign Relations",
-        "title": "Ode to joining: The geoeconomic case for a bigger EU",
-        "publicationDate": "2026-12-10",
-        "category": "Foreign Policy",
-        "summary": "China, Russia and Turkey are competing with the EU for influence in the countries between the Adriatic and the Black seas. Enlarging the EU eastward would give Europe more routes to secure its trade, energy and minerals.",
-        "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/"
-    },
-    {
         "id": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
         "source": "RAND Corporation",
         "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools",
@@ -610,15 +592,6 @@
         "category": "Defense",
         "summary": "Using an “if-then” framework, the authors explore artificial intelligence–enabled biological tools’ hazardous capabilities and their risk thresholds, mapping these capabilities to associated policy responses, and recommending risk mitigations.",
         "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html"
-    },
-    {
-        "id": "https://www.rand.org/pubs/research_reports/RRA4391-1.html",
-        "source": "RAND Corporation",
-        "title": "Behavioral Threat Assessment and Management at Institutions of Higher Education",
-        "publicationDate": "2026-12-03",
-        "category": "Other",
-        "summary": "Researchers conducted a mixed-methods study to examine how institutions of higher education structure and operate their behavioral threat assessment and management programs, what challenges they face, and where additional support is needed.",
-        "url": "https://www.rand.org/pubs/research_reports/RRA4391-1.html"
     },
     {
         "id": "https://www.cer.eu/media/unpacking-europe-eu-uk-summit-what-happens-next",
@@ -655,23 +628,5 @@
         "category": "Other",
         "summary": "Description not available from the source feed.",
         "url": "https://www.cer.eu/php-mailing-issue"
-    },
-    {
-        "id": "R49354",
-        "source": "Congressional Research Service",
-        "title": "The 21st Century ROAD to Housing Act (P.L. 119-101)",
-        "publicationDate": "2026-10-20",
-        "category": "Economy",
-        "summary": "The 21st Century ROAD to Housing Act (P.L. 119-101) was enacted at a time of increasing concerns about the affordability of both rental housing and homeownership and the extent to which insufficient housing supply may be contributing to affordability pressures. Both the 118th and 119th Congresses held numerous hearings to explore these concerns. P.L. 119-101 represents a compromise between two bills that were...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49354/R49354.7.pdf"
-    },
-    {
-        "id": "https://www.cer.eu/sign-cer-mailing-list",
-        "source": "Centre for European Reform",
-        "title": "Sign up to the CER Mailing List",
-        "publicationDate": "2026-10-13",
-        "category": "Foreign Policy",
-        "summary": "The CER is an award winning independent think-tank devoted to making the EU work better, and strengthening its role in the world. We are pro-European but not uncritical. Join our mailing list and receive all our publications to your inbox as soon as they are published. We will not share your information with third parties, you can read our full privacy policy here . For any further information or queries please...",
-        "url": "https://www.cer.eu/sign-cer-mailing-list"
     }
 ]
