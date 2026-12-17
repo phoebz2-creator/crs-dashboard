@@ -1,14 +1,5 @@
 [
     {
-        "id": "IF13380",
-        "source": "Congressional Research Service",
-        "title": "China Primer: The Arctic and Antarctica",
-        "publicationDate": "2026-12-17",
-        "category": "Defense",
-        "summary": "The People’s Republic of China (PRC, or China) has been an active participant in polar affairs for more than four decades. Beijing ratified the Antarctic Treaty in 1983 and launched its first reported research expedition to Antarctica the next year. The PRC’s first official Arctic research expedition followed in 1999. Since then, PRC interests in both polar regions have expanded and today include security,...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13380/IF13380.1.pdf"
-    },
-    {
         "id": "https://www.rand.org/pubs/research_reports/RRA4360-6.html",
         "source": "RAND Corporation",
         "title": "Firearm Ownership Among Population Subgroups, 1980–2024",
@@ -25,6 +16,15 @@
         "category": "Other",
         "summary": "Math tutoring can boost student achievement, but many students experience barriers to accessing it. This report details which students receive math tutoring, their perceptions of it, and what schools can do to enhance its effectiveness.",
         "url": "https://www.rand.org/pubs/research_reports/RRA4742-6.html"
+    },
+    {
+        "id": "https://www.cfr.org/articles/an-expert-breakdown-of-the-2026-g20-summit-in-miami",
+        "source": "Council on Foreign Relations",
+        "title": "An Expert Breakdown of the 2026 G20 Summit in Miami",
+        "publicationDate": "2026-12-17",
+        "category": "Article",
+        "summary": "The 2026 Group of Twenty (G20) summit brought the agenda “back to basics” with a focus on economic growth, technological innovation, energy security, and trade. Experts say that although the summit remains an important outlet for direct global engagement, high tensions and competing priorities prevented any kind of meaningful consensus at this year’s meeting.",
+        "url": "https://www.cfr.org/articles/an-expert-breakdown-of-the-2026-g20-summit-in-miami"
     },
     {
         "id": "https://www.cfr.org/articles/russia-ukraine-war-cyberattacks-and-middle-east-conflict-are-top-u-s-security-concerns-for-2027-cfr-report-finds",
@@ -45,18 +45,72 @@
         "url": "https://www.cfr.org/reports/conflicts-to-watch-in-2027"
     },
     {
-        "id": "https://www.hudson.org/national-security-defense/beyond-middle-east-irans-emerging-strategic-missile-threat-nato-can-kasapoglu",
+        "id": "https://www.heritage.org/china/report/closing-the-chinese-visa-loophole-the-northern-mariana-islands-clear-us-national",
+        "source": "Heritage Foundation",
+        "title": "Closing the Chinese-Visa Loophole in the Northern Mariana Islands: A Clear U.S. National Security Interest",
+        "publicationDate": "2026-12-17",
+        "category": "Defense",
+        "summary": "On October 30, 2026, the Department of Homeland Security (DHS) suspended the Commonwealth of the Northern Mariana Islands (CNMI) Economic Vitality and Security Travel Authorization Program (EVS-TAP), which allowed Chinese nationals to enter the CNMI without a visa for temporary visits. U.S. Department of Homeland Security, “Suspension of the Commonwealth of the Northern Mariana Islands (CNMI) Economic Vitality &...",
+        "url": "https://www.heritage.org/china/report/closing-the-chinese-visa-loophole-the-northern-mariana-islands-clear-us-national"
+    },
+    {
+        "id": "https://www.heritage.org/american-history/commentary/spains-prado-honors-its-people-the-smithsonian-shames-ours",
+        "source": "Heritage Foundation",
+        "title": "Spain’s Prado Honors Its People. The Smithsonian Shames Ours",
+        "publicationDate": "2026-12-17",
+        "category": "Defense",
+        "summary": "Spain’s recent elections brought to power a Right newly (and rightly) concerned with preserving national identity and heritage. Doing just that in all its splendor for two centuries has been the job of the museum of El Prado. Even the very woke government that was defeated has not politicized El Prado as American leftists have done with the Smithsonian. Why? And what are the lessons for us? “They wouldn’t dare,”...",
+        "url": "https://www.heritage.org/american-history/commentary/spains-prado-honors-its-people-the-smithsonian-shames-ours"
+    },
+    {
+        "id": "https://www.heritage.org/conservatism/commentary/marley-wasnt-dead-begin",
+        "source": "Heritage Foundation",
+        "title": "Marley Wasn’t Dead To Begin With",
+        "publicationDate": "2026-12-17",
+        "category": "Economy",
+        "summary": "For many Decembers, my family preserved a custom. We’d drive to Montgomery, where the Alabama Shakespeare Festival (ASF) rose like a brick cathedral from its winter-bare park. Inside, on a dimly lit stage, actors performed “A Christmas Carol.” Old Ebenezer Scrooge, as he had the year before and the year before that, fell asleep a miser and awoke a saint. This year, however, the ASF faithlessly chose to stage “Elf”...",
+        "url": "https://www.heritage.org/conservatism/commentary/marley-wasnt-dead-begin"
+    },
+    {
+        "id": "https://www.heritage.org/technology/report/glyphosate-the-good-the-bad-and-the-unknown",
+        "source": "Heritage Foundation",
+        "title": "Glyphosate: The Good, the Bad, and the Unknown",
+        "publicationDate": "2026-12-17",
+        "category": "Defense",
+        "summary": "When Robert F. Kennedy Jr. joined forces with Donald Trump in 2024, the country’s chronic disease crisis entered national electoral politics. Discussions of metabolic disease, gut health, hormones, and autoimmunity moved from niche forums to coffee table conversations. Refined sugar and industrially processed carbohydrates now draw much of the blame for the chronic disease epidemic. The role of other environmental...",
+        "url": "https://www.heritage.org/technology/report/glyphosate-the-good-the-bad-and-the-unknown"
+    },
+    {
+        "id": "https://www.hudson.org/national-security-defense/beyond-middle-east-iran-emerging-strategic-missile-threat-nato-can-kasapoglu",
         "source": "Hudson Institute",
         "title": "Beyond the Middle East: Iran’s Emerging Strategic Missile Threat to NATO",
         "publicationDate": "2026-12-17",
         "category": "Defense",
         "summary": "Beyond the Middle East: Iran’s Emerging Strategic Missile Threat to NATO bbert@hudson.org Thu, 12/17/2026 - 08:30 SVG Reports Dec 17, 2026 Hudson Institute Beyond the Middle East: Iran’s Emerging Strategic Missile Threat to NATO Can Kasapoğlu Senior Fellow (Nonresident) Can Kasapoğlu Reports Caption A Boeing C-17A Globemaster III cargo plane of the US Air Force takes off from Ramstein Air Base on April 2, 2026, in...",
-        "url": "https://www.hudson.org/national-security-defense/beyond-middle-east-irans-emerging-strategic-missile-threat-nato-can-kasapoglu"
+        "url": "https://www.hudson.org/national-security-defense/beyond-middle-east-iran-emerging-strategic-missile-threat-nato-can-kasapoglu"
+    },
+    {
+        "id": "https://cms.hoover.org/research/apply-now-2027-george-marotta-memorial-writing-competition",
+        "source": "Hoover Institution",
+        "title": "Apply Now: 2027 George Marotta Memorial Writing Competition",
+        "publicationDate": "2026-12-17",
+        "category": "Other",
+        "summary": "The George Marotta Memorial Writing Competition, hosted by the Hoover Institution, is an annual competition for distinguished essays written by undergraduates as part of their coursework at Stanford University. Essay submissions are expected to come from different disciplines and address widely varying topics that evince a concern with the values and institutions of liberty, including the impact of policies on...",
+        "url": "https://cms.hoover.org/research/apply-now-2027-george-marotta-memorial-writing-competition"
+    },
+    {
+        "id": "https://cms.hoover.org/research/strengthening-american-institutions-next-250-years",
+        "source": "Hoover Institution",
+        "title": "Strengthening American Institutions For The Next 250 Years",
+        "publicationDate": "2026-12-17",
+        "category": "Other",
+        "summary": "What will it take to sustain the American experiment for the next 250 years?",
+        "url": "https://cms.hoover.org/research/strengthening-american-institutions-next-250-years"
     },
     {
         "id": "https://cms.hoover.org/research/2026-fades-out-capitol-fog",
         "source": "Hoover Institution",
-        "title": "2026 Fades Out—Into a Capitol Fog",
+        "title": "2026 Fades Out—Into A Capitol Fog",
         "publicationDate": "2026-12-17",
         "category": "Other",
         "summary": "As the year winds down, foggy mornings in Sacramento seem apt for an incoming governor offering little clarity on a new direction for California—in contrast to a departing governor whose legacy seems clear: eight years of bold talk and disappointing results.",
@@ -81,6 +135,33 @@
         "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society/"
     },
     {
+        "id": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+        "source": "NPR Politics",
+        "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+        "publicationDate": "2026-12-17",
+        "category": "Other",
+        "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+        "source": "NPR Politics",
+        "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+        "publicationDate": "2026-12-17",
+        "category": "Economy",
+        "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+        "source": "NPR Politics",
+        "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+        "publicationDate": "2026-12-17",
+        "category": "Other",
+        "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
+    },
+    {
         "id": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
         "source": "NPR Politics",
         "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -88,15 +169,6 @@
         "category": "Other",
         "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
         "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-        "source": "NPR Politics",
-        "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-        "publicationDate": "2026-12-17",
-        "category": "Foreign Policy",
-        "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
     },
     {
         "id": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
@@ -108,193 +180,184 @@
         "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
     },
     {
-        "id": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
-        "source": "NPR Politics",
-        "title": "Swing voters weigh in on Nvidia scandal",
-        "publicationDate": "2026-12-17",
-        "category": "Other",
-        "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
-        "source": "NPR Politics",
-        "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
-        "publicationDate": "2026-12-17",
-        "category": "Foreign Policy",
-        "summary": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+        "id": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race",
         "source": "PBS NewsHour Politics",
-        "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
-        "publicationDate": "2026-12-17",
-        "category": "congress",
-        "summary": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
-        "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
-        "publicationDate": "2026-12-17",
-        "category": "Economy",
-        "summary": "Commerce Secretary Howard Lutnick told lawmakers he expects Alice Huang, who had an affair with Nvidia CEO Jensen Huang, and her husband Kang Wei to be indicted \"very, very soon\" during his opening remarks in a Senate Banking hearing Thursday.",
-        "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
-        "publicationDate": "2026-12-17",
-        "category": "congress",
-        "summary": "President Donald Trump's veto is unlikely to stand for long. The House will immediately turn to an override of Trump's veto Thursday morning when members come into session.",
-        "url": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-        "source": "PBS NewsHour Politics",
-        "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+        "title": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
         "publicationDate": "2026-12-17",
         "category": "Defense",
-        "summary": "Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee as senators dig into how Nvidia's high-powered artificial intelligence chips made their way to China, in a widening national security probe touching President Donald Trump's administration.",
-        "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+        "summary": "\"Right now, in this AI race, China is six to nine months behind us and we're seeing that gap close because of smuggling and exporting of our chips,\" Blunt Rochester said during a Thursday Senate Banking Committee hearing.",
+        "url": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race"
     },
     {
-        "id": "https://thehill.com/homenews/senate/6287852-howard-lutnick-testimony-senate-hearing-nvidia-bessent/",
-        "source": "The Hill",
-        "title": "Tillis asks 'whose throat should I choke;' Lutnick says Bessent and Greer",
+        "id": "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+        "source": "PBS NewsHour Politics",
+        "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
         "publicationDate": "2026-12-17",
-        "category": "Economy",
-        "summary": "Sen. Thom Tillis (R-N.C.) on Thursday pressed Commerce Secretary Lutnick on who is to blame for the Commerce Department not putting certain Chinese companies on a trade blacklist, with Lutnick naming Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer. During a Senate Banking Committee hearing full of questions about the Nvidia scandal, Tillis...",
-        "url": "https://thehill.com/homenews/senate/6287852-howard-lutnick-testimony-senate-hearing-nvidia-bessent/"
+        "category": "Andy Ogles",
+        "summary": "The report found substantial evidence that Ogles knowingly inflated his campaign fundraising totals during his 2022 run for Congress and sought to conceal the misreporting for two years.",
+        "url": "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel"
     },
     {
-        "id": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/",
-        "source": "The Hill",
-        "title": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official",
+        "id": "https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says",
         "publicationDate": "2026-12-17",
-        "category": "Economy",
-        "summary": "Senate Banking Committee Chair Tim Scott (R-S.C.) announced Thursday the panel is requesting Nvidia's board of directors, Commerce Under Secretary Jeffrey Kessler and Nvidia general counsel Tim Teter appear before Congress as part of its probe into the company's national security scandal. \"If they won't do it voluntarily, we will compel them to come before...",
-        "url": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/"
+        "category": "Commerce Department",
+        "summary": "\"It's not personal. I think, Mr. Secretary that you're really hurting the president of the United States. And I think you're hurting your country,\" Kennedy said. The senator later added, \"I may be wrong. But I doubt it.\"",
+        "url": "https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says"
     },
     {
-        "id": "https://thehill.com/opinion/international/6282863-rwanda-sanctions-congo-peace-deal/",
-        "source": "The Hill",
-        "title": "Sanctions relief for Rwanda is not a bargaining chip — it must be earned",
+        "id": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+        "source": "PBS NewsHour Politics",
+        "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
         "publicationDate": "2026-12-17",
-        "category": "Foreign Policy",
-        "summary": "DR Congo is ready to show its record. Rwanda should be asked to show its own.",
-        "url": "https://thehill.com/opinion/international/6282863-rwanda-sanctions-congo-peace-deal/"
+        "category": "alabama",
+        "summary": "The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute.",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6287793-tammy-bruce-departs-trump-administration-united-nations-post/",
-        "source": "The Hill",
-        "title": "Tammy Bruce exits deputy UN post",
-        "publicationDate": "2026-12-17",
-        "category": "Administration",
-        "summary": "Tammy Bruce, deputy U.S. representative to the United Nations, said Thursday that she departed from her role and will provide a reason \"on my own terms.\" “Yesterday was my last day serving in the Trump administration,” she wrote in a statement on social platform X. “Two years ago, I was honored and surprised to receive...",
-        "url": "https://thehill.com/homenews/administration/6287793-tammy-bruce-departs-trump-administration-united-nations-post/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6287779-patel-girlfriend-threats-plea/",
-        "source": "The Hill",
-        "title": "Man pleads guilty to threatening Patel’s girlfriend",
-        "publicationDate": "2026-12-17",
-        "category": "Administration",
-        "summary": "A Massachusetts man pleaded guilty to sending death threats to the girlfriend of FBI Director Kash Patel after he sent her an email telling her to “watch her back,” an FBI affidavit shows. Defendant Alden Ruml of Cambridge, Mass. was charged with making threats in interstate commerce for sending a vulgar email to Alexis Wilkins,...",
-        "url": "https://thehill.com/homenews/administration/6287779-patel-girlfriend-threats-plea/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-        "source": "New York Times Politics",
-        "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+        "id": "https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH: 'Do you just sit at the kiddie table?' Warren slams Lutnick for deflecting blame in hearing",
         "publicationDate": "2026-12-17",
         "category": "Defense",
-        "summary": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
-        "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
+        "summary": "As he had throughout the hourslong hearing, Lutnick shifted the responsibility to other administration officials, saying that Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer had made key decisions regarding export controls.",
+        "url": "https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
-        "source": "New York Times Politics",
-        "title": "What’s in the Epstein Bill Trump Vetoed?",
+        "id": "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/",
+        "source": "The Hill",
+        "title": "Trump says Lutnick 'defended himself very well' in Senate",
         "publicationDate": "2026-12-17",
-        "category": "Senate",
-        "summary": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
-        "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html"
+        "category": "Foreign Policy",
+        "summary": "President Trump said Thursday that Commerce Secretary Howard Lutnick defended himself \"very well\" when being questioned over his department’s role in advanced Nvidia chips making it to China. “Well, I heard some of it, and I thought he defended himself very well,” Trump said in an interview with Maria Bartiromo via phone at the America...",
+        "url": "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/"
     },
     {
-        "id": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
+        "id": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
+        "source": "The Hill",
+        "title": "Lutnick tussles with senators in fiery hearing: 5 takeaways",
+        "publicationDate": "2026-12-17",
+        "category": "Defense",
+        "summary": "Commerce Secretary Howard Lutnick confronted a Senate panel on Thursday, mounting a fiery defense of his agency’s enforcement of chip export controls as senators from both sides of the aisle didn’t hold back in questioning. Lutnick told the Senate Banking Committee that the Commerce Department should not be held solely responsible for apparent gaps in...",
+        "url": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/"
+    },
+    {
+        "id": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
+        "source": "The Hill",
+        "title": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
+        "publicationDate": "2026-12-17",
+        "category": "Healthcare",
+        "summary": "Lawmakers are looking to push through a broadly-supported health package before the end of the year, but even if this passes, several bipartisan healthcare priorities will be left behind, including a bill that would cap the cost of insulin. The Improving Needed Safeguards for Users of Lifesaving Insulin Now (INSULIN) Act would limit the monthly...",
+        "url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6288967-congressional-gop-votes-epstein-transparency/",
+        "source": "The Hill",
+        "title": "Trump blames 'Epstein yips' for GOP revolt on veto override",
+        "publicationDate": "2026-12-17",
+        "category": "Administration",
+        "summary": "President Trump on Thursday argued that congressional Republicans were not turning on him after they overwhelmingly voted to override his veto of the Epstein Files Transparency Act II, saying they were just afraid of the politics of backing the veto. “I think what it is is they have the Epstein yips,” Trump told host Maria...",
+        "url": "https://thehill.com/homenews/administration/6288967-congressional-gop-votes-epstein-transparency/"
+    },
+    {
+        "id": "https://thehill.com/regulation/court-battles/6288683-venezuelan-man-pleads-guilty-ice/",
+        "source": "The Hill",
+        "title": "Venezuelan man shot by ICE officer pleads guilty to assault in Texas",
+        "publicationDate": "2026-12-17",
+        "category": "Court Battles",
+        "summary": "A Venezuelan man shot in his car by an Immigration and Customs Enforcement (ICE) officer pleaded guilty on Wednesday to a misdemeanor assault charge in Texas. Wilber Rafael Garces Perez, 29, was previously charged with one count of assaulting, resisting, interfering and impeding a federal officer in connection with an incident on Sept. 20. He...",
+        "url": "https://thehill.com/regulation/court-battles/6288683-venezuelan-man-pleads-guilty-ice/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
+        "source": "New York Times Politics",
+        "title": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
+        "publicationDate": "2026-12-17",
+        "category": "Presidential Election of 2028",
+        "summary": "The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.",
+        "url": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html"
+    },
+    {
+        "id": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/the-latest",
         "source": "New York Times Politics",
         "title": "Here’s the latest.",
         "publicationDate": "2026-12-17",
         "category": "Other",
         "summary": "Description not available from the source feed.",
-        "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest"
+        "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/the-latest"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+        "id": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html",
         "source": "New York Times Politics",
-        "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+        "title": "Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress",
         "publicationDate": "2026-12-17",
         "category": "United States Politics and Government",
-        "summary": "The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.",
-        "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
+        "summary": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.",
+        "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "id": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html",
         "source": "New York Times Politics",
-        "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+        "title": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses",
         "publicationDate": "2026-12-17",
-        "category": "Foreign Policy",
-        "summary": "Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.",
-        "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        "category": "United States Politics and Government",
+        "summary": "Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.",
+        "url": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/17/most-do-not-support-right-own-ar-15-style-rifles-post-ipsos-poll-finds/",
+        "id": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
+        "source": "New York Times Politics",
+        "title": "When Will New Epstein Files Be Released? It Could Take a While.",
+        "publicationDate": "2026-12-17",
+        "category": "Law and Legislation",
+        "summary": "The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.",
+        "url": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/17/congress-overriding-trumps-epstein-veto-is-rare-moment-modern-politics/",
         "source": "Washington Post Politics",
-        "title": "Most do not support right to own AR-15-style rifles, Post-Ipsos poll finds",
+        "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "The survey comes as the Supreme Court weighs a major case on whether state and local bans on semiautomatic rifles are constitutional.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/17/most-do-not-support-right-own-ar-15-style-rifles-post-ipsos-poll-finds/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/17/an-obscure-postal-service-proposal-is-scaring-survey-researchers/",
-        "source": "Washington Post Politics",
-        "title": "An obscure Postal Service proposal is scaring survey researchers",
-        "publicationDate": "2026-12-17",
-        "category": "Healthcare",
-        "summary": "Plus: New polling on corruption, government-run health care and 2028",
-        "url": "https://www.washingtonpost.com/politics/2026/12/17/an-obscure-postal-service-proposal-is-scaring-survey-researchers/"
+        "summary": "Presidential vetoes have now been overridden just seven times since 2001.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/17/congress-overriding-trumps-epstein-veto-is-rare-moment-modern-politics/"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
         "source": "Washington Post Politics",
-        "title": "House votes to override Trump’s veto of Epstein bill in stunning rebuke",
+        "title": "GOP-led Congress decisively overrides Trump’s veto on Epstein files bill",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "The Senate is expected to vote on overturning the president’s action as soon as Thursday.",
+        "summary": "The measure now becomes law without the president’s signature, an emphatic rebuke from both chambers.",
         "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/17/schiff-drafting-bill-require-disclosure-donations-trump-projects/",
+        "id": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/",
         "source": "Washington Post Politics",
-        "title": "Schiff drafting bill to require disclosure of donations for Trump projects",
+        "title": "How Congress voted on overriding Trump’s veto of Epstein bill",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "Democrats have said that the White House is wrongly steering funds toward construction favored by President Donald Trump.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/17/schiff-drafting-bill-require-disclosure-donations-trump-projects/"
+        "summary": "See how your Congress members voted on overriding the president’s veto of a bill aimed at releasing more Epstein files.",
+        "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/17/what-lawmakers-are-saying-about-trumps-veto-epstein-files-bill/",
+        "id": "https://www.washingtonpost.com/national-security/2026/12/17/blanche-says-interview-doj-will-fight-epstein-legislation-court/",
         "source": "Washington Post Politics",
-        "title": "What lawmakers are saying about Trump’s veto of the Epstein files bill",
+        "title": "Blanche says in interview DOJ will fight Epstein legislation in court",
+        "publicationDate": "2026-12-17",
+        "category": "Defense",
+        "summary": "In a wide-ranging interview with reporters, Blanche offered a sweeping defense of the Justice Department he leads.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/17/blanche-says-interview-doj-will-fight-epstein-legislation-court/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/national-security/2026/12/17/democrats-question-dojs-use-antitrust-lawyers-immigration-cases/",
+        "source": "Washington Post Politics",
+        "title": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "The president's decision sparked a torrent of bipartisan criticism ahead of a vote Thursday aimed at overriding the veto.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/17/what-lawmakers-are-saying-about-trumps-veto-epstein-files-bill/"
+        "summary": "As investigations loom, the Justice Department is asking its employees to let the agency’s leadership know if anyone from Congress contacts them.",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/17/democrats-question-dojs-use-antitrust-lawyers-immigration-cases/"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -315,6 +378,15 @@
         "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
     },
     {
+        "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "publicationDate": "2026-12-17",
+        "category": "Other",
+        "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
         "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
@@ -322,15 +394,6 @@
         "category": "Foreign Policy",
         "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
         "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-        "publicationDate": "2026-12-17",
-        "category": "Other",
-        "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-        "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
@@ -342,13 +405,13 @@
         "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "House votes to override Trump’s veto of Epstein bill",
+        "title": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "Republican-controlled chamber repudiates the US president over release of files about the late sex offender",
-        "url": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1"
+        "summary": "Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year",
+        "url": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
@@ -360,40 +423,31 @@
         "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "New Israeli government presses ahead with air strikes and settlements",
+        "title": "Peers lash out at Burnham’s plans to abolish House of Lords",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "Country has repeatedly bombed Gaza and neighbouring countries despite change in rhetoric under Gadi Eisenkot",
-        "url": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1"
+        "summary": "King Charles signals concern about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan",
+        "url": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Bank of England holds rates steady at 4%",
+        "title": "Congress overrides Trump’s Epstein bill veto",
         "publicationDate": "2026-12-17",
         "category": "Other",
-        "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-        "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1"
+        "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+        "url": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "ECB raises interest rates a quarter point to 2.75%",
+        "title": "Burnham’s ambitions for UK state face test of fiscal reality",
         "publicationDate": "2026-12-17",
         "category": "Economy",
-        "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-        "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
-    },
-    {
-        "id": "R46695",
-        "source": "Congressional Research Service",
-        "title": "Major Illicit Drug-Producing and DrugTransit Countries and Related Assistance Restrictions",
-        "publicationDate": "2026-12-16",
-        "category": "Defense",
-        "summary": "Illicit drug control has emerged as a focal point of U.S. policy for the second Trump Administration and the 119th Congress. Since the 1980s, the U.S. statutory process for identifying major drug-producing and drug-transit countries and applying foreign assistance restrictions to them has played a role in U.S. engagement with foreign countries on counternarcotics policy and at times has affected broader bilateral...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R46695/R46695.3.pdf"
+        "summary": "Blueprint promises ‘public control’ in a range of areas but economists point to squeezed public finances",
+        "url": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA3536-1.html",
@@ -441,58 +495,13 @@
         "url": "https://www.cfr.org/podcasts/presidents-inbox/the-biggest-economic-risks-of-2027"
     },
     {
-        "id": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
-        "source": "Council on Foreign Relations",
-        "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
-        "publicationDate": "2026-12-16",
-        "category": "Foreign Policy",
-        "summary": "Commerce Secretary Howard Lutnick will face questions from senators on Thursday, as Congress investigates how AI chips reached China, and how many. The answer runs through Commerce’s 2025 decision not to enforce anti-smuggling rules, and fixing it will take more than the rule the department issued in November.",
-        "url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it"
-    },
-    {
-        "id": "https://www.heritage.org/china/commentary/donald-trump-shouldnt-let-summitry-stall-taiwan-arms-sales",
+        "id": "https://www.heritage.org/conservatism/commentary/athens-jerusalem-and-the-western-soul",
         "source": "Heritage Foundation",
-        "title": "Donald Trump Shouldn’t Let Summitry Stall Taiwan Arms Sales",
+        "title": "Athens, Jerusalem, and the Western Soul",
         "publicationDate": "2026-12-16",
         "category": "Defense",
-        "summary": "When President Trump meets with Chinese President Xi Jinping for a record-breaking fourth time this year, on the sidelines of the G20 in Miami, Mr. Xi will again press the U.S. to dial back its support for Taiwan. His target is likely the $14 billion arms package , the largest to date, that would equip Taiwan with the missile systems and interceptors it needs to defend itself. Congress cleared it back in January,...",
-        "url": "https://www.heritage.org/china/commentary/donald-trump-shouldnt-let-summitry-stall-taiwan-arms-sales"
-    },
-    {
-        "id": "https://www.heritage.org/trade/commentary/us-and-india-should-invest-together-break-chinas-grip-supply-chains",
-        "source": "Heritage Foundation",
-        "title": "U.S. and India Should Invest Together To Break China’s Grip on Supply Chains",
-        "publicationDate": "2026-12-16",
-        "category": "Defense",
-        "summary": "The U.S. and India should invest together to build supply chains that are less dependent on China. A jointly backed fund could bring together public and private capital to take stakes in critical industries across the two countries and beyond. The Trump administration's growing use of equity investments makes now a good time to pursue this. China's restrictions on rare-earth exports last year disrupted...",
-        "url": "https://www.heritage.org/trade/commentary/us-and-india-should-invest-together-break-chinas-grip-supply-chains"
-    },
-    {
-        "id": "https://www.heritage.org/crime-and-justice/report/larry-krasner-the-worst-district-attorney-america",
-        "source": "Heritage Foundation",
-        "title": "Larry Krasner: The Worst District Attorney in America",
-        "publicationDate": "2026-12-16",
-        "category": "Defense",
-        "summary": "While the prosecutor at his best is one of the most beneficent forces in our society, when he acts from malice or other base motives, he is one of the worst. —Robert H. Jackson See Robert H. Jackson, The Federal Prosecutor, an address by the Attorney General of the United States delivered at the Second Annual Conference of United States Attorneys, Apr. 1, 1940,...",
-        "url": "https://www.heritage.org/crime-and-justice/report/larry-krasner-the-worst-district-attorney-america"
-    },
-    {
-        "id": "https://www.heritage.org/border-security/commentary/criminal-migrants-are-waiting-mexico-democrats-open-the-borders",
-        "source": "Heritage Foundation",
-        "title": "Criminal Migrants Are Waiting in Mexico for Democrats To Open the Borders",
-        "publicationDate": "2026-12-16",
-        "category": "Economy",
-        "summary": "As the latest of three Honduran migrant caravans recently pushed into southern Mexico, President Donald Trump threatened ruinous “double tariffs ” on Mexico’s economy if President Claudia Sheinbaum failed to break it up. Sheinbaum promptly complied , much like she has for nearly two years now conducting migrant roundups in northern cities and blockading hundreds of thousands more in Mexico’s south under Trump’s...",
-        "url": "https://www.heritage.org/border-security/commentary/criminal-migrants-are-waiting-mexico-democrats-open-the-borders"
-    },
-    {
-        "id": "https://www.heritage.org/defense/report/arctic-security-and-the-high-north-us-strategy-allied-posture-and-competition-the",
-        "source": "Heritage Foundation",
-        "title": "Arctic Security and the High North: U.S. Strategy, Allied Posture, and Competition for the North",
-        "publicationDate": "2026-12-16",
-        "category": "Defense",
-        "summary": "Introduction The return of great-power competition with China and Russia and their increased activity in the Arctic has caused the United States to engage more in Arctic security than it has at any other time since the end of the Cold War. During the Cold War, the United States maintained a huge presence across Alaska, Canada, and Greenland to monitor Soviet air and sea activities in the approaches to North...",
-        "url": "https://www.heritage.org/defense/report/arctic-security-and-the-high-north-us-strategy-allied-posture-and-competition-the"
+        "summary": "Secretary of State Marco Rubio’s thoughtful and inspiring speech delivered at the Acropolis in Athens, Greece, deserves to be remembered for a long time to come, especially in an age increasingly dominated by ideological slogans and short attention spans. The speech combines impressive erudition and soaring rhetoric with an astute, if inevitably controversial, analysis of the contemporary international scene. More...",
+        "url": "https://www.heritage.org/conservatism/commentary/athens-jerusalem-and-the-western-soul"
     },
     {
         "id": "https://www.hudson.org/national-security-defense/ukraine-military-situation-report-december-16-can-kasapoglu",
@@ -549,24 +558,6 @@
         "url": "https://cms.hoover.org/research/reports-american-dream-has-died-are-greatly-exaggerated-according-new-report-fact-65-say"
     },
     {
-        "id": "https://cms.hoover.org/research/harvard-study-3-million-students-finds-locking-away-phones-lifts-test-scores",
-        "source": "Hoover Institution",
-        "title": "Harvard Study Of 3 Million Students Finds Locking Away Phones Lifts Test Scores",
-        "publicationDate": "2026-12-16",
-        "category": "Other",
-        "summary": "Hoover Institution fellow Thomas Dee found almost no difference in average test scores in the three years after schools started using pouches.",
-        "url": "https://cms.hoover.org/research/harvard-study-3-million-students-finds-locking-away-phones-lifts-test-scores"
-    },
-    {
-        "id": "https://cms.hoover.org/research/do-phone-bans-help-schools-fight-learning-loss",
-        "source": "Hoover Institution",
-        "title": "Do Phone Bans Help Schools Fight Learning Loss?",
-        "publicationDate": "2026-12-16",
-        "category": "Other",
-        "summary": "Hoover Institution fellows Eric Hanushek and Ludger Woessmann point to evidence suggesting that cognitive skills, not hours in the classroom, contribute to long-run economic growth.",
-        "url": "https://cms.hoover.org/research/do-phone-bans-help-schools-fight-learning-loss"
-    },
-    {
         "id": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/",
         "source": "European Council on Foreign Relations",
         "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
@@ -592,15 +583,6 @@
         "category": "Asia",
         "summary": "Mark Leonard, James Crabtree, C. Raja Mohan and Varun Pandey discuss what the EU-India free trade agreement means for relations between India and Europe",
         "url": "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
-        "source": "PBS NewsHour Politics",
-        "title": "What's in the farm bill Congress is racing to pass before the year ends",
-        "publicationDate": "2026-12-16",
-        "category": "Economy",
-        "summary": "Congress is racing to get a bill across the finish line that would reinforce the federal safety net for farmers, while delaying changes to the Supplemental Nutrition Assistance Program that were part of last year's Republican tax bill. It would also expand sales of gasoline that contains more ethanol. To break down the farm bill, Lisa Desjardins spoke with Helena Bottemiller Evich of Food Fix.",
-        "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends"
     },
     {
         "id": "https://www.cer.eu/media/unpacking-europe-what-should-europe-expect-2027",
@@ -639,13 +621,13 @@
         "url": "https://www.cer.eu/media/cnn-eu-and-uk-leaders-reach-landmark-deal"
     },
     {
-        "id": "LSB10922",
+        "id": "IF10782",
         "source": "Congressional Research Service",
-        "title": "Generative Artificial Intelligence and Copyright Law",
-        "publicationDate": "2026-11-17",
-        "category": "Defense",
-        "summary": "Generative artificial intelligence (AI) programs, which generate new text, images, music, or other content (“outputs”) in response to user inputs (“prompts”), have raised several questions in the field of copyright law. These questions include whether content created using generative AI may receive copyright protection as well as whether training and using generative AI programs may infringe existing copyrights....",
-        "url": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB10922/LSB10922.11.pdf"
+        "title": "Arctic National Wildlife Refuge (ANWR) Oil and Gas Program: Establishment and Provisions for Leasing and Development",
+        "publicationDate": "2026-11-16",
+        "category": "Economy",
+        "summary": "Section 20001 of the Tax Cuts and Jobs Act (P.L. 115-97), enacted in December 2017, established an oil and gas program in the Arctic National Wildlife Refuge (ANWR or the Refuge). This CRS product discusses the requirements in P.L. 115-97 and a subsequent law, P.L. 119-21, for the program’s implementation. Other CRS products contain more detailed analyses of ANWR’s energy prospects and biological resources, the...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10782/IF10782.14.pdf"
     },
     {
         "id": "https://www.cer.eu/php-mailing-issue",
@@ -657,21 +639,39 @@
         "url": "https://www.cer.eu/php-mailing-issue"
     },
     {
-        "id": "IN12675",
+        "id": "IN12730",
         "source": "Congressional Research Service",
-        "title": "Collision at LaGuardia Airport Spotlights Long-standing Concerns Over Runway Safety",
-        "publicationDate": "2026-03-30",
-        "category": "Defense",
-        "summary": "On the night of March 22, 2026, a Jazz Aviation regional jet landing at LaGuardia Airport (LGA) in New York, NY, struck a firefighting vehicle that had received air traffic control clearance to cross the active runway. The collision killed both pilots and injured a flight attendant, several passengers, and two firefighters. The National Transportation Safety Board (NTSB) is leading an investigation of the crash,...",
-        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12675/IN12675.3.pdf"
+        "title": "Wildland Fire Smoke, Air Quality, and Health",
+        "publicationDate": "2026-08-13",
+        "category": "Healthcare",
+        "summary": "Wildland fire smoke is a complex mixture of gases and fine particles produced by burning materials during wildland fire events that temporarily degrades air quality over long distances, creating health concerns and decreasing visibility. Wildland fire smoke affects the public and fire personnel, and may impose a disproportionate risk on sensitive populations such as children, older adults, and those with certain...",
+        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12730/IN12730.2.pdf"
     },
     {
-        "id": "IF12906",
+        "id": "IN12507",
         "source": "Congressional Research Service",
-        "title": "Grants Services: A Brief Guide for Congressional Member Offices",
-        "publicationDate": "2025-04-01",
-        "category": "Other",
-        "summary": "This In Focus is intended to assist congressional Member offices in establishing or enhancing a constituent grants services function. It discusses examples of the nature of grants work, notes two aspects of organizing for effective grants work, and offers further resources for consultation. Grants work in a congressional office can generally be divided into two categories: Responsive, in which an office serves...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF12906/IF12906.5.pdf"
+        "title": "Federal Assessments and Warnings of Potential Post-Fire Debris Flows: Examples from the January 2025 Los Angeles County Wildfires",
+        "publicationDate": "2025-02-10",
+        "category": "Economy",
+        "summary": "Starting on January 7, 2025, a series of damaging wildfires impacted Los Angeles (LA) County, CA. As the fires are extinguished and weather conditions change, state and local officials are increasingly concerned that intense rainfall on hillslopes in the burned areas may cause a post-fire debris flow (also known as post-wildfire debris flows; for further discussion, see CRS Report R47618, Post-Wildfire Debris...",
+        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12507/IN12507.4.pdf"
+    },
+    {
+        "id": "IN12311",
+        "source": "Congressional Research Service",
+        "title": "Safe Drinking Water Act (SDWA) Cybersecurity Provisions",
+        "publicationDate": "2024-01-29",
+        "category": "Economy",
+        "summary": "The disruption of a safe and reliable water supply remains a concern related to the protection of public health. Several events have increased attention to water system security, including “malicious cyber activities” affecting devices used by some systems. Water systems are one type of critical infrastructure (CI) covered by broader efforts to improve CI security. Executive Order 13636 designated the U.S....",
+        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12311/IN12311.3.pdf"
+    },
+    {
+        "id": "TE10089",
+        "source": "Congressional Research Service",
+        "title": "Guardians of the Sea: Examining Coast Guard Efforts in Drug Enforcement, Illegal Migration, and IUU Fishing",
+        "publicationDate": "2023-11-14",
+        "category": "Foreign Policy",
+        "summary": "The Subcommittee requested that CRS testify about the United States Coast Guard’s role in the at-sea enforcement of living marine resource laws and international agreements as it pertains to illegal, unreported, and unregulated (IUU) fishing. In accordance with our enabling statutes, CRS takes no position and makes no recommendations on legislative or policy matters. My testimony draws on my own area of...",
+        "url": "https://www.congress.gov/crs_external_products/TE/PDF/TE10089/TE10089.4.pdf"
     }
 ]
