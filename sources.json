@@ -1,5 +1,59 @@
 [
     {
+        "id": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
+        "source": "NPR Politics",
+        "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+        "source": "NPR Politics",
+        "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+        "source": "The Hill",
+        "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+        "publicationDate": "2026-12-19",
+        "category": "Foreign Policy",
+        "summary": "Secretary of State Marco Rubio will allow federal immigration authorities to start the process of removing Somali refugees who have not become U.S. residents. The Trump administration official made the decision Friday after determining that these refugees “present serious adverse foreign policy consequences for the United States,” according to State Department spokesperson Dylan Johnson. Johnson...",
+        "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+        "source": "The Hill",
+        "title": "Trump, DOJ eye constitutional battle over Epstein law",
+        "publicationDate": "2026-12-19",
+        "category": "Administration",
+        "summary": "President Trump and the Department of Justice (DOJ) are eyeing a potential constitutional battle over the passage of the Epstein Files Transparency Act II after the House and the Senate overrode the president’s veto of the legislation Thursday, making it law. Trump and his administration argue that parts of the law — including the provision...",
+        "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
+    },
+    {
+        "id": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/",
+        "source": "The Hill",
+        "title": "10 Democratic governors face year-end deadline on national school choice program",
+        "publicationDate": "2026-12-19",
+        "category": "Education",
+        "summary": "Time is running out for states to join the national school choice program, with all eyes on Democratic governors who have waited until the last minute to make a decision. States must opt into the program before 2027 for students to be eligible for scholarships that can be used for private school tuition or certain...",
+        "url": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+        "source": "The Hill",
+        "title": "Senate makes last-ditch effort to pass chip bills",
+        "publicationDate": "2026-12-19",
+        "category": "Defense",
+        "summary": "Senators are making a last-ditch effort to pass a trio of chip export control measures on their own, after an annual defense bill stalled out and held up the legislation that was expected to clear Congress in the wake of the Nvidia national security scandal. The bills steadily gained momentum in recent weeks, as revelations about Nvidia CEO...",
+        "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
+    },
+    {
         "id": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/",
         "source": "The Hill",
         "title": "Ben Sasse: College sports bill 'won’t be enough’ to fix problems",
@@ -9,40 +63,31 @@
         "url": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/"
     },
     {
-        "id": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/",
-        "source": "The Hill",
-        "title": "Trump: NDAA needed to 'finish the job' in Iran",
+        "id": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+        "source": "New York Times Politics",
+        "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
         "publicationDate": "2026-12-19",
-        "category": "Defense",
-        "summary": "{beacon} Defense &National Security Defense &National Security The Big Story Trump: NDAA needed to 'finish the job' in Iran President Trump said on Friday that Congress needs to pass the $1.15 trillion National Defense Authorization Act (NDAA) to allow the U.S. military to \"finish the job\" against Iran. © Julia Demaree Nikhinson, Associated Press...",
-        "url": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/"
+        "category": "Villegas",
+        "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
     },
     {
-        "id": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
-        "source": "The Hill",
-        "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+        "id": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+        "source": "New York Times Politics",
+        "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
         "publicationDate": "2026-12-19",
-        "category": "Court Battles",
-        "summary": "The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S. Special Forces soldier Gannon Ken Van Dyke but acquitted him of four other charges, the Associated Press...",
-        "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
+        "category": "United States Politics and Government",
+        "summary": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
     },
     {
-        "id": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
-        "source": "The Hill",
-        "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+        "id": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+        "source": "New York Times Politics",
+        "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
         "publicationDate": "2026-12-19",
-        "category": "Foreign Policy",
-        "summary": "The Trump administration added dozens of foreign firms to its trade blacklist Friday, including an Indonesian unit of Megaspeed — the Singaporean cloud computing company at the center of the Nvidia scandal. Megaspeed International Indonesia was added to the Commerce Department's entity list, along with 46 other firms, “because of the significant risk of these...",
-        "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
-    },
-    {
-        "id": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
-        "source": "The Hill",
-        "title": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
-        "publicationDate": "2026-12-19",
-        "category": "Defense",
-        "summary": "A more slimmed-down version of the National Defense Authorization Act (NDAA) is gaining some traction in the Senate, but key defense hawks are demanding a floor vote on the annual full $1.15 trillion defense bill that has faced roadblocks on Capitol Hill. The “skinny” NDAA, a limited variant of the legislation that would include pay...",
-        "url": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/"
+        "category": "United States Politics and Government",
+        "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
@@ -63,31 +108,40 @@
         "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-        "source": "New York Times Politics",
-        "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/polls-show-democrats-unsure-about-best-choice-2028-race/",
+        "source": "Washington Post Politics",
+        "title": "Democrats aren’t sure who they want as their nominee, but they’re cool on Harris",
         "publicationDate": "2026-12-19",
-        "category": "Lake Ontario",
-        "summary": "The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.",
-        "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html"
+        "category": "Other",
+        "summary": "Harris scores low in a new 2028 poll, Vance gives another big speech, and more of this week's 2028 news.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/polls-show-democrats-unsure-about-best-choice-2028-race/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-        "source": "New York Times Politics",
-        "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/her-district-is-mostly-white-she-represents-future-black-political-power/",
+        "source": "Washington Post Politics",
+        "title": "Her district is mostly White. She represents the future of Black political power.",
         "publicationDate": "2026-12-19",
-        "category": "United States Politics and Government",
-        "summary": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
-        "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+        "category": "Other",
+        "summary": "Congress has a record number of Black lawmakers, but with majority-Black districts under threat and White Democratic support rising, whom they represent is changing.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/her-district-is-mostly-white-she-represents-future-black-political-power/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
-        "source": "New York Times Politics",
-        "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
+        "source": "Washington Post Politics",
+        "title": "How Jensen Huang worked his way into Trump’s inner circle",
         "publicationDate": "2026-12-19",
-        "category": "Defense",
-        "summary": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
-        "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+        "category": "Other",
+        "summary": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
+        "source": "Washington Post Politics",
+        "title": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+        "publicationDate": "2026-12-19",
+        "category": "Foreign Policy",
+        "summary": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
@@ -99,22 +153,22 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
     },
     {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/18/mangione-face-sentencing-friday-manhattan-slaying-unitedhealthcare-ceo/",
-        "source": "Washington Post Politics",
-        "title": "Mangione gets 35 years for charges tied to NYC slaying of UnitedHealthcare CEO",
+        "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Dune apologises for costume designer's comments after China premiere cancelled",
         "publicationDate": "2026-12-19",
-        "category": "Healthcare",
-        "summary": "Luigi Mangione, who gunned down Brian Thompson to protest the health insurance industry, told a judge that the reasoning that led him to the killing was “evil.”",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/18/mangione-face-sentencing-friday-manhattan-slaying-unitedhealthcare-ceo/"
+        "category": "Foreign Policy",
+        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "title": "US says thousands of Somali refugees could be deported",
         "publicationDate": "2026-12-19",
         "category": "Other",
-        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -126,13 +180,40 @@
         "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
         "publicationDate": "2026-12-19",
         "category": "Other",
-        "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+        "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "China pulls first screenings of ‘Dune: Part Three’",
+        "publicationDate": "2026-12-19",
+        "category": "Foreign Policy",
+        "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+        "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+        "publicationDate": "2026-12-19",
+        "category": "Defense",
+        "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+        "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
+        "source": "Financial Times World",
+        "title": "From the archive: ‘Tell them I’m not a bad guy’",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "The penitent forger who fooled museums across America. First published in 2011",
+        "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a"
     },
     {
         "id": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021",
@@ -153,31 +234,13 @@
         "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
     },
     {
-        "id": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Speculation over further UK tax rises could deter investment, warn economists",
-        "publicationDate": "2026-12-19",
+        "id": "R47959",
+        "source": "Congressional Research Service",
+        "title": "Proposals to Amend the U.S. Constitution: Fact Sheet",
+        "publicationDate": "2026-12-18",
         "category": "Economy",
-        "summary": "Andy Burnham’s decision to push back decisions on paying for his 10-year plan until next autumn risks creating uncertainty over outlook for fiscal policy",
-        "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Anthropic analysts take many paths to non-enlightenment",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
-        "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-        "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1"
+        "summary": "This report provides brief background information and resources for locating historical, recent, and current proposed and unratified amendments to the Constitution of the United States. It does not focus on successful amendments to the Constitution. It is also not intended to provide detailed legal or policy analysis about amending the Constitution. Article V sets out two procedures for amending the Constitution....",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R47959/R47959.3.pdf"
     },
     {
         "id": "IN12766",
@@ -187,15 +250,6 @@
         "category": "Defense",
         "summary": "The Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 (NDAA; H.R. 11244), as introduced in the House on December 8, 2026, includes a provision for a new grant program to help small businesses and new defense contractors cover costs associated with Cybersecurity Maturity Model Certification (CMMC) assessments. A Senate committee-reported version of an NDAA bill, S. 4784, features a similar...",
         "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12766/IN12766.1.pdf"
-    },
-    {
-        "id": "R47959",
-        "source": "Congressional Research Service",
-        "title": "Proposals to Amend the U.S. Constitution: Fact Sheet",
-        "publicationDate": "2026-12-18",
-        "category": "Economy",
-        "summary": "This report provides brief background information and resources for locating historical, recent, and current proposed and unratified amendments to the Constitution of the United States. It does not focus on successful amendments to the Constitution. It is also not intended to provide detailed legal or policy analysis about amending the Constitution. Article V sets out two procedures for amending the Constitution....",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R47959/R47959.3.pdf"
     },
     {
         "id": "IN12484",
@@ -342,24 +396,6 @@
         "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
     },
     {
-        "id": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-        "source": "NPR Politics",
-        "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-        "source": "NPR Politics",
-        "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
-    },
-    {
         "id": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
         "source": "PBS NewsHour Politics",
         "title": "Somali refugees without permanent residence can be deported, Rubio determines",
@@ -405,33 +441,6 @@
         "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/",
-        "source": "Washington Post Politics",
-        "title": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "The president has long professed his “love” for the nuclear-armed North Korean dictator. But the two haven’t met in years.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/18/pentagon-task-force-called-war-colleges-study-trumps-political-foes/",
-        "source": "Washington Post Politics",
-        "title": "Pentagon task force called for war colleges to study Trump’s political foes",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "In a document released Friday, the Senior Service College Task Force also sought to discredit climate change and raised questions about \"academic freedom.\"",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/18/pentagon-task-force-called-war-colleges-study-trumps-political-foes/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/",
-        "source": "Washington Post Politics",
-        "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "Earlier this week, a White House panel met to determine whether Cook should remain on the board of the central bank.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/"
-    },
-    {
         "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -439,15 +448,6 @@
         "category": "Healthcare",
         "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
         "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "publicationDate": "2026-12-18",
-        "category": "Other",
-        "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "R48315",
