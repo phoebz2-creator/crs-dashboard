@@ -1,5 +1,14 @@
 [
     {
+        "id": "https://www.cfr.org/articles/the-1776-publication-of-the-american-crisis-no-1",
+        "source": "Council on Foreign Relations",
+        "title": "The 1776 Publication of The American Crisis, No. 1",
+        "publicationDate": "2026-12-19",
+        "category": "Defense",
+        "summary": "One of the most famous polemics in U.S. history inspired George Washington’s Continental Army on the eve of the Batte of Trenton. Or did it?",
+        "url": "https://www.cfr.org/articles/the-1776-publication-of-the-american-crisis-no-1"
+    },
+    {
         "id": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
         "source": "NPR Politics",
         "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
@@ -18,49 +27,76 @@
         "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
-        "source": "The Hill",
-        "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+        "id": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+        "source": "PBS NewsHour Politics",
+        "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
         "publicationDate": "2026-12-19",
-        "category": "Foreign Policy",
-        "summary": "Secretary of State Marco Rubio will allow federal immigration authorities to start the process of removing Somali refugees who have not become U.S. residents. The Trump administration official made the decision Friday after determining that these refugees “present serious adverse foreign policy consequences for the United States,” according to State Department spokesperson Dylan Johnson. Johnson...",
-        "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+        "category": "National Guard",
+        "summary": "Since Trump signed an emergency order in 2025, National Guard troops have become a highly visible reminder of the Republican president's outsize influence on a Democratic-run city that has limited self-government.",
+        "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
-        "source": "The Hill",
-        "title": "Trump, DOJ eye constitutional battle over Epstein law",
+        "id": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
+        "source": "PBS NewsHour Politics",
+        "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
         "publicationDate": "2026-12-19",
-        "category": "Administration",
-        "summary": "President Trump and the Department of Justice (DOJ) are eyeing a potential constitutional battle over the passage of the Epstein Files Transparency Act II after the House and the Senate overrode the president’s veto of the legislation Thursday, making it law. Trump and his administration argue that parts of the law — including the provision...",
-        "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
+        "category": "Donald Trump news",
+        "summary": "A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the administration and the panel's insistence that it be held days before a new Congress is sworn in.",
+        "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
     },
     {
-        "id": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/",
+        "id": "https://thehill.com/homenews/state-watch/6292711-americans-support-of-death-penalty/",
         "source": "The Hill",
-        "title": "10 Democratic governors face year-end deadline on national school choice program",
+        "title": "Nearly 6 in 10 Americans support death penalty: Survey",
         "publicationDate": "2026-12-19",
-        "category": "Education",
-        "summary": "Time is running out for states to join the national school choice program, with all eyes on Democratic governors who have waited until the last minute to make a decision. States must opt into the program before 2027 for students to be eligible for scholarships that can be used for private school tuition or certain...",
-        "url": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/"
+        "category": "State Watch",
+        "summary": "Nearly 60 percent of Americans support the death penalty, according to a new survey. In an NBC News Decision Desk Poll conducted from mid-November to early December, 58 percent of respondents across the country said they supported capital punishment, while 42 percent opposed it. Older respondents in the NBC survey were more likely to be...",
+        "url": "https://thehill.com/homenews/state-watch/6292711-americans-support-of-death-penalty/"
     },
     {
-        "id": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+        "id": "https://thehill.com/opinion/campaign/6282443-ocasio-cortez-senate-run/",
         "source": "The Hill",
-        "title": "Senate makes last-ditch effort to pass chip bills",
+        "title": "Did Gina Hinojosa's victory in Texas scare AOC out of the presidential race?",
+        "publicationDate": "2026-12-19",
+        "category": "Opinions - Campaign",
+        "summary": "Republicans have a huge problem on their hands.",
+        "url": "https://thehill.com/opinion/campaign/6282443-ocasio-cortez-senate-run/"
+    },
+    {
+        "id": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
+        "source": "The Hill",
+        "title": "Democrats pitch competing ideas for combating political prosecutions under Trump",
+        "publicationDate": "2026-12-19",
+        "category": "House",
+        "summary": "Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up an internal battle for the new majorities to sort the best approach. Across the House and Senate, Democrats have introduced three bills seeking to blunt such prosecutions — including from two lawmakers who...",
+        "url": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
+        "source": "The Hill",
+        "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
+        "publicationDate": "2026-12-19",
+        "category": "Economy",
+        "summary": "Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all records related to Nvidia amid mounting scrutiny over a chip smuggling scandal. Scott, on Thursday, issued the preservation letters to the Department of Justice (DOJ), the Department of Treasury, the Department of State...",
+        "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/"
+    },
+    {
+        "id": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/",
+        "source": "The Hill",
+        "title": "CDC reports sharp increase in 2026 measles-related cases, deaths",
+        "publicationDate": "2026-12-19",
+        "category": "Healthcare",
+        "summary": "An ongoing measles outbreak is driving up cases and deaths across the country tied to the highly contagious virus, according to new data shared by the Centers for Disease Control and Prevention (CDC) on Friday. As of Thursday, the CDC has recorded 9,210 confirmed measles cases this year, 930 measles-related hospitalizations and 22 measles-associated deaths....",
+        "url": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+        "source": "New York Times Politics",
+        "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
         "publicationDate": "2026-12-19",
         "category": "Defense",
-        "summary": "Senators are making a last-ditch effort to pass a trio of chip export control measures on their own, after an annual defense bill stalled out and held up the legislation that was expected to clear Congress in the wake of the Nvidia national security scandal. The bills steadily gained momentum in recent weeks, as revelations about Nvidia CEO...",
-        "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
-    },
-    {
-        "id": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/",
-        "source": "The Hill",
-        "title": "Ben Sasse: College sports bill 'won’t be enough’ to fix problems",
-        "publicationDate": "2026-12-19",
-        "category": "Sports & Gaming",
-        "summary": "Former Sen. Ben Sasse (R-Neb.) said he is “mildly in favor” of the Protect College Sports Act (PCSA), which passed the House earlier this week and is awaiting a vote in the Senate, but added he believes it is not enough “to heal sports.” “The PCSA is a dog’s breakfast of provisions seeking to tame...",
-        "url": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/"
+        "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
@@ -99,18 +135,36 @@
         "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-        "source": "New York Times Politics",
-        "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/senate-is-working-through-weekend/",
+        "source": "Washington Post Politics",
+        "title": "The Senate is working through the weekend",
         "publicationDate": "2026-12-19",
-        "category": "United States Politics and Government",
-        "summary": "More than 4,400 Somalis without green cards could be forced to leave the country.",
-        "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+        "category": "Other",
+        "summary": "Both chambers had planned to wrap work by Friday, but several issues remain unresolved.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/senate-is-working-through-weekend/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+        "source": "Washington Post Politics",
+        "title": "Trump officials approve $6B arms sale to Israel over Democratic objections",
+        "publicationDate": "2026-12-19",
+        "category": "Defense",
+        "summary": "The military sales were approved despite Democratic efforts to pause them over concerns about Israel’s military operations in Gaza and elsewhere.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
+        "source": "Washington Post Politics",
+        "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "The State Department did not elaborate on an exact timeframe for the move or how it would be carried out.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/19/polls-show-democrats-unsure-about-best-choice-2028-race/",
         "source": "Washington Post Politics",
-        "title": "Democrats aren’t sure who they want as their nominee, but they’re cool on Harris",
+        "title": "Democrats aren’t sure whom they want as their nominee, but they’re cool on Harris",
         "publicationDate": "2026-12-19",
         "category": "Other",
         "summary": "Harris scores low in a new 2028 poll, Vance gives another big speech, and more of this week's 2028 news.",
@@ -126,49 +180,22 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/19/her-district-is-mostly-white-she-represents-future-black-political-power/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
-        "source": "Washington Post Politics",
-        "title": "How Jensen Huang worked his way into Trump’s inner circle",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
-        "source": "Washington Post Politics",
-        "title": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+        "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "publicationDate": "2026-12-19",
         "category": "Foreign Policy",
-        "summary": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/"
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
-        "source": "Washington Post Politics",
-        "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "The four-day delay came after grand jurors pushed the prosecutor to reveal their vote, the judge said, and despite court rules requiring prompt notification.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
         "publicationDate": "2026-12-19",
         "category": "Foreign Policy",
-        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "US says thousands of Somali refugees could be deported",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -180,13 +207,31 @@
         "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
         "publicationDate": "2026-12-19",
         "category": "Other",
-        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-        "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+        "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+        "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+        "publicationDate": "2026-12-19",
+        "category": "Other",
+        "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+        "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
@@ -214,24 +259,6 @@
         "category": "Other",
         "summary": "The penitent forger who fooled museums across America. First published in 2011",
         "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a"
-    },
-    {
-        "id": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021",
-        "source": "Financial Times World",
-        "title": "The BBC’s real problem is with the public",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "While politicians debate the views and role of a core British institution, the audience is tuning out",
-        "url": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021"
-    },
-    {
-        "id": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-        "source": "Financial Times World",
-        "title": "Macquarie hands KCom to lenders after £500mn writedown",
-        "publicationDate": "2026-12-19",
-        "category": "Other",
-        "summary": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
-        "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
     },
     {
         "id": "R47959",
@@ -423,24 +450,6 @@
         "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
-        "source": "PBS NewsHour Politics",
-        "title": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
-        "publicationDate": "2026-12-18",
-        "category": "Arkansas",
-        "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
-        "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
-        "publicationDate": "2026-12-18",
-        "category": "Defense",
-        "summary": "President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administration on trade and military costs.",
-        "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
-    },
-    {
         "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -502,15 +511,6 @@
         "category": "Foreign Policy",
         "summary": "In an increasingly conflict-prone world, experts are most concerned about the war in Ukraine, potential AI-enabled cyberattacks on the United States, and ongoing conflicts in the Middle East, according to the nineteenth annual Preventive Priorities Survey produced by the Wachenheim Center for Peace and Security at the Council on Foreign Relations (CFR). “This year’s survey reveals […]",
         "url": "https://www.cfr.org/articles/russia-ukraine-war-cyberattacks-and-middle-east-conflict-are-top-u-s-security-concerns-for-2027-cfr-report-finds"
-    },
-    {
-        "id": "https://www.cfr.org/reports/conflicts-to-watch-in-2027",
-        "source": "Council on Foreign Relations",
-        "title": "Conflicts to Watch in 2027",
-        "publicationDate": "2026-12-17",
-        "category": "Foreign Policy",
-        "summary": "During a time of upheaval for U.S. foreign policy, experts remain highly concerned about the risks that rising levels of global conflict pose to U.S. interests. The likely continuation of the wars in Ukraine and Iran, as well as potential attacks on global commerce and critical infrastructure, are top priorities for 2027, while fears of increasing armed conflict in Latin America also marked this year’s findings.",
-        "url": "https://www.cfr.org/reports/conflicts-to-watch-in-2027"
     },
     {
         "id": "https://www.heritage.org/markets-and-finance/commentary/congress-not-warsh-raised-interest-rates",
