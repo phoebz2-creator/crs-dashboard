@@ -1,12 +1,48 @@
 [
     {
+        "id": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "source": "NPR Politics",
+        "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+        "id": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+        "source": "The Hill",
+        "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "As the first of the three planned 48-hour holiday ceasefires begins between Russia and Ukraine, President Trump and his administration officials commemorated the step that would bring temporary relief in the countries that have been at war for years. “This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this...",
+        "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+        "source": "The Hill",
+        "title": "Trump calls the Fed the ‘Biggest Problem'",
+        "publicationDate": "2026-12-24",
+        "category": "Economy",
+        "summary": "President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes!” the president wrote in Truth Social post on Wednesday. “We should have the lowest Interest Rates anywhere in the...",
+        "url": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
+    },
+    {
         "id": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/",
         "source": "The Hill",
         "title": "DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations",
         "publicationDate": "2026-12-24",
         "category": "Administration",
-        "summary": "The Department of Justice (DOJ) is going to request an unredacted copy of Texas’ voter rolls from the November midterm elections before New Year’s Eve, over alleged concerns about registrations being “improperly processed.” The department said the request is “based on recent reports of a statewide backlog of voter registration applications that were processed on...",
+        "summary": "The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New Year’s Eve over alleged concerns about registrations being “improperly processed.” The department said the request is “based on recent reports of a statewide backlog of voter registration applications that were processed on...",
         "url": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+        "source": "New York Times Politics",
+        "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+        "publicationDate": "2026-12-24",
+        "category": "United States Politics and Government",
+        "summary": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”",
+        "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
@@ -18,31 +54,85 @@
         "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-        "source": "New York Times Politics",
-        "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-        "publicationDate": "2026-12-24",
-        "category": "Farm Bill (US)",
-        "summary": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.",
-        "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
-    },
-    {
-        "id": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
-        "publicationDate": "2026-12-24",
-        "category": "Economy",
-        "summary": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda as large debt repayments loom",
-        "url": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Anime goes from local hit to global licensing machine",
+        "id": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
+        "source": "Washington Post Politics",
+        "title": "Judge throws out challenge to Trump’s planned presidential library in Miami",
         "publicationDate": "2026-12-24",
         "category": "Other",
-        "summary": "A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film",
-        "url": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1"
+        "summary": "The ruling, a win for the president, did not address whether a land transfer to his library foundation was legal.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "US and China agree to extend trade truce by six months",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "publicationDate": "2026-12-24",
+        "category": "Other",
+        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+        "publicationDate": "2026-12-24",
+        "category": "Other",
+        "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+        "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US and China agree 6-month extension to trade truce",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+        "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+        "source": "Financial Times World",
+        "title": "The SpaceX moonshot | FT Film",
+        "publicationDate": "2026-12-24",
+        "category": "Other",
+        "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+        "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1"
+    },
+    {
+        "id": "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Pimco weighs $300mn football transfer rights deal with Apollo",
+        "publicationDate": "2026-12-24",
+        "category": "Other",
+        "summary": "Package includes rights to payments owed to Premier League clubs for player purchases",
+        "url": "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+        "publicationDate": "2026-12-24",
+        "category": "Foreign Policy",
+        "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+        "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1"
     },
     {
         "id": "IF13106",
@@ -180,15 +270,6 @@
         "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
     },
     {
-        "id": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-        "source": "NPR Politics",
-        "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
-        "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
-    },
-    {
         "id": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
         "source": "PBS NewsHour Politics",
         "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
@@ -250,24 +331,6 @@
         "category": "Defense",
         "summary": "The Pentagon is deliberating several military options against Cuba as the Trump administration ramps up its pressure campaign against the communist regime on the island. The Joint Staff is working with U.S. Southern Command (Southcom), which oversees U.S. forces in Central and South America, to plan for different Cuba military options, according to two sources...",
         "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
-    },
-    {
-        "id": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
-        "source": "The Hill",
-        "title": "Trump signs farm bill into law",
-        "publicationDate": "2026-12-23",
-        "category": "Energy & Environment Newsletter",
-        "summary": "{beacon} Energy & Environment Energy & Environment The Big Story Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years. © Jacquelyn Martin, Associated Press The law also delays the implementation of cuts to the Supplemental Nutrition Assistance...",
-        "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/"
-    },
-    {
-        "id": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
-        "source": "The Hill",
-        "title": "Democrats ask CMS: Who's signed up for ACA coverage?",
-        "publicationDate": "2026-12-23",
-        "category": "Healthcare",
-        "summary": "{beacon} Healthcare Healthcare The Big Story Democrats ask CMS: Who's signed up for ACA coverage? A group of Democratic senators are calling on the Trump administration to release ObamaCare open enrollment data, citing concerns with cuts to the law last year under the GOP's \"One Big Beautiful Bill Act.\" © Joe Raedle, Getty Images...",
-        "url": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/"
     },
     {
         "id": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
@@ -333,24 +396,6 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/23/democrat-demands-fundraising-group-turn-over-details-trump-projects/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/",
-        "source": "Washington Post Politics",
-        "title": "Is Trump’s Red Cross property deal legal? It’s complicated.",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "With constitutional questions and several laws at play, any land transfer could face major court and congressional challenges.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "publicationDate": "2026-12-23",
-        "category": "Foreign Policy",
-        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
         "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -360,58 +405,13 @@
         "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
         "publicationDate": "2026-12-23",
         "category": "Other",
-        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-        "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-        "publicationDate": "2026-12-23",
-        "category": "Foreign Policy",
-        "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-        "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US and China agree 6-month extension to trade truce",
-        "publicationDate": "2026-12-23",
-        "category": "Foreign Policy",
-        "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-        "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
-        "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1"
+        "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RR1478-2.html",
