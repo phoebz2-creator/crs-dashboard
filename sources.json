@@ -18,6 +18,15 @@
         "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
     },
     {
+        "id": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+        "source": "PBS NewsHour Politics",
+        "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
+        "publicationDate": "2026-12-25",
+        "category": "Economy",
+        "summary": "The California representative's proposals include taxing billionaire fortunes, boosting workers' organizing rights and more than tripling the minimum wage.",
+        "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid"
+    },
+    {
         "id": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
         "source": "PBS NewsHour Politics",
         "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
@@ -36,58 +45,58 @@
         "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran"
     },
     {
-        "id": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
+        "id": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
         "source": "The Hill",
-        "title": "Gen Z's love affair with AI is hitting a wall",
+        "title": "Diesel below $5 for first time in months",
         "publicationDate": "2026-12-25",
-        "category": "Defense",
-        "summary": "New research suggests that artificial intelligence is alienating some of the youngest members of the workforce, despite Gen Z’s reputation as technologically savvy. A global survey from UKG and Workplace Intelligence found that 58 percent of Gen Z frontline workers at companies using AI plan to quit because the technology has made their jobs worse,...",
-        "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
+        "category": "Business",
+        "summary": "Average national prices of a gallon of diesel fell below $5 on Thursday for the first time in months, according to the AAA. Diesel prices spiked in September to AAA’s highest recorded average price at $6.52. Since then, the price has steadily declined with Friday’s current average being $4.9726, nearly 80 cents down from last...",
+        "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
     },
     {
-        "id": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+        "id": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
         "source": "The Hill",
-        "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
-        "publicationDate": "2026-12-25",
-        "category": "Healthcare",
-        "summary": "In obstructive sleep apnea, the throat muscles relax and block the airway",
-        "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/"
-    },
-    {
-        "id": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
-        "source": "The Hill",
-        "title": "Holiday spending to cross $1 trillion this season",
-        "publicationDate": "2026-12-25",
-        "category": "Economy",
-        "summary": "The staggering figure comes despite surveys finding roughly half of Americans plan to buy fewer gifts this holiday season.",
-        "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
-    },
-    {
-        "id": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-        "source": "The Hill",
-        "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+        "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
         "publicationDate": "2026-12-25",
         "category": "Foreign Policy",
-        "summary": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope...",
-        "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/"
+        "summary": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I...",
+        "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
     },
     {
-        "id": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
+        "id": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
         "source": "The Hill",
-        "title": "Washington eased its arms rules and left out the engine Germany wants to replace",
+        "title": "Trump shares Christmas message on crime, midterm losses",
+        "publicationDate": "2026-12-25",
+        "category": "Administration",
+        "summary": "President Trump touted his administration's accomplishments in a Christmas Day message zeroing in on crime as well as the GOP's sweeping midterm losses. “MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,”...",
+        "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
+    },
+    {
+        "id": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+        "source": "The Hill",
+        "title": "The 3 Trump projects at the center of a legal fight with DC",
+        "publicationDate": "2026-12-25",
+        "category": "Court Battles",
+        "summary": "The National Capital Planning Commission (NCPC) is racing toward a New Year’s Eve vote on several of President Trump’s renovation projects in the nation’s capital. That’s much to the dismay of local leaders who claim the commission is unlawfully trying to fast track approval before Republicans lose their majorities in the House and Senate next...",
+        "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
+    },
+    {
+        "id": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
+        "source": "The Hill",
+        "title": "This Christmas, remember children in Ukraine and in detention centers",
         "publicationDate": "2026-12-25",
         "category": "Foreign Policy",
-        "summary": "Berlin has allocated funds to study alternatives to the American-engineered engine used in the Taurus Neo cruise missile to avoid U.S. export control restrictions.",
-        "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/"
+        "summary": "Christmas is a season of hope, but the world is crawling with the malice of the wicked.",
+        "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html",
+        "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
         "source": "New York Times Politics",
-        "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+        "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
         "publicationDate": "2026-12-25",
         "category": "United States Politics and Government",
         "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-        "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html"
+        "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
@@ -117,13 +126,13 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/25/trump-bids-sports-president-mantle-after-college-sports-bill/"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
         "publicationDate": "2026-12-25",
         "category": "Foreign Policy",
-        "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -137,10 +146,10 @@
     {
         "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
         "publicationDate": "2026-12-25",
         "category": "Other",
-        "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
         "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -151,6 +160,33 @@
         "category": "Foreign Policy",
         "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
         "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "publicationDate": "2026-12-25",
+        "category": "Other",
+        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Finland says downed object was probably a Russian cruise missile",
+        "publicationDate": "2026-12-25",
+        "category": "Foreign Policy",
+        "summary": "Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace",
+        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+        "publicationDate": "2026-12-25",
+        "category": "Foreign Policy",
+        "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+        "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
@@ -178,24 +214,6 @@
         "category": "Other",
         "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
         "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5"
-    },
-    {
-        "id": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
-        "publicationDate": "2026-12-25",
-        "category": "Economy",
-        "summary": "England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners",
-        "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-        "publicationDate": "2026-12-25",
-        "category": "Foreign Policy",
-        "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-        "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.hudson.org/technology/narrow-path-ai-safety-deal",
@@ -306,15 +324,6 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/24/democratic-senators-demand-records-red-cross-headquarters-sale/"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "publicationDate": "2026-12-24",
-        "category": "Foreign Policy",
-        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
         "id": "IF13106",
         "source": "Congressional Research Service",
         "title": "Federal Grant Closeout",
@@ -421,15 +430,6 @@
         "category": "Other",
         "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.",
         "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-        "source": "PBS NewsHour Politics",
-        "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
-        "publicationDate": "2026-12-23",
-        "category": "Donald Trump news",
-        "summary": "President Trump is in the middle of a planned 23-day stay at his Mar-a-Lago resort in Florida, where he opened the doors to world leaders, including the new prime minister of Israel. As White House correspondent Liz Landers explains, the president's extended travels can present unique security concerns for the Secret Service.",
-        "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RR1478-2.html",
