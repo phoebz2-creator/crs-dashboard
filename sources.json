@@ -1,5 +1,41 @@
 [
     {
+        "id": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+        "source": "The Hill",
+        "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+        "publicationDate": "2026-12-26",
+        "category": "Campaign",
+        "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with conservative podcast host Owen Shroyer, Greene predicted Trump would be “toxic” to prospective GOP candidates in 2028....",
+        "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+        "source": "The Hill",
+        "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+        "publicationDate": "2026-12-26",
+        "category": "Defense",
+        "summary": "Director of National Intelligence Jay Clayton said Friday the federal government would step in to address crime in New York if the city does not bring it under control, a threat of federal intervention after the fatal beating of a man in a subway station sparked national outrage. “I think it's great that the federal...",
+        "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+        "source": "New York Times Politics",
+        "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+        "publicationDate": "2026-12-26",
+        "category": "United States Politics and Government",
+        "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+        "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "publicationDate": "2026-12-26",
+        "category": "Foreign Policy",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
         "id": "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/",
         "source": "European Council on Foreign Relations",
         "title": "The new right and the greenlash",
@@ -18,6 +54,42 @@
         "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
     },
     {
+        "id": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+        "source": "PBS NewsHour Politics",
+        "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+        "publicationDate": "2026-12-25",
+        "category": "Defense",
+        "summary": "According to the announcement on Thursday night, the downgrade in relations was effective immediately.",
+        "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+        "source": "PBS NewsHour Politics",
+        "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+        "publicationDate": "2026-12-25",
+        "category": "Foreign Policy",
+        "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming Democratic majority, President Trump's focus on foreign policy and the threat of AI in 2027.",
+        "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
+        "source": "PBS NewsHour Politics",
+        "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+        "publicationDate": "2026-12-25",
+        "category": "endangered species",
+        "summary": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act.",
+        "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+        "source": "PBS NewsHour Politics",
+        "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics",
+        "publicationDate": "2026-12-25",
+        "category": "Democrats",
+        "summary": "Elected representatives from diverse faiths say their beliefs will guide their policies and governance.",
+        "url": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics"
+    },
+    {
         "id": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
         "source": "PBS NewsHour Politics",
         "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
@@ -27,76 +99,31 @@
         "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
-        "publicationDate": "2026-12-25",
-        "category": "Christmas Eve",
-        "summary": "President Donald Trump assured the little ones that Santa was on his way and would soon hit their chimneys, while sneaking in plugs for his own brand of watches and his cameo in \"Home Alone 2.\"",
-        "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
-        "publicationDate": "2026-12-25",
-        "category": "Foreign Policy",
-        "summary": "McEntee, whose duties included carrying Trump's bags during his first term, criticized the Iran war at a recent Turning Point USA conference.",
-        "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran"
-    },
-    {
-        "id": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
+        "id": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
         "source": "The Hill",
-        "title": "Diesel below $5 for first time in months",
+        "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
         "publicationDate": "2026-12-25",
-        "category": "Business",
-        "summary": "Average national prices of a gallon of diesel fell below $5 on Thursday for the first time in months, according to the AAA. Diesel prices spiked in September to AAA’s highest recorded average price at $6.52. Since then, the price has steadily declined with Friday’s current average being $4.9726, nearly 80 cents down from last...",
-        "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
+        "category": "Defense",
+        "summary": "Cuba’s ambassador to the United Nations Ernesto Soberón Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. “You know how a military operation starts, but you don’t know how a military operation ends,” Guzman told WABC radio’s John Catsimandis. “We are ready...",
+        "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+        "id": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
         "source": "The Hill",
-        "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+        "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
         "publicationDate": "2026-12-25",
-        "category": "Foreign Policy",
-        "summary": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I...",
-        "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
+        "category": "Technology",
+        "summary": "LinkedIn founder Reid Hoffman warned of a potential “cybersecurity apocalypse” in the next year as federal agencies urge businesses to update their cyber infrastructure to meet the threat of growing AI-enabled digital attacks. “We're going to have a cybersecurity apocalypse slash hurricane, which has already started,” Hoffman said during an appearance at a Council on...",
+        "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+        "id": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
         "source": "The Hill",
-        "title": "Trump shares Christmas message on crime, midterm losses",
+        "title": "Top House Democrat clashes with Justice Department over Epstein files",
         "publicationDate": "2026-12-25",
-        "category": "Administration",
-        "summary": "President Trump touted his administration's accomplishments in a Christmas Day message zeroing in on crime as well as the GOP's sweeping midterm losses. “MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,”...",
-        "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
-    },
-    {
-        "id": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-        "source": "The Hill",
-        "title": "The 3 Trump projects at the center of a legal fight with DC",
-        "publicationDate": "2026-12-25",
-        "category": "Court Battles",
-        "summary": "The National Capital Planning Commission (NCPC) is racing toward a New Year’s Eve vote on several of President Trump’s renovation projects in the nation’s capital. That’s much to the dismay of local leaders who claim the commission is unlawfully trying to fast track approval before Republicans lose their majorities in the House and Senate next...",
-        "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
-    },
-    {
-        "id": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-        "source": "The Hill",
-        "title": "This Christmas, remember children in Ukraine and in detention centers",
-        "publicationDate": "2026-12-25",
-        "category": "Foreign Policy",
-        "summary": "Christmas is a season of hope, but the world is crawling with the malice of the wicked.",
-        "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-        "source": "New York Times Politics",
-        "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-        "publicationDate": "2026-12-25",
-        "category": "United States Politics and Government",
-        "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-        "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+        "category": "House",
+        "summary": "Rep. Robert Garcia (D-Calif.), incoming chair of the House Oversight Committee, is clashing with the Department of Justice (DOJ) over the release of records tied to convicted sex offender Jeffrey Epstein, including his communications with President Trump. “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White...",
+        "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
     },
     {
         "id": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
@@ -124,15 +151,6 @@
         "category": "Other",
         "summary": "The president has made sports fandom a theme of his second term.",
         "url": "https://www.washingtonpost.com/politics/2026/12/25/trump-bids-sports-president-mantle-after-college-sports-bill/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-        "publicationDate": "2026-12-25",
-        "category": "Foreign Policy",
-        "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -176,7 +194,7 @@
         "title": "Finland says downed object was probably a Russian cruise missile",
         "publicationDate": "2026-12-25",
         "category": "Foreign Policy",
-        "summary": "Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace",
+        "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
         "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
     },
     {
@@ -250,24 +268,6 @@
         "category": "Foreign Policy",
         "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
         "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-        "source": "PBS NewsHour Politics",
-        "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-        "publicationDate": "2026-12-24",
-        "category": "Defense",
-        "summary": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities.",
-        "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
-        "publicationDate": "2026-12-24",
-        "category": "Defense",
-        "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
-        "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
     },
     {
         "id": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
