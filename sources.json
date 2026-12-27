@@ -1,5 +1,32 @@
 [
     {
+        "id": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+        "source": "NPR Politics",
+        "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+        "source": "NPR Politics",
+        "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+        "publicationDate": "2026-12-27",
+        "category": "Defense",
+        "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+        "source": "NPR Politics",
+        "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+        "publicationDate": "2026-12-27",
+        "category": "Foreign Policy",
+        "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba"
+    },
+    {
         "id": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
         "source": "NPR Politics",
         "title": "The president is now in charge of picking the head of the Copyright Office",
@@ -18,22 +45,58 @@
         "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     },
     {
-        "id": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+        "id": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
         "source": "The Hill",
-        "title": "US raises pressure on Cuba amid signs of possible military action",
+        "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
         "publicationDate": "2026-12-27",
-        "category": "Defense",
-        "summary": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen U.S. Air Force tankers flew to Florida on Friday and Saturday, according to a report by the Miami Herald. This...",
-        "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+        "category": "State Watch",
+        "summary": "Sen. Amy Klobuchar (D-Minn.) said Sunday her role as the next governor of her state will include both pushing back against President Trump and working with him. “You've got to do both things. You have to stand up, and I've certainly learned that in my time in Washington,” Klobuchar told CNN’s Dana Bash on “State...",
+        "url": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/"
     },
     {
-        "id": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+        "id": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
         "source": "The Hill",
-        "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+        "title": "Future of US military assistance to Israel in doubt with Trump threats",
         "publicationDate": "2026-12-27",
         "category": "Defense",
-        "summary": "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage in Hamas’ attack on Oct. 7, 2023, which sparked the...",
-        "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/"
+        "summary": "The military and security relationship between the U.S. and Israel is on the brink of a major transformation amid deepening negative feelings about Israel among American voters, with President Trump raising the possibility of ending billions in military assistance. Trump has not committed to fulfilling the final two years of the U.S. and Israel memorandum...",
+        "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/"
+    },
+    {
+        "id": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/",
+        "source": "The Hill",
+        "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+        "publicationDate": "2026-12-27",
+        "category": "Healthcare",
+        "summary": "Aging services providers are struggling to attract workers due to a tightening labor market and restrictive immigration policies, prompting calls for legislative action to bolster the healthcare workforce.",
+        "url": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+        "source": "The Hill",
+        "title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+        "publicationDate": "2026-12-27",
+        "category": "Defense",
+        "summary": "Geoffrey Hinton, a Nobel laureate known as the “godfather of AI,” warned in a Sunday interview that experts say 2027 could be the year artificial intelligence (AI) “takes over.\" When asked by ABC “This Week” host George Stephanopoulos what an AI takeover might look like, Hinton said, “It could take many forms, but if AI...",
+        "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/"
+    },
+    {
+        "id": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+        "source": "The Hill",
+        "title": "China can now attack the US from space",
+        "publicationDate": "2026-12-27",
+        "category": "Foreign Policy",
+        "summary": "Should there be a war, the first shots will almost certainly be fired in space.",
+        "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+        "source": "New York Times Politics",
+        "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+        "publicationDate": "2026-12-27",
+        "category": "Defense",
+        "summary": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+        "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html",
@@ -63,6 +126,33 @@
         "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"
     },
     {
+        "id": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/",
+        "source": "Washington Post Politics",
+        "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "“A war of aggression is not the answer,” the House minority leader said, as lawmakers from both parties warned they wouldn’t support a preemptive attack.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/",
+        "source": "Washington Post Politics",
+        "title": "Trump’s reshaping of the judiciary is winding down. The impact will last.",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "The president’s nominations will face major hurdles with a Democratic majority, but the youth of the numerous judges he’s installed promises to cement his mark.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/27/warnock-makes-case-southerner-run-2028-is-it-him/",
+        "source": "Washington Post Politics",
+        "title": "Warnock makes a case for a Southerner to run in 2028. Is it him?",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "“Honestly, it is hard for me to imagine a Democratic ticket in 2028 that doesn’t have somebody from the South on it,” Sen. Raphael Warnock said.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/27/warnock-makes-case-southerner-run-2028-is-it-him/"
+    },
+    {
         "id": "https://www.washingtonpost.com/national-security/2026/12/27/new-epstein-files-law-could-turn-into-test-executive-privilege/",
         "source": "Washington Post Politics",
         "title": "Trump’s Epstein veto signals broader fight over executive power",
@@ -74,20 +164,11 @@
     {
         "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Hezbollah's top military commander killed in Israeli air strike",
-        "publicationDate": "2026-12-27",
-        "category": "Defense",
-        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
         "publicationDate": "2026-12-27",
         "category": "Other",
-        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -97,6 +178,42 @@
         "category": "Defense",
         "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
         "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "publicationDate": "2026-12-27",
+        "category": "Other",
+        "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Kremlin’s war against Ukraine spills across borders",
+        "publicationDate": "2026-12-27",
+        "category": "Foreign Policy",
+        "summary": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+        "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
@@ -135,42 +252,6 @@
         "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-        "publicationDate": "2026-12-27",
-        "category": "Economy",
-        "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-        "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-        "source": "NPR Politics",
-        "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-        "publicationDate": "2026-12-26",
-        "category": "Other",
-        "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-        "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-        "source": "NPR Politics",
-        "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-        "publicationDate": "2026-12-26",
-        "category": "Other",
-        "summary": "Description not available from the source feed.",
-        "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
-        "source": "NPR Politics",
-        "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-        "publicationDate": "2026-12-26",
-        "category": "Other",
-        "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
-        "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
-    },
-    {
         "id": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
         "source": "PBS NewsHour Politics",
         "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
@@ -178,33 +259,6 @@
         "category": "Economy",
         "summary": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we do it a little bit later than would be most desirable, but we do it.\"",
         "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when"
-    },
-    {
-        "id": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
-        "source": "The Hill",
-        "title": "Texas state Rep. wins reelection by 5 votes after recount",
-        "publicationDate": "2026-12-26",
-        "category": "State Watch",
-        "summary": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to further contest the results. Collin County Judge Chris Hill announced the results in a post on social platform X on Tuesday which showed...",
-        "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/"
-    },
-    {
-        "id": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
-        "source": "The Hill",
-        "title": "Cornyn launches a Substack as he prepares to exit Senate",
-        "publicationDate": "2026-12-26",
-        "category": "Senate",
-        "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we approach a new year, and I approach a new life post-Senate and post-politics, I am thinking about occasionally writing here...",
-        "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/"
-    },
-    {
-        "id": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-        "source": "The Hill",
-        "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-        "publicationDate": "2026-12-26",
-        "category": "House",
-        "summary": "The end of the Republican majority also marks the end of a Louisiana duo at the helm of the House GOP: the philosophical and unlikely Speaker Mike Johnson and the skillful Majority Leader Steve Scalise. Following a Democratic landslide in the midterm elections, neither man will stay in top position. Johnson declined to seek a leadership role,...",
-        "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/"
     },
     {
         "id": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
@@ -216,15 +270,6 @@
         "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-        "source": "New York Times Politics",
-        "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-        "publicationDate": "2026-12-26",
-        "category": "Republican Party",
-        "summary": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
-        "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
-    },
-    {
         "id": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
         "source": "Washington Post Politics",
         "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
@@ -232,51 +277,6 @@
         "category": "Other",
         "summary": "The Trump administration asked that the case be steered away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
         "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
-        "source": "Washington Post Politics",
-        "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-        "publicationDate": "2026-12-26",
-        "category": "Defense",
-        "summary": "The cost of the Iran war and renewed interest in joining the military have taxed the Pentagon’s budget and fueled Democrats’ accusations of mismanagement.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/26/mass-shooting-survivor-is-about-use-her-new-statewide-office-push-gun-laws/",
-        "source": "Washington Post Politics",
-        "title": "A mass shooting survivor is set to assume statewide office in Nevada",
-        "publicationDate": "2026-12-26",
-        "category": "Other",
-        "summary": "Nevada’s incoming lieutenant governor, Democrat Sandra Jauregui, has a plan to push new gun laws.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/26/mass-shooting-survivor-is-about-use-her-new-statewide-office-push-gun-laws/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/26/uncertain-future-complicated-past-latino-voting-rights/",
-        "source": "Washington Post Politics",
-        "title": "They fought to put Latinos in the Voting Rights Act. Now its protections are fading.",
-        "publicationDate": "2026-12-26",
-        "category": "Other",
-        "summary": "South Texas holds the secret to understanding the complicated past and uncertain future of Latino voting rights.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/26/uncertain-future-complicated-past-latino-voting-rights/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "publicationDate": "2026-12-26",
-        "category": "Foreign Policy",
-        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "publicationDate": "2026-12-26",
-        "category": "Foreign Policy",
-        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/",
