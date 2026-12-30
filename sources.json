@@ -1,12 +1,57 @@
 [
     {
-        "id": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
+        "id": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
         "source": "The Hill",
-        "title": "Whitmer opts into Trump-backed scholarship tax credit",
+        "title": "Elizabeth Holmes's new legal team has past ties to Trump",
         "publicationDate": "2026-12-30",
-        "category": "Economy",
-        "summary": "Outgoing Michigan Gov. Gretchen Whitmer (D) announced Tuesday she is opting her state into President Trump's Federal Scholarship Tax Credit program, joining a small group of Democrats to enroll in the initiative despite the intraparty controversy surrounding it. “I believe every Michigan kid should have a great education that prepares them for the future,” Whitmer,...",
-        "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/"
+        "category": "Technology",
+        "summary": "Disgraced Theranos founder Elizabeth Holmes recently replaced her longtime legal team with a new law firm that has ties to President Trump, according to court filings. “Given the Government’s misconduct, as alleged in our motion, the Court should vacate Elizabeth Holmes’s conviction or, at a minimum, hold an evidentiary hearing,” Marc Kasowitz, partner at Kasowitz...",
+        "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+        "source": "The Hill",
+        "title": "Haley criticizes President Trump for military strikes against Cuba",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "Former United Nations Ambassador Nikki Haley criticized President Trump for recent U.S. military strikes on a facility believed to belong to the Cuban armed forces in a social media post Tuesday. “Right now we need to focus on what makes our party strong — limited government, transparency, and a robust national defense that puts Americans’...",
+        "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
+    },
+    {
+        "id": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
+        "source": "The Hill",
+        "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+        "publicationDate": "2026-12-30",
+        "category": "Technology",
+        "summary": "No one owns the nighttime sky, but Elon Musk acts as though he does.",
+        "url": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+        "source": "The Hill",
+        "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
+        "publicationDate": "2026-12-30",
+        "category": "Administration",
+        "summary": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with the Cuban government. “I think I can say that he's having extremely good talks. We want to see a free Cuba, and I think it's going to happen,” Trump said at the meeting of the Shield of the Americas...",
+        "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
+    },
+    {
+        "id": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+        "source": "The Hill",
+        "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
+        "publicationDate": "2026-12-30",
+        "category": "Technology",
+        "summary": "Meta’s chief AI officer reportedly suggested at a private retreat over the summer that evolving technologies would replace humans in the workforce in the coming years. “We will all recognize that obviously the AI is going to be better at making money than us,” Meta executive Alexandr Wang said during a retreat for Silicon Valley...",
+        "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+        "source": "New York Times Politics",
+        "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+        "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
@@ -27,13 +72,94 @@
         "url": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html"
     },
     {
-        "id": "RS22294",
-        "source": "Congressional Research Service",
-        "title": "Social Security Survivors Benefits",
-        "publicationDate": "2026-12-29",
-        "category": "Healthcare",
-        "summary": "Social Security is formally known as the Old-Age, Survivors, and Disability Insurance (OASDI) program. This report focuses on the Survivors Insurance component of Social Security. When a worker dies, his or her spouse, former spouse(s), and/or dependents may qualify for Social Security survivors benefits. This report describes how a worker becomes covered by Survivors Insurance and outlines the types and amounts of...",
-        "url": "https://www.congress.gov/crs_external_products/RS/PDF/RS22294/RS22294.34.pdf"
+        "id": "https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/",
+        "source": "Washington Post Politics",
+        "title": "At Mar-a-Lago, a respite for Trump from global criticism",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "Leaders from more than a dozen Latin American countries largely offered support for President Donald Trump’s attack on Cuba.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Cuba backlash puts distance between US and European allies",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "publicationDate": "2026-12-30",
+        "category": "Technology",
+        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+        "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba",
+        "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "FirstFT: US in ‘extremely good talks’ with Cuba, Trump says",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "Also in today’s newsletter: banner year for hedge funds and Europe’s attempts at Russia dialogue",
+        "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Five simple ways to reset your finances in 2027",
+        "publicationDate": "2026-12-30",
+        "category": "Economy",
+        "summary": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+        "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "What drives Cuba’s economy?",
+        "publicationDate": "2026-12-30",
+        "category": "Economy",
+        "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+        "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Rubio and the political perils of Trump’s Cuba offensive",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
+        "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1"
     },
     {
         "id": "IN12772",
@@ -52,6 +178,15 @@
         "category": "Economy",
         "summary": "The finances and operations of the Puerto Rico Electric Power Authority (PREPA)—a public power utility owned by the Commonwealth of Puerto Rico—have attracted serious concern for many years. High electricity prices and the unreliability of the electricity grid resulting from underinvestment in and poor maintenance of the island’s generation, transmission, and distribution infrastructure have hindered the island’s...",
         "url": "https://www.congress.gov/crs_external_products/R/PDF/R49489/R49489.7.pdf"
+    },
+    {
+        "id": "IF13383",
+        "source": "Congressional Research Service",
+        "title": "Introduction to the Equal Employment Opportunity Commission (EEOC)",
+        "publicationDate": "2026-12-29",
+        "category": "Defense",
+        "summary": "Congress created the Equal Employment Opportunity Commission (EEOC) to enforce the federal employment discrimination laws. The EEOC interprets federal law; receives, investigates, litigates, and resolves complaints; collects data; and provides technical assistance to employers and employees. Structure Created by Title VII of the Civil Rights Act of 1964 (Title VII), the EEOC is led by five commissioners nominated...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13383/IF13383.1.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
@@ -117,6 +252,15 @@
         "url": "https://www.heritage.org/markets-and-finance/commentary/social-media-acts-funhouse-mirror-gen-zs-warped-view-us-economy"
     },
     {
+        "id": "https://cms.hoover.org/plus/research/hoover-institution-2026-year-advancing-ideas-impact-and-influence",
+        "source": "Hoover Institution",
+        "title": "Hoover Institution 2026: A Year of Advancing Ideas, Impact, and Influence",
+        "publicationDate": "2026-12-29",
+        "category": "Other",
+        "summary": "As America marked 250 years of independence, the Hoover Institution reflected on the lessons of the nation’s past to understand its present challenges and secure a future of American leadership, security, and prosperity.",
+        "url": "https://cms.hoover.org/plus/research/hoover-institution-2026-year-advancing-ideas-impact-and-influence"
+    },
+    {
         "id": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
         "source": "NPR Politics",
         "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
@@ -180,42 +324,6 @@
         "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
     },
     {
-        "id": "https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/",
-        "source": "The Hill",
-        "title": "Talarico among 4 newcomers on Arms Services panel",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "{beacon} Defense &National Security Defense &National Security The Big Story Talarico among 4 newcomers on Arms Services panel Sen.-elect James Talarico (D-Texas) is among the four Democratic Party newcomers on the Senate Armed Services Committee (SASC). © AP Photo/Julia Demaree Nikhinson Senate Majority Leader Chuck Schumer (D-N.Y.) announced on Tuesday that Talarico, along with...",
-        "url": "https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/"
-    },
-    {
-        "id": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/",
-        "source": "The Hill",
-        "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
-        "publicationDate": "2026-12-29",
-        "category": "In The Know",
-        "summary": "Actor Rosario Dawson is urging lawmakers to pass a ban on paraquat, a commonly used herbicide linked to Parkinson’s disease, after President Trump ordered the Environmental Protection Agency (EPA) to expedite its review of the weed killer. “For decades, farmworkers have applied paraquat weed killers, following the safety instructions on the label. They wear protective...",
-        "url": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/",
-        "source": "The Hill",
-        "title": "Trump holds Shield of the Americas meeting: What to know",
-        "publicationDate": "2026-12-29",
-        "category": "Healthcare",
-        "summary": "President Trump is set to meet Tuesday evening with 14 leaders of the Shield of the Americas, the group established in March to counter drug trafficking and cartels. Also known as the Americas Counter Cartel Coalition, the group will meet at Trump’s Mar-a-Lago estate in Florida to “promote freedom, security, and prosperity” in the Western...",
-        "url": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/"
-    },
-    {
-        "id": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-        "source": "The Hill",
-        "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
-        "publicationDate": "2026-12-29",
-        "category": "Court Battles",
-        "summary": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First Amendment and Fifth Amendment rights. Judge J. Paul Oetken, in a written ruling, cited a 40-year-old federal appeals court decision about \"evils inherent in allowing government to create a monopoly...",
-        "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
-    },
-    {
         "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
         "source": "New York Times Politics",
         "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
@@ -232,15 +340,6 @@
         "category": "United States Politics and Government",
         "summary": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
         "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
-        "source": "New York Times Politics",
-        "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Cuba",
-        "summary": "The former diplomat, Manuel Rocha, was sentenced to 15 years in prison after pleading guilty in 2024. The Justice Department filed a civil denaturalization action against him in May.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/",
@@ -279,24 +378,6 @@
         "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/29/beloved-neighbor-went-missing-black-communitys-old-fears-resurfaced/",
-        "source": "Washington Post Politics",
-        "title": "In a small Alabama community, a missing man exposed voters’ deeper fears",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Shelby County, Alabama, helped reshape voting rights. One city is living with the consequences.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/29/beloved-neighbor-went-missing-black-communitys-old-fears-resurfaced/"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "publicationDate": "2026-12-29",
-        "category": "Foreign Policy",
-        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
         "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -304,87 +385,6 @@
         "category": "Other",
         "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
         "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "One dead and five injured after California Sikh temple shooting",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Foreign Policy",
-        "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
-        "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
-        "publicationDate": "2026-12-29",
-        "category": "Foreign Policy",
-        "summary": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
-        "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/0a780d37-a83b-442a-894d-78a8cbcc775c?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Death toll climbs as El Niño ravages South America",
-        "publicationDate": "2026-12-29",
-        "category": "Healthcare",
-        "summary": "State of emergency declared across several nations with health and economic concerns as dengue fever spikes in Peru",
-        "url": "https://www.ft.com/content/0a780d37-a83b-442a-894d-78a8cbcc775c?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US attack prompts Cuban clampdown on dissidents",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
-        "url": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Russia and China condemn US strikes on Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Foreign Policy",
-        "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
-        "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1"
-    },
-    {
-        "id": "R49541",
-        "source": "Congressional Research Service",
-        "title": "Department of Homeland Security Appropriations: Reconciliation Funding",
-        "publicationDate": "2026-12-28",
-        "category": "Economy",
-        "summary": "In 2003, the House and Senate appropriations committees reorganized to establish their Homeland Security subcommittees. Those subcommittees worked to develop the only regular (annual) appropriations bill that was for an entire department and only that department. Since then, the Department of Homeland Security (DHS) has derived its funding primarily through discretionary appropriations provided in both annual and...",
-        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49541/R49541.1.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/the-lesson-xi-and-china-will-learn-from-the-u-s-strike-on-cuba",
@@ -475,6 +475,24 @@
         "category": "Defense",
         "summary": "The Narrow Path to an AI Safety Deal jmitrovich@hud… Thu, 12/24/2026 - 11:47 SVG Commentary Dec 24, 2026 RealClearPolitics The Narrow Path to an AI Safety Deal Adam O’Neal Senior Fellow (Nonresident) Adam O’Neal Commentary Caption Dario Amodei takes questions alongside Mark Zuckerberg and President Donald Trump outside the White House’s West Wing on September 29, 2026, in Washington, DC. (Getty Images) Toggle Table...",
         "url": "https://www.hudson.org/technology/narrow-path-ai-safety-deal"
+    },
+    {
+        "id": "IF10165",
+        "source": "Congressional Research Service",
+        "title": "South Korea: Background and U.S. Relations",
+        "publicationDate": "2026-12-23",
+        "category": "Defense",
+        "summary": "Overview South Korea (officially the Republic of Korea, or ROK) is one of the United States’ most important strategic and economic partners in Asia. The 1953 U.S.-ROK Mutual Defense Treaty commits the United States and South Korea to defend each other against armed attack, particularly from North Korea (officially the Democratic People’s Republic of Korea, or DPRK). Approximately 28,500 U.S. troops are stationed in...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10165/IF10165.69.pdf"
+    },
+    {
+        "id": "IF11937",
+        "source": "Congressional Research Service",
+        "title": "Commemorative Works Act: Siting Memorials in the District of Columbia",
+        "publicationDate": "2026-12-23",
+        "category": "Other",
+        "summary": "In 1986, Congress enacted the Commemorative Works Act (CWA) to guide the authorization, design, and placement of memorials in Washington, DC, on property administered by the National Park Service (NPS) or the General Services Administration (GSA). As amended, the CWA (40 U.S.C. §§8901-8909) requires congressional authorization for a memorial on federal land in the District of Columbia and its environs, but also...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF11937/IF11937.8.pdf"
     },
     {
         "id": "https://www.aei.org/economics/two-new-reports-both-containing-bad-news/",
@@ -639,15 +657,6 @@
         "url": "https://cms.hoover.org/research/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years"
     },
     {
-        "id": "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt",
-        "source": "Hoover Institution",
-        "title": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
-        "publicationDate": "2026-12-20",
-        "category": "Other",
-        "summary": "Marc Novicoff traces how the Party for Socialism and Liberation, a small American Marxist-Leninist organization sympathetic to Beijing, helps local campaigns block data centers. In Maryland’s Prince George’s County, organizers helped residents press for restrictions that halted a proposed development. Many opponents cite electricity costs, noise, pollution and water use, but slowing American AI infrastructure also...",
-        "url": "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt"
-    },
-    {
         "id": "https://www.rand.org/pubs/research_reports/RRA4360-6.html",
         "source": "RAND Corporation",
         "title": "Firearm Ownership Among Population Subgroups, 1980–2024",
@@ -709,14 +718,5 @@
         "category": "Other",
         "summary": "Description not available from the source feed.",
         "url": "https://www.cer.eu/php-mailing-issue"
-    },
-    {
-        "id": "IN12258",
-        "source": "Congressional Research Service",
-        "title": "Employment Eligibility for Migrants Released from DHS Custody at the Southwest Border",
-        "publicationDate": "2023-09-27",
-        "category": "Other",
-        "summary": "In the past three years, the United States has experienced record-high levels of migration across the U.S.-Mexico border. Generally, migrants who lack authorization to enter the country and present themselves at a port of entry (POE) or who enter the United States between POEs are processed for removal by the Department of Homeland Security’s (DHS’s) Customs and Border Protection (CBP). Migrants not processed for...",
-        "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12258/IN12258.2.pdf"
     }
 ]
