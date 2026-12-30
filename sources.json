@@ -1,75 +1,192 @@
 [
     {
-        "id": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
-        "source": "The Hill",
-        "title": "Elizabeth Holmes's new legal team has past ties to Trump",
-        "publicationDate": "2026-12-30",
-        "category": "Technology",
-        "summary": "Disgraced Theranos founder Elizabeth Holmes recently replaced her longtime legal team with a new law firm that has ties to President Trump, according to court filings. “Given the Government’s misconduct, as alleged in our motion, the Court should vacate Elizabeth Holmes’s conviction or, at a minimum, hold an evidentiary hearing,” Marc Kasowitz, partner at Kasowitz...",
-        "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
-        "source": "The Hill",
-        "title": "Haley criticizes President Trump for military strikes against Cuba",
-        "publicationDate": "2026-12-30",
-        "category": "Defense",
-        "summary": "Former United Nations Ambassador Nikki Haley criticized President Trump for recent U.S. military strikes on a facility believed to belong to the Cuban armed forces in a social media post Tuesday. “Right now we need to focus on what makes our party strong — limited government, transparency, and a robust national defense that puts Americans’...",
-        "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
-    },
-    {
-        "id": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
-        "source": "The Hill",
-        "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
-        "publicationDate": "2026-12-30",
-        "category": "Technology",
-        "summary": "No one owns the nighttime sky, but Elon Musk acts as though he does.",
-        "url": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
-        "source": "The Hill",
-        "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
-        "publicationDate": "2026-12-30",
-        "category": "Administration",
-        "summary": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with the Cuban government. “I think I can say that he's having extremely good talks. We want to see a free Cuba, and I think it's going to happen,” Trump said at the meeting of the Shield of the Americas...",
-        "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
-    },
-    {
-        "id": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
-        "source": "The Hill",
-        "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
-        "publicationDate": "2026-12-30",
-        "category": "Technology",
-        "summary": "Meta’s chief AI officer reportedly suggested at a private retreat over the summer that evolving technologies would replace humans in the workforce in the coming years. “We will all recognize that obviously the AI is going to be better at making money than us,” Meta executive Alexandr Wang said during a retreat for Silicon Valley...",
-        "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-        "source": "New York Times Politics",
-        "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+        "id": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis",
+        "source": "Council on Foreign Relations",
+        "title": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
         "publicationDate": "2026-12-30",
         "category": "Foreign Policy",
-        "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
+        "summary": "Renewed fighting between the Iran-backed Houthis and the internationally recognized Yemeni government threatens to deepen one of the world’s worst humanitarian crises, putting millions at greater risk of famine, displacement, and prolonged instability.",
+        "url": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
-        "source": "New York Times Politics",
-        "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+        "id": "https://www.heritage.org/markets-and-finance/commentary/2027-give-your-children-stake-america",
+        "source": "Heritage Foundation",
+        "title": "In 2027, Give Your Children a Stake in America",
+        "publicationDate": "2026-12-30",
+        "category": "Economy",
+        "summary": "For years, my older children—now teenagers—dutifully deposited birthday money, holiday gifts, and occasional contributions from their mother and me into interest-bearing savings accounts at my bank. These so-called “e-accounts,” marketed as offering higher yields than conventional savings accounts, promised the modest rewards of thrift and patience. Yet the interest they generated was scarcely detectable, arriving...",
+        "url": "https://www.heritage.org/markets-and-finance/commentary/2027-give-your-children-stake-america"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+        "source": "NPR Politics",
+        "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+        "source": "NPR Politics",
+        "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
         "publicationDate": "2026-12-30",
         "category": "Defense",
-        "summary": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+        "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+        "id": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+        "source": "NPR Politics",
+        "title": "Five moments that defined the U.S.-Cuba relationship",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+        "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+        "source": "NPR Politics",
+        "title": "How the social safety net has shrunk under Trump",
+        "publicationDate": "2026-12-30",
+        "category": "Healthcare",
+        "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+    },
+    {
+        "id": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+        "source": "NPR Politics",
+        "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
+        "source": "PBS NewsHour Politics",
+        "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+        "publicationDate": "2026-12-30",
+        "category": "black wall street",
+        "summary": "The Republican president earlier this week signed into law the Historic Greenwood District-Black Wall Street National Monument Establishment Act, which authorizes the park service to preserve and protect the Tulsa, Oklahoma, district for generations to come.",
+        "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument"
+    },
+    {
+        "id": "https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/",
+        "source": "The Hill",
+        "title": "Panama's president corrects Trump to his face on canal history",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "Panamanian President José Raúl Mulino corrected President Trump’s claim that Panama bought control of the nation’s canal for $1 during a Tuesday dinner at Mar-a-Lago hosted for leaders from 14 Latin American and Caribbean nations. “I have to say [Panama] made perhaps the greatest real estate deal in history. They bought the Panama Canal for $1,”...",
+        "url": "https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/"
+    },
+    {
+        "id": "https://thehill.com/homenews/state-watch/6307990-frontier-flight-evacuated-laguardia-airport-new-york-bogus-bomb-threat/",
+        "source": "The Hill",
+        "title": "Frontier flight evacuated for bogus bomb threat",
+        "publicationDate": "2026-12-30",
+        "category": "State Watch",
+        "summary": "Port Authority police called the threat \"noncredible\" but searched the plane upon landing.",
+        "url": "https://thehill.com/homenews/state-watch/6307990-frontier-flight-evacuated-laguardia-airport-new-york-bogus-bomb-threat/"
+    },
+    {
+        "id": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/",
+        "source": "The Hill",
+        "title": "Cuba strikes spark debate over Trump’s war power authority: Join the live discussion",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "The U.S. military strikes in Cuba this week are raising fresh legal questions about international law and whether President Trump was authorized to order the strikes without permission from Congress. Join The Hill's legal affairs reporter Sophie Brams and White House reporter Mallory Wilson as they break down the administration's justification for the strikes and Democrats'...",
+        "url": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/"
+    },
+    {
+        "id": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/",
+        "source": "The Hill",
+        "title": "Trump says he has 'strong feeling' Putin wants to end Ukraine war",
+        "publicationDate": "2026-12-30",
+        "category": "Foreign Policy",
+        "summary": "President Trump said early Wednesday that he has a “strong feeling” Russian President Vladimir Putin wants to end the nearly five-year-long war with Ukraine. “I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine,\" Trump wrote on Truth Social. \"He has just released 1,000 prisoners, and will additionally be doing a...",
+        "url": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+        "source": "The Hill",
+        "title": "Live updates: Trump pushes for 'free Cuba'; DSA condemns attack but cites Cuba as anti-capitalist 'example'",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "President Trump said Tuesday night that Secretary of State Marco Rubio is engaged in positive talks with officials in Cuba, less than 48 hours after the U.S. military struck a military facility and shipyard in Havana. The president spoke about his decision to launch strikes against Cuba during a meeting of the Shield of the...",
+        "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
         "source": "New York Times Politics",
-        "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+        "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+        "source": "New York Times Politics",
+        "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+        "publicationDate": "2026-12-30",
+        "category": "Courts and the Judiciary",
+        "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+        "source": "New York Times Politics",
+        "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+        "publicationDate": "2026-12-30",
+        "category": "US-Cuba Conflict (2026- )",
+        "summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+        "source": "New York Times Politics",
+        "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+        "publicationDate": "2026-12-30",
+        "category": "Nvidia Security Controversy",
+        "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+        "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+        "source": "New York Times Politics",
+        "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
         "publicationDate": "2026-12-30",
         "category": "United States Politics and Government",
-        "summary": "The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html"
+        "summary": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/30/judge-rules-against-truth-social-selling-early-access-trump-posts/",
+        "source": "Washington Post Politics",
+        "title": "Paid early access to Trump’s posts may violate Constitution, judge rules",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "The federal judge held off on an injunction but said giving paying customers quick access to the president’s Truth Social posts probably violates the First Amendment.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/30/judge-rules-against-truth-social-selling-early-access-trump-posts/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/",
+        "source": "Washington Post Politics",
+        "title": "Judge to rule soon on effort to speed up Trump construction projects",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "U.S. District Judge Ana C. Reyes is considering whether the National Capital Planning Commission can hold a special meeting Thursday, before Democrats take control of Congress.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/",
+        "source": "Washington Post Politics",
+        "title": "Trump officials race to advance his plan for Lincoln Memorial promenade",
+        "publicationDate": "2026-12-30",
+        "category": "Other",
+        "summary": "The administration is set to present the transformative plaza for review Thursday. Some critics say they’re alarmed by the rush and puzzled by the design.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/",
@@ -81,85 +198,94 @@
         "url": "https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "publicationDate": "2026-12-30",
+        "category": "Defense",
+        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "publicationDate": "2026-12-30",
         "category": "Foreign Policy",
-        "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Cuba backlash puts distance between US and European allies",
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
         "publicationDate": "2026-12-30",
         "category": "Other",
-        "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
         "publicationDate": "2026-12-30",
-        "category": "Technology",
-        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        "category": "Other",
+        "summary": "The latest attacks have drawn condemnation from countries around the world.",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+        "id": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Iran accuses Israel of assassinating scientist",
         "publicationDate": "2026-12-30",
         "category": "Foreign Policy",
-        "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-        "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+        "summary": "Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April",
+        "url": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
         "source": "Financial Times World",
-        "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+        "title": "US strikes won’t deliver a brighter future for Cuba",
         "publicationDate": "2026-12-30",
         "category": "Other",
-        "summary": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba",
-        "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
+        "summary": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+        "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde"
     },
     {
-        "id": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "FirstFT: US in ‘extremely good talks’ with Cuba, Trump says",
+        "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
         "publicationDate": "2026-12-30",
         "category": "Foreign Policy",
-        "summary": "Also in today’s newsletter: banner year for hedge funds and Europe’s attempts at Russia dialogue",
-        "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
+        "summary": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+        "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Five simple ways to reset your finances in 2027",
+        "title": "China advanced options to assault Taiwan, says Pentagon",
         "publicationDate": "2026-12-30",
-        "category": "Economy",
-        "summary": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
-        "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1"
+        "category": "Defense",
+        "summary": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
+        "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
         "source": "Financial Times World",
-        "title": "What drives Cuba’s economy?",
+        "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
         "publicationDate": "2026-12-30",
-        "category": "Economy",
-        "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
-        "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1"
+        "category": "Foreign Policy",
+        "summary": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+        "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e"
     },
     {
-        "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Rubio and the political perils of Trump’s Cuba offensive",
-        "publicationDate": "2026-12-30",
+        "id": "R49543",
+        "source": "Congressional Research Service",
+        "title": "Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence",
+        "publicationDate": "2026-12-29",
         "category": "Other",
-        "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
-        "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1"
+        "summary": "The Temporary Assistance for Needy Families (TANF) block grant helps states fund cash assistance programs and other services for needy families with children. It imposes work requirements, time limits, and other requirements on assistance receipt. One group that faces challenges meeting TANF requirements is victims of domestic violence. This report discusses these challenges and considerations policymakers may make...",
+        "url": "https://www.congress.gov/crs_external_products/R/PDF/R49543/R49543.2.pdf"
     },
     {
         "id": "IN12772",
@@ -171,6 +297,15 @@
         "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12772/IN12772.1.pdf"
     },
     {
+        "id": "IF13382",
+        "source": "Congressional Research Service",
+        "title": "U.S.-Iran Conflict: Regional Developments and Issues for Congress",
+        "publicationDate": "2026-12-29",
+        "category": "Defense",
+        "summary": "U.S. and Israeli strikes on Iran, beginning on February 28, 2026, sparked a wide-reaching regional conflict with security and economic implications for the United States, U.S. partners in the Middle East, and others around the world. The conflict is prompting the United States, Israel, and the Arab Gulf states to reevaluate their relationships and security needs. Since the 1970s, the United States has played an...",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13382/IF13382.2.pdf"
+    },
+    {
         "id": "R49489",
         "source": "Congressional Research Service",
         "title": "Puerto Rico Electric Power Authority (PREPA): History and Finances",
@@ -178,15 +313,6 @@
         "category": "Economy",
         "summary": "The finances and operations of the Puerto Rico Electric Power Authority (PREPA)—a public power utility owned by the Commonwealth of Puerto Rico—have attracted serious concern for many years. High electricity prices and the unreliability of the electricity grid resulting from underinvestment in and poor maintenance of the island’s generation, transmission, and distribution infrastructure have hindered the island’s...",
         "url": "https://www.congress.gov/crs_external_products/R/PDF/R49489/R49489.7.pdf"
-    },
-    {
-        "id": "IF13383",
-        "source": "Congressional Research Service",
-        "title": "Introduction to the Equal Employment Opportunity Commission (EEOC)",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "Congress created the Equal Employment Opportunity Commission (EEOC) to enforce the federal employment discrimination laws. The EEOC interprets federal law; receives, investigates, litigates, and resolves complaints; collects data; and provides technical assistance to employers and employees. Structure Created by Title VII of the Civil Rights Act of 1964 (Title VII), the EEOC is led by five commissioners nominated...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13383/IF13383.1.pdf"
     },
     {
         "id": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
@@ -243,15 +369,6 @@
         "url": "https://www.heritage.org/welfare/commentary/last-minute-farm-bill-deal-protects-snaps-10-billion-error-problem"
     },
     {
-        "id": "https://www.heritage.org/markets-and-finance/commentary/social-media-acts-funhouse-mirror-gen-zs-warped-view-us-economy",
-        "source": "Heritage Foundation",
-        "title": "Social Media Acts Like a Funhouse Mirror for Gen Z’s Warped View of U.S. Economy",
-        "publicationDate": "2026-12-29",
-        "category": "Economy",
-        "summary": "Gen Z has grown up amid a strange economic contradiction. It has access to conveniences that would have seemed extraordinary a generation ago: instant deliveries, endless entertainment, information at its fingertips and a front-row seat to everyone else’s lives on social media. Yet, many young Americans look to the economy and conclude that capitalism is failing. Inflation leaves necessities like gas, groceries and...",
-        "url": "https://www.heritage.org/markets-and-finance/commentary/social-media-acts-funhouse-mirror-gen-zs-warped-view-us-economy"
-    },
-    {
         "id": "https://cms.hoover.org/plus/research/hoover-institution-2026-year-advancing-ideas-impact-and-influence",
         "source": "Hoover Institution",
         "title": "Hoover Institution 2026: A Year of Advancing Ideas, Impact, and Influence",
@@ -259,51 +376,6 @@
         "category": "Other",
         "summary": "As America marked 250 years of independence, the Hoover Institution reflected on the lessons of the nation’s past to understand its present challenges and secure a future of American leadership, security, and prosperity.",
         "url": "https://cms.hoover.org/plus/research/hoover-institution-2026-year-advancing-ideas-impact-and-influence"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
-        "source": "NPR Politics",
-        "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-        "source": "NPR Politics",
-        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba",
-        "source": "NPR Politics",
-        "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-        "source": "NPR Politics",
-        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-        "source": "NPR Politics",
-        "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
     },
     {
         "id": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador",
@@ -324,24 +396,6 @@
         "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-        "source": "New York Times Politics",
-        "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
-        "source": "New York Times Politics",
-        "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
-        "publicationDate": "2026-12-29",
-        "category": "United States Politics and Government",
-        "summary": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
-        "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
-    },
-    {
         "id": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/",
         "source": "Washington Post Politics",
         "title": "Trump signs law requiring more transparency in health care prices",
@@ -349,33 +403,6 @@
         "category": "Healthcare",
         "summary": "The Health Care Extenders and Improvement Act also continues funding for numerous Medicare, Medicaid and public health programs through 2027.",
         "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/",
-        "source": "Washington Post Politics",
-        "title": "Sanders invites Big Tech CEOs to testify over AI concerns",
-        "publicationDate": "2026-12-29",
-        "category": "Healthcare",
-        "summary": "The incoming chair of the Senate Health, Education, Labor and Pensions Committee, has invited several tech executives to publicly testify regarding AI development.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/2026/12/29/democrat-plans-probe-trumps-red-cross-deal-head-senate-committee/",
-        "source": "Washington Post Politics",
-        "title": "Democrat plans to probe Trump’s Red Cross deal as head of Senate committee",
-        "publicationDate": "2026-12-29",
-        "category": "Other",
-        "summary": "Sen. Jeff Merkley, the incoming chair of the Environment and Public Works Committee, asked the administration to preserve records related to the pending sale.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/29/democrat-plans-probe-trumps-red-cross-deal-head-senate-committee/"
-    },
-    {
-        "id": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/",
-        "source": "Washington Post Politics",
-        "title": "We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "Most say Congress should limit the president’s ability to launch military strikes.",
-        "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
@@ -396,42 +423,6 @@
         "url": "https://www.cfr.org/articles/the-lesson-xi-and-china-will-learn-from-the-u-s-strike-on-cuba"
     },
     {
-        "id": "https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba",
-        "source": "Council on Foreign Relations",
-        "title": "What to Make of the U.S. Strike on Cuba",
-        "publicationDate": "2026-12-28",
-        "category": "Article",
-        "summary": "CFR’s Will Freeman assesses the aims behind the U.S. strike, why Cuba is unlikely to retaliate militarily, and what could come next for the island.",
-        "url": "https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba"
-    },
-    {
-        "id": "https://www.aei.org/foreign-and-defense-policy/the-most-ridiculous-parts-of-the-presidents-export-control-post/",
-        "source": "American Enterprise Institute",
-        "title": "The Most Ridiculous Parts of the President’s Export Control Post",
-        "publicationDate": "2026-12-28",
-        "category": "Defense",
-        "summary": "In 2020, President Trump ran from confronting China over COVID, and he’s run ever since. On Sunday, he expressed fear and regret for nearly the only stand-up thing the US has done on China during this term. The post The Most Ridiculous Parts of the President’s Export Control Post appeared first on American Enterprise Institute - AEI .",
-        "url": "https://www.aei.org/foreign-and-defense-policy/the-most-ridiculous-parts-of-the-presidents-export-control-post/"
-    },
-    {
-        "id": "https://www.aei.org/social-cultural-and-constitutional-studies/an-operatic-odyssey-in-washington/",
-        "source": "American Enterprise Institute",
-        "title": "An Operatic Odyssey in Washington",
-        "publicationDate": "2026-12-28",
-        "category": "Social",
-        "summary": "This production of Odyssey was our daughter’s first live opera. It was a success. I would go again, even without her. The post An Operatic Odyssey in Washington appeared first on American Enterprise Institute - AEI .",
-        "url": "https://www.aei.org/social-cultural-and-constitutional-studies/an-operatic-odyssey-in-washington/"
-    },
-    {
-        "id": "https://www.aei.org/domestic-policy/i-defended-waiting-in-line-then-i-went-shopping/",
-        "source": "American Enterprise Institute",
-        "title": "I Defended Waiting in Line. Then I Went Shopping.",
-        "publicationDate": "2026-12-28",
-        "category": "Defense",
-        "summary": "A little over a year ago, I wrote a spirited defense of the many New Yorkers I regularly see who wait hours in line. Just the other day, I had the chance to stand in line for hours and decided it wasn’t for me. The post I Defended Waiting in Line. Then I Went Shopping. appeared first on American Enterprise Institute - AEI .",
-        "url": "https://www.aei.org/domestic-policy/i-defended-waiting-in-line-then-i-went-shopping/"
-    },
-    {
         "id": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
         "source": "PBS NewsHour Politics",
         "title": "Meet the new class of military veterans bringing their experience to Congress",
@@ -448,15 +439,6 @@
         "category": "Foreign Policy",
         "summary": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join William Brangham to discuss the latest political news, including President Trump's strikes on Cuba, Trump's focus on foreign affairs as voters are worried about domestic issues and Democrats preparing to take control of Congress.",
         "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
-        "source": "PBS NewsHour Politics",
-        "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
-        "publicationDate": "2026-12-28",
-        "category": "cuba",
-        "summary": "Trump sought to justify the strikes, claiming at a press conference that Cuba had drones that could reach the United States \"in a matter of minutes\" and posed a \"direct threat\" to the U.S. homeland. He did not provide evidence.",
-        "url": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate"
     },
     {
         "id": "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash/",
@@ -484,33 +466,6 @@
         "category": "Defense",
         "summary": "Overview South Korea (officially the Republic of Korea, or ROK) is one of the United States’ most important strategic and economic partners in Asia. The 1953 U.S.-ROK Mutual Defense Treaty commits the United States and South Korea to defend each other against armed attack, particularly from North Korea (officially the Democratic People’s Republic of Korea, or DPRK). Approximately 28,500 U.S. troops are stationed in...",
         "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10165/IF10165.69.pdf"
-    },
-    {
-        "id": "IF11937",
-        "source": "Congressional Research Service",
-        "title": "Commemorative Works Act: Siting Memorials in the District of Columbia",
-        "publicationDate": "2026-12-23",
-        "category": "Other",
-        "summary": "In 1986, Congress enacted the Commemorative Works Act (CWA) to guide the authorization, design, and placement of memorials in Washington, DC, on property administered by the National Park Service (NPS) or the General Services Administration (GSA). As amended, the CWA (40 U.S.C. §§8901-8909) requires congressional authorization for a memorial on federal land in the District of Columbia and its environs, but also...",
-        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF11937/IF11937.8.pdf"
-    },
-    {
-        "id": "https://www.aei.org/economics/two-new-reports-both-containing-bad-news/",
-        "source": "American Enterprise Institute",
-        "title": "Two New Reports, Both Containing Bad News",
-        "publicationDate": "2026-12-23",
-        "category": "Economy",
-        "summary": "An official report from the Centers for Medicare and Medicaid Services (CMS) on trends in healthcare spending, shows that total healthcare spending increased 7.6 percent in 2025 to 18.5 percent of GDP, up from 18.1 percent in 2024. The second report—from the Penn Wharton Budget Model (PWBM), on Social Security financing—shows economic and demographic factors worsening the program’s fiscal outlook. The post Two New...",
-        "url": "https://www.aei.org/economics/two-new-reports-both-containing-bad-news/"
-    },
-    {
-        "id": "https://www.aei.org/foreign-and-defense-policy/congress-passes-export-controls-but-no-ndaa/",
-        "source": "American Enterprise Institute",
-        "title": "Congress Passes Export Controls but No NDAA",
-        "publicationDate": "2026-12-23",
-        "category": "Defense",
-        "summary": "Each year, we publish a list of the most important Asia-related provisions in the National Defense Authorization Act (NDAA). Earlier in the year, we compared the House and Senate NDAA drafts, both of which were full of important Asia-related legislation. The post Congress Passes Export Controls but No NDAA appeared first on American Enterprise Institute - AEI .",
-        "url": "https://www.aei.org/foreign-and-defense-policy/congress-passes-export-controls-but-no-ndaa/"
     },
     {
         "id": "https://www.hudson.org/national-security-defense/united-states-china-race-strategic-renewal",
