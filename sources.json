@@ -1,48 +1,111 @@
 [
     {
-        "id": "https://thehill.com/business/6308933-grocery-prices-could-increase-2027-usda-outlook/",
-        "source": "The Hill",
-        "title": "Which groceries could cost more in 2027: USDA",
+        "id": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
+        "source": "RAND Corporation",
+        "title": "Challenges When Collaborating with China on Super Intelligence Research",
         "publicationDate": "2026-12-31",
-        "category": "Business",
-        "summary": "Beef and fresh vegetable prices are expected to keep climbing next year, but eggs could get cheaper.",
-        "url": "https://thehill.com/business/6308933-grocery-prices-could-increase-2027-usda-outlook/"
+        "category": "Defense",
+        "summary": "In this report, the authors present the risks that may emerge when participating in super intelligence research with research institutions based in China.",
+        "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html"
     },
     {
-        "id": "https://thehill.com/policy/transportation/6308934-tsa-precheck-digital-id-touchless-app/",
-        "source": "The Hill",
-        "title": "TSA launches digital ID for PreCheck, eases Touchless ID access",
+        "id": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+        "source": "NPR Politics",
+        "title": "2026 was the year that AI became impossible to ignore",
         "publicationDate": "2026-12-31",
-        "category": "Transportation",
-        "summary": "The TSA says its new digital ID for PreCheck members only takes a few minutes to set up and is active for one year.",
-        "url": "https://thehill.com/policy/transportation/6308934-tsa-precheck-digital-id-touchless-app/"
+        "category": "Other",
+        "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
     },
     {
-        "id": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/",
+        "id": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+        "source": "PBS NewsHour Politics",
+        "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+        "publicationDate": "2026-12-31",
+        "category": "Defense",
+        "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception.",
+        "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+        "source": "PBS NewsHour Politics",
+        "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+        "publicationDate": "2026-12-31",
+        "category": "auto industry",
+        "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
+        "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+        "source": "PBS NewsHour Politics",
+        "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
+        "publicationDate": "2026-12-31",
+        "category": "district of columbia",
+        "summary": "A key federal panel is preparing to push through approval for several of President Donald Trump's projects in the nation's capital after a federal judge on Wednesday allowed Thursday's meeting to proceed.",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/",
         "source": "The Hill",
-        "title": "The biggest political winners and losers of 2026",
+        "title": "Centcom announces nearly $475M in Iranian cryptocurrency seizures in 2026",
+        "publicationDate": "2026-12-31",
+        "category": "Defense",
+        "summary": "U.S. Central Command (Centcom) announced Thursday that it had seized nearly $475 million in digital currency assets linked to Iran in 2026. The frozen assets, Centcom said, would be distributed to American service members. “By seizing the regime's monetary assets, we are denying Iran resources for sponsoring terrorism and redirecting those funds to American heroes...",
+        "url": "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/",
+        "source": "The Hill",
+        "title": "Trump signed 175 bills into law this week. Here are 7 that matter",
+        "publicationDate": "2026-12-31",
+        "category": "Administration",
+        "summary": "President Trump capped off a productive end to the 119th Congress by signing 175 bills into law, many of them bipartisan, in the final days of 2026. The new laws include an extension of U.S. spy powers, bans on certain types of prediction market bets, an acceleration of arms sales to Taiwan and more, adding...",
+        "url": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+        "source": "The Hill",
+        "title": "Hassett calls Trump’s economic opinions 'interesting' after president labels Fed a US enemy",
         "publicationDate": "2026-12-31",
         "category": "Foreign Policy",
-        "summary": "This year was packed with political drama that is sure to spill over into the new year. War on Iran, a seismic midterm election, the seizure of a South American leader and domestic battles over everything from immigration to Washington renovations dominated the headlines. Here are the political winners and losers of the last 12...",
-        "url": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/"
+        "summary": "National Economic Council Director Kevin Hassett on Thursday characterized President Trump's economic opinions as \"interesting\" after the president accused the Federal Reserve of being a bigger enemy of the U.S. than Russia and China. \"I'm going to hold back what I say for the president about the Fed, but he's a person who knows a...",
+        "url": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/"
     },
     {
-        "id": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+        "id": "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/",
         "source": "The Hill",
-        "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
-        "publicationDate": "2026-12-31",
-        "category": "Economy",
-        "summary": "President Trump’s new 50 percent tariffs on Canadian cars and auto parts are set to go into effect on New Year’s Day, marking the latest chapter in a months-long trade war between the neighboring countries. The levies will apply to large and small cars and trucks, automotive trucks and steel. Trump announced the import taxes...",
-        "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
-    },
-    {
-        "id": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
-        "source": "The Hill",
-        "title": "States take on transgender rights, Big Tech and guns with new laws in 2027",
+        "title": "Oklahoma attorney general seeks unredacted Epstein files, cites at least 4 potential victims",
         "publicationDate": "2026-12-31",
         "category": "State Watch",
-        "summary": "The new year will usher in new laws, including some controversial measures approved in the midterms that are set to take effect as early as Jan. 1. Voters in four states this fall approved ballot measures that restrict transgender athletes’ participation in sports; though bans in two states are tied up in the courts, new...",
-        "url": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/"
+        "summary": "Oklahoma Attorney General Gentner Drummond (R) told CNN on Wednesday that at least four Oklahoma women were victims of crimes associated with the deceased convicted sex offender Jeffrey Epstein. “We've discovered at least four Oklahoma women who were trafficked, sexually abused or murdered, related in some form or fashion to Epstein and his affiliates,” Drummond...",
+        "url": "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+        "source": "The Hill",
+        "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+        "publicationDate": "2026-12-31",
+        "category": "Defense",
+        "summary": "Conservative commentator Tucker Carlson bashed Defense Secretary Pete Hegseth over new reports indicating President Trump is weighing a renewed round of military strikes against Iran. “The United States is once again on the brink of carrying out another wave of attacks on Iran,” Carlson wrote in a lengthy Wednesday afternoon post on the social platform...",
+        "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
+        "source": "New York Times Politics",
+        "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
+        "publicationDate": "2026-12-31",
+        "category": "United States Politics and Government",
+        "summary": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
+        "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+        "source": "New York Times Politics",
+        "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+        "publicationDate": "2026-12-31",
+        "category": "National Capital Planning Commission",
+        "summary": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
+        "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
     },
     {
         "id": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
@@ -63,94 +126,85 @@
         "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
     },
     {
-        "id": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+        "id": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
         "source": "New York Times Politics",
-        "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+        "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
         "publicationDate": "2026-12-31",
-        "category": "Foreign Policy",
-        "summary": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
-        "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-        "source": "New York Times Politics",
-        "title": "Trump Weighs New Round of Major Strikes Against Iran",
-        "publicationDate": "2026-12-31",
-        "category": "Defense",
-        "summary": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
-        "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
-    },
-    {
-        "id": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/",
-        "source": "Washington Post Politics",
-        "title": "A historic decline in crime continued in 2026. Trump wants credit.",
-        "publicationDate": "2026-12-31",
-        "category": "Other",
-        "summary": "Criminologists pointed to several reasons homicides have dropped over five years. The president’s policies got little mention.",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/"
+        "category": "Airlines and Airplanes",
+        "summary": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+        "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/",
         "source": "Washington Post Politics",
-        "title": "Trump’s allies holding New Year’s Eve session to rush president’s projects",
+        "title": "Trump’s allies hold New Year’s Eve session to rush president’s projects",
         "publicationDate": "2026-12-31",
         "category": "Other",
         "summary": "The White House aims to advance plans for East Potomac Park, the Eisenhower building, a Lincoln Memorial promenade and a Tidal Basin overhaul before Democrats can block them.",
         "url": "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/interactive/2026/12/31/24-black-lawmakers-power-unraveling-voting-rights-act/",
+        "id": "https://www.washingtonpost.com/politics/2026/12/31/rep-nancy-mace-overcharged-housing-reimbursement-program-ethics-review-finds/",
         "source": "Washington Post Politics",
-        "title": "24 Black lawmakers on the power — and unraveling — of the Voting Rights Act",
+        "title": "Rep. Nancy Mace overcharged housing reimbursement program, ethics review finds",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "Current and former Congress members describe how the landmark law helped elect them — and what could be lost as its protections disappear.",
-        "url": "https://www.washingtonpost.com/politics/interactive/2026/12/31/24-black-lawmakers-power-unraveling-voting-rights-act/"
+        "summary": "House Ethics Committee staff recommended that the South Carolina Republican repay more than $11,000.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/31/rep-nancy-mace-overcharged-housing-reimbursement-program-ethics-review-finds/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/31/strikes-havana-spotlight-trumps-long-alliance-with-florida-cubans/",
+        "id": "https://www.washingtonpost.com/politics/2026/12/31/state-department-fires-ali-motamedi-who-appeared-with-john-mcentee/",
         "source": "Washington Post Politics",
-        "title": "Strikes on Havana spotlight Trump’s long alliance with Florida Cubans",
+        "title": "State Department fires official who appeared with John McEntee",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "The president has long wooed conservative Cuban Americans and credits them with helping secure his 2016 win. Now they cheer his Cuba action — and may want more.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/31/strikes-havana-spotlight-trumps-long-alliance-with-florida-cubans/"
+        "summary": "The State Department fired a political appointee who appeared alongside former Trump White House official John McEntee at recent events.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/31/state-department-fires-ali-motamedi-who-appeared-with-john-mcentee/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/",
+        "id": "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/",
         "source": "Washington Post Politics",
-        "title": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
+        "title": "Tracking who Trump is appointing to fill key administration roles",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "Judge Ana C. Reyes will let the National Capital Planning Commission hold a special meeting Thursday, before Democrats take control of Congress.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/"
+        "summary": "Follow President Trump’s progress filling over 800 positions, among about 1,300 that require Senate confirmation, in this tracker from The Washington Post and the Partnership for Public Service.",
+        "url": "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2026/12/31/covid-wrecked-americas-mood-it-still-hasnt-recovered/",
+        "source": "Washington Post Politics",
+        "title": "Covid wrecked America’s mood. It still hasn’t recovered.",
+        "publicationDate": "2026-12-31",
+        "category": "Other",
+        "summary": "Plus: A rare poll of Cubans, and fewer Americans are following the news.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/31/covid-wrecked-americas-mood-it-still-hasnt-recovered/"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+        "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "publicationDate": "2026-12-31",
+        "category": "Foreign Policy",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
         "publicationDate": "2026-12-31",
         "category": "Foreign Policy",
-        "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "publicationDate": "2026-12-31",
-        "category": "Other",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
@@ -162,58 +216,58 @@
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-        "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Oil rises as Trump considers new strikes on Iran",
+        "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
         "publicationDate": "2026-12-31",
-        "category": "Defense",
-        "summary": "US president is weighing military strikes but has yet to make a final decision",
+        "category": "Foreign Policy",
+        "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
         "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Channel this dinosaur if you want to compete with China and the US",
-        "publicationDate": "2026-12-31",
-        "category": "Foreign Policy",
-        "summary": "The Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with",
-        "url": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Copper surges after Trump imposes new tariff",
+        "title": "Canada faces looming Trump tariff deadline",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "15% levy on refined metal to take effect in January",
-        "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+        "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+        "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+        "id": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+        "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
         "publicationDate": "2026-12-31",
         "category": "Technology",
-        "summary": "Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty",
-        "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf"
+        "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+        "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
+        "id": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
         "source": "Financial Times World",
-        "title": "Year in a word: hawkish",
+        "title": "My top 10 investing ‘duhs’ of 2026",
         "publicationDate": "2026-12-31",
         "category": "Other",
-        "summary": "2026 has seen a sharply higher interest rate outlook in the US and beyond",
-        "url": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866"
+        "summary": "Always obvious in retrospect, these universal notes to self are still good to remember",
+        "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c"
+    },
+    {
+        "id": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "What horses, rubber and engineers taught China about supply chains",
+        "publicationDate": "2026-12-31",
+        "category": "Foreign Policy",
+        "summary": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
+        "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1"
     },
     {
         "id": "R49545",
@@ -279,6 +333,15 @@
         "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
     },
     {
+        "id": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+        "source": "NPR Politics",
+        "title": "With few federal or state rules on kratom, counties make their own",
+        "publicationDate": "2026-12-30",
+        "category": "Healthcare",
+        "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own"
+    },
+    {
         "id": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
         "source": "NPR Politics",
         "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
@@ -297,24 +360,6 @@
         "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba"
     },
     {
-        "id": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-        "source": "NPR Politics",
-        "title": "Five moments that defined the U.S.-Cuba relationship",
-        "publicationDate": "2026-12-30",
-        "category": "Defense",
-        "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-        "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-        "source": "NPR Politics",
-        "title": "How the social safety net has shrunk under Trump",
-        "publicationDate": "2026-12-30",
-        "category": "Healthcare",
-        "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-        "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
-    },
-    {
         "id": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
         "source": "PBS NewsHour Politics",
         "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
@@ -331,42 +376,6 @@
         "category": "Defense",
         "summary": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more.",
         "url": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states",
-        "source": "PBS NewsHour Politics",
-        "title": "South Asians to take elected offices across the U.S. in the new year, a first in some states",
-        "publicationDate": "2026-12-30",
-        "category": "AAPI",
-        "summary": "After emerging victorious from a midterm reelection campaign, Michigan state Rep. Ranjeev Puri helped light two golden oil lamps to celebrate Diwali in the state's Capitol building. A crowd, largely clad in sparkling South Asian formalwear, clapped and cheered when Puri spoke at the event honoring the festival of lights celebrated by Hindus, Sikhs, Jains and Buddhists around the world.",
-        "url": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
-        "source": "PBS NewsHour Politics",
-        "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-        "publicationDate": "2026-12-30",
-        "category": "Massachusetts",
-        "summary": "Open government advocates have long pointed out that Massachusetts is the only state in the country where the governor's office, Legislature and judiciary are all largely exempt from public records requirements.",
-        "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
-        "source": "PBS NewsHour Politics",
-        "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
-        "publicationDate": "2026-12-30",
-        "category": "congress",
-        "summary": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers.",
-        "url": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do"
-    },
-    {
-        "id": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-        "source": "New York Times Politics",
-        "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-        "publicationDate": "2026-12-30",
-        "category": "Defense",
-        "summary": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
-        "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
     },
     {
         "id": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
@@ -601,15 +610,6 @@
         "category": "Economy",
         "summary": "Canada’s first comprehensive foreign policy plan in more than two decades calls for closer engagement with China as Ottawa seeks to reduce its dependence on any single trading partner. Foreign Minister Anita Anand outlined areas where the two governments could work together, including trade, finance and efforts to combat cross-border crime. The plan, called North Star, encourages closer ties between Canadians and...",
         "url": "https://cms.hoover.org/research/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years"
-    },
-    {
-        "id": "https://www.rand.org/pubs/research_reports/RRA4360-6.html",
-        "source": "RAND Corporation",
-        "title": "Firearm Ownership Among Population Subgroups, 1980–2024",
-        "publicationDate": "2026-12-17",
-        "category": "Other",
-        "summary": "Drawing on more than 1.28 million survey responses, researchers estimated firearm ownership for population subgroups in all 50 states from 1980 through 2024, creating the most comprehensive picture of self-reported firearm ownership available.",
-        "url": "https://www.rand.org/pubs/research_reports/RRA4360-6.html"
     },
     {
         "id": "https://www.cer.eu/media/unpacking-europe-what-should-europe-expect-2027",
