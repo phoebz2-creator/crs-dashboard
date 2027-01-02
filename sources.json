@@ -1,12 +1,75 @@
 [
     {
-        "id": "https://www.npr.org/2027/01/01/nx-s1-6037730-e1/veteran-reporter-wants-scotus-to-hear-case-on-protecting-confidential-sources",
-        "source": "NPR Politics",
-        "title": "Veteran reporter wants SCOTUS to hear case on protecting confidential sources",
-        "publicationDate": "2027-01-01",
-        "category": "Other",
-        "summary": "A longtime national security reporter is facing steep fines in a civil lawsuit for failing to disclose her source. She's asked the Supreme Court to weigh in.",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6037730-e1/veteran-reporter-wants-scotus-to-hear-case-on-protecting-confidential-sources"
+        "id": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+        "source": "The Hill",
+        "title": "Read: White House declassifies intelligence documents on Iran",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewed strikes his administration would declassify some intelligence regarding Iran, which he said would make it “clear to all...",
+        "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
+    },
+    {
+        "id": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
+        "source": "The Hill",
+        "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military operations against Iran. “I support this now, too, holding the Iranian...",
+        "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+        "source": "The Hill",
+        "title": "Live updates: Trump will address US strikes against Iran in morning briefing",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in...",
+        "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+        "source": "The Hill",
+        "title": "US military drops 'Mother of All Bombs' for first time against Iran",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.'s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said late Friday. This is the first time the U.S. has used the GBU-43 Massive Ordnance Air Blast (MOAB) bomb, which...",
+        "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
+    },
+    {
+        "id": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/",
+        "source": "The Hill",
+        "title": "Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, asymmetric” ways after the U.S. and Israel earlier in the evening resumed major combat operations against Tehran. “They've looked at all kinds of options for unconventional, asymmetric retaliation, and I'm very worried about what buttons they...",
+        "url": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/"
+    },
+    {
+        "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+        "source": "New York Times Politics",
+        "title": "Massive Strikes and an Unclear End Game",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+        "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+        "source": "New York Times Politics",
+        "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+        "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html"
+    },
+    {
+        "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+        "source": "New York Times Politics",
+        "title": "Trump Declassifies Sensitive Intelligence on Iran",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+        "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
     },
     {
         "id": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
@@ -45,85 +108,49 @@
         "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
     },
     {
-        "id": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+        "id": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
         "source": "PBS NewsHour Politics",
-        "title": "Where things stand as U.S.-Iran tensions rise again",
+        "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
         "publicationDate": "2027-01-01",
         "category": "Foreign Policy",
-        "summary": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran.",
-        "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again"
+        "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+        "id": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
         "source": "PBS NewsHour Politics",
-        "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-        "publicationDate": "2027-01-01",
-        "category": "Defense",
-        "summary": "WEST PALM BEACH, Florida (AP) — Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration. Facing global uproar over Trump's military strikes on Cuba, Waltz took the floor at a United Nations Security Council meeting to counterpunch critics and joust with Cuban officials. Later in television interviews, he echoed...",
-        "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
-        "source": "PBS NewsHour Politics",
-        "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-        "publicationDate": "2027-01-01",
-        "category": "Defense",
-        "summary": "A letter from the intelligence agencies, obtained by PBS News, builds on the Trump administration's efforts to justify Monday's strike in Havana, detailing intelligence indicating that Cuba was ramping up production of drones. They provided no evidence that Cuba was planning an imminent attack.",
-        "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
-    },
-    {
-        "id": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-        "source": "PBS NewsHour Politics",
-        "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-        "publicationDate": "2027-01-01",
-        "category": "Defense",
-        "summary": "United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. military action.",
-        "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
-    },
-    {
-        "id": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/",
-        "source": "The Hill",
-        "title": "Mamdani: Preliminary findings show NYC explosion was accidental",
-        "publicationDate": "2027-01-01",
-        "category": "State Watch",
-        "summary": "A truck explosion that injured eight people in Manhattan on Friday morning appears to have been accidental, according to preliminary findings shared by New York City Mayor Zohran Mamdani (D). In an afternoon social media post, Mamdani said the initial investigation determined the explosion was “likely caused by a propane tank in the truck.” “Our...",
-        "url": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/"
-    },
-    {
-        "id": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/",
-        "source": "The Hill",
-        "title": "Cuba says drones destroyed by US were 'purely defensive'",
-        "publicationDate": "2027-01-01",
-        "category": "Defense",
-        "summary": "A Cuban official said Friday the drones the U.S. military targeted in its attack on a Havana shipyard earlier this week were solely for defensive use. Lázaro Hernández Gómez, director of the Granma Military Industrial Enterprise complex, told reporters during a walkthrough of the site the technology was \"purely defensive. … It could not in...",
-        "url": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/"
-    },
-    {
-        "id": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/",
-        "source": "The Hill",
-        "title": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
-        "publicationDate": "2027-01-01",
-        "category": "Healthcare",
-        "summary": "Public health experts are advising some adults to get vaccinated against measles as cases climb across the country. While filling vaccination gaps in younger populations remains the central focus of immunization efforts, the Centers for Disease Control and Prevention (CDC) recommends that people born in or after 1957 who are unsure of their measles vaccination...",
-        "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/"
-    },
-    {
-        "id": "https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/",
-        "source": "The Hill",
-        "title": "Newsom opts California schools into federal program dividing Democrats",
-        "publicationDate": "2027-01-01",
-        "category": "Economy",
-        "summary": "Outgoing Gov. Gavin Newsom (D) opted California into the President Trump-backed federal tax-credit program providing educational scholarships — an initiative that has proved controversial among Democrats. In a letter to Treasury Secretary Scott Bessent on Thursday, Newsom said California would participate in the Federal Scholarship Tax Credit program, aimed at bolstering Trump's school choice agenda,...",
-        "url": "https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/"
-    },
-    {
-        "id": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
-        "source": "The Hill",
-        "title": "China threatens countermeasures after Trump signs car import ban",
+        "title": "Live updates: U.S., Israel launch new strikes against Iran",
         "publicationDate": "2027-01-01",
         "category": "Foreign Policy",
-        "summary": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principles of the World Trade Organization. China plans...",
-        "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
+        "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+        "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act",
+        "source": "PBS NewsHour Politics",
+        "title": "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
+        "publicationDate": "2027-01-01",
+        "category": "college sports",
+        "summary": "President Trump is expected to sign the Protect College Sports Act on Monday. It's a landmark piece of legislation giving the NCAA and schools antitrust protections so they can dictate how much money college players can earn and how often they can transfer schools. For perspective on the bill and what it means for college athletes, William Brangham spoke with LSU basketball player Jada Williams.",
+        "url": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+        "source": "PBS NewsHour Politics",
+        "title": "Congress gets generational makeover as new members take office",
+        "publicationDate": "2027-01-01",
+        "category": "congress",
+        "summary": "When the new Congress convenes this Sunday, it will put Democrats in charge of both chambers and also bring sweeping generational change. Lisa Desjardins reports on who's coming, who's leaving, and what it could mean for how Washington works.",
+        "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+        "source": "PBS NewsHour Politics",
+        "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+        "publicationDate": "2027-01-01",
+        "category": "Foreign Policy",
+        "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including the U.S. launching new attacks in Iran, the Trump administration's explanation for the strikes in Cuba and the presidential ambitions of Marco Rubio and JD Vance.",
+        "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran"
     },
     {
         "id": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
@@ -144,33 +171,6 @@
         "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html"
     },
     {
-        "id": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-        "source": "New York Times Politics",
-        "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-        "publicationDate": "2027-01-01",
-        "category": "United States Politics and Government",
-        "summary": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
-        "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-        "source": "New York Times Politics",
-        "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-        "publicationDate": "2027-01-01",
-        "category": "Avalanches",
-        "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-        "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
-    },
-    {
-        "id": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-        "source": "New York Times Politics",
-        "title": "How One Democrat Overcame Attacks on Transgender Issues",
-        "publicationDate": "2027-01-01",
-        "category": "Brown",
-        "summary": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
-        "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html"
-    },
-    {
         "id": "https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/",
         "source": "Washington Post Politics",
         "title": "Democrats have a strategy to make the most of investigating Trump",
@@ -180,15 +180,6 @@
         "url": "https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/",
-        "source": "Washington Post Politics",
-        "title": "How the new GOP minority leaders plan to navigate the Democratic majority",
-        "publicationDate": "2027-01-01",
-        "category": "Other",
-        "summary": "John Thune and Jim Jordan, the incoming Republican leaders in the Senate and House, are an odd couple with a shared goal.",
-        "url": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/"
-    },
-    {
         "id": "https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/",
         "source": "Washington Post Politics",
         "title": "House lawmakers aiming for child-friendly rule changes in next Congress",
@@ -196,6 +187,15 @@
         "category": "Other",
         "summary": "The incoming freshman class includes what is probably a record number of working mothers of young children.",
         "url": "https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/",
+        "source": "Washington Post Politics",
+        "title": "How the new GOP minority leaders plan to navigate the Democratic majority",
+        "publicationDate": "2027-01-01",
+        "category": "Other",
+        "summary": "John Thune and Jim Jordan, the incoming Republican leaders in the Senate and House, are an odd couple with a shared goal.",
+        "url": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/"
     },
     {
         "id": "https://www.washingtonpost.com/politics/2026/12/31/trump-lincoln-memorial-promenade-moves-forward-after-panel-vote/",
@@ -261,6 +261,24 @@
         "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
     },
     {
+        "id": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+        "source": "Financial Times World",
+        "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+        "publicationDate": "2027-01-01",
+        "category": "Foreign Policy",
+        "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+        "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+    },
+    {
+        "id": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Explosions rock Tehran and other Iranian cities",
+        "publicationDate": "2027-01-01",
+        "category": "Foreign Policy",
+        "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+        "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1"
+    },
+    {
         "id": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
         "source": "Financial Times World",
         "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
@@ -288,24 +306,6 @@
         "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Trump, Cuba and a recipe for global conflict",
-        "publicationDate": "2027-01-01",
-        "category": "Foreign Policy",
-        "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
-        "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Farage and Badenoch back away from predictions of 2027 election",
-        "publicationDate": "2027-01-01",
-        "category": "Other",
-        "summary": "Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters",
-        "url": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1"
-    },
-    {
         "id": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
         "source": "RAND Corporation",
         "title": "Challenges When Collaborating with China on Super Intelligence Research",
@@ -315,13 +315,13 @@
         "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html"
     },
     {
-        "id": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-        "source": "PBS NewsHour Politics",
-        "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+        "id": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+        "source": "NPR Politics",
+        "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
         "publicationDate": "2026-12-31",
-        "category": "Communism",
-        "summary": "President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist Party and that free speech experts say is a blatant violation of the First Amendment unlikely to withstand legal scrutiny.",
-        "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+        "category": "Other",
+        "summary": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
     },
     {
         "id": "R49545",
