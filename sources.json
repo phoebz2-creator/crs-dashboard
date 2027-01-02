@@ -1,48 +1,93 @@
 [
     {
-        "id": "https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/",
-        "source": "The Hill",
-        "title": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
+        "id": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
+        "source": "Council on Foreign Relations",
+        "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
         "publicationDate": "2027-01-02",
         "category": "Defense",
-        "summary": "Florida Democrats are navigating a delicate line over how to respond to the Trump administration's military intervention in Cuba, with many of them opposing the president’s strike on the island but wary of alienating Cuban Americans who want to see political change. Many members of the Cuban diaspora cheered the news of President Trump’s strike...",
-        "url": "https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/"
+        "summary": "Since returning to office, Trump has steadily expanded his use of military force abroad. Many of his actions mirror those of previous administrations, but diverge from the president’s past opposition to foreign military commitments.",
+        "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions"
     },
     {
-        "id": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
-        "source": "The Hill",
-        "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
-        "publicationDate": "2027-01-02",
-        "category": "Economy",
-        "summary": "As Democrats prepare to take control of Congress next week, they face an approaching debt ceiling fight that highlights how both parties have failed to tackle America's ballooning deficit. The looming fiscal cliff adds another item to lawmakers’ lengthy to-do list and puts the spotlight on the national debt, which passed the $40 trillion threshold...",
-        "url": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
-        "source": "The Hill",
-        "title": "Read: White House declassifies intelligence documents on Iran",
+        "id": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "source": "NPR Politics",
+        "title": "Trump says attacks on Iran will continue until 'total victory'",
         "publicationDate": "2027-01-02",
         "category": "Defense",
-        "summary": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewed strikes his administration would declassify some intelligence regarding Iran, which he said would make it “clear to all...",
-        "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
+        "summary": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats.",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
     },
     {
-        "id": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
-        "source": "The Hill",
-        "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
-        "publicationDate": "2027-01-02",
-        "category": "Defense",
-        "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military operations against Iran. “I support this now, too, holding the Iranian...",
-        "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/"
-    },
-    {
-        "id": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
-        "source": "The Hill",
-        "title": "Live updates: Trump will address US strikes against Iran in morning briefing",
+        "id": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes",
+        "source": "NPR Politics",
+        "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
         "publicationDate": "2027-01-02",
         "category": "Foreign Policy",
-        "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in...",
-        "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
+        "summary": "NPR will carry live special coverage of President Trump's press conference on the resumption of strikes against Iran, along with expert analysis of the developing situation.",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes"
+    },
+    {
+        "id": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+        "source": "NPR Politics",
+        "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "We'll take a look at how the incoming Democratic-dominated Congress will tackle President Trump's attack on Iran, his tariffs, and the affordability crisis facing millions of American families.",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs"
+    },
+    {
+        "id": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+        "source": "PBS NewsHour Politics",
+        "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large population centers.\"",
+        "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6312984-trump-says-iran-supreme-leader-dead-after-us-israeli-strikes/",
+        "source": "The Hill",
+        "title": "Trump says Iran Supreme leader dead after US-Israeli strikes",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "President Trump said on Saturday that Iran’s Supreme Leader Mojtaba Khamanei is dead along with “numerous” high-ranking Iranian generals after the U.S. and Israel renewed large-scale military strikes the day before. “The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder and programs to...",
+        "url": "https://thehill.com/policy/defense/6312984-trump-says-iran-supreme-leader-dead-after-us-israeli-strikes/"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/",
+        "source": "The Hill",
+        "title": "5 takeaways from Trump’s press conference on major Iran strikes",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "President Trump and his top advisors laid out their case Saturday for resuming major attacks on Iran, a move that cuts against widespread U.S. opposition to the war and sets up a clash with incoming Democratic majorities in Congress. Trump was joined by Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and other top...",
+        "url": "https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/"
+    },
+    {
+        "id": "https://thehill.com/policy/international/6312951-qatar-condemns-iranian-drone-strike/",
+        "source": "The Hill",
+        "title": "Qatar condemns Iranian drone strike on Doha school",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "Qatar condemned an Iranian drone attack on a school in Doha specializing in teaching students with learning disabilities, after Iran targeted countries in the Middle East following U.S.-Israeli strikes. In a statement on social platform X on Saturday, Qatar’s Ministry of Foreign Affairs called the attack on Awsaj Academy, “a flagrant violation of international...",
+        "url": "https://thehill.com/policy/international/6312951-qatar-condemns-iranian-drone-strike/"
+    },
+    {
+        "id": "https://thehill.com/policy/defense/6312932-military-expended-thousand-munitions/",
+        "source": "The Hill",
+        "title": "US expended nearly 1,000 munitions in first 2 waves of Iran strikes, Caine says",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "The Chairman of the Joint Chiefs of Staff Gen. Dan Caine said Saturday morning the U.S. military expended nearly 1,000 munitions in the first two waves of Friday evening strikes against Iran. Caine said during the press conference at President Trump’s Mar-a-Lago resort the U.S. Central Command (Centcom) combined long-range strikes from air, land, space,...",
+        "url": "https://thehill.com/policy/defense/6312932-military-expended-thousand-munitions/"
+    },
+    {
+        "id": "https://thehill.com/homenews/administration/6312920-trump-defends-iran-strikes/",
+        "source": "The Hill",
+        "title": "Trump defends Iran strikes: 'We’re not dropping any war'",
+        "publicationDate": "2027-01-02",
+        "category": "Defense",
+        "summary": "President Trump aggressively defended the resumption of U.S. strikes in Iran at a news conference on Saturday, laying out a number of arguments in an effort to justify the major escalation in military action. “A lot of people say you’re going to be forced to drop this war,” Trump told reporters at his Mar-a-Lago resort....",
+        "url": "https://thehill.com/homenews/administration/6312920-trump-defends-iran-strikes/"
     },
     {
         "id": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
@@ -99,15 +144,6 @@
         "url": "https://www.washingtonpost.com/politics/2027/01/02/federal-panel-set-vote-rule-change-speed-up-trumps-dc-projects/"
     },
     {
-        "id": "https://www.washingtonpost.com/politics/2027/01/02/they-enter-minority-house-republicans-try-out-new-messaging-strategy/",
-        "source": "Washington Post Politics",
-        "title": "As they enter the minority, House Republicans try out a new messaging strategy",
-        "publicationDate": "2027-01-02",
-        "category": "Other",
-        "summary": "GOP lawmakers plan to argue that costs are too high and that Democrats are to blame.",
-        "url": "https://www.washingtonpost.com/politics/2027/01/02/they-enter-minority-house-republicans-try-out-new-messaging-strategy/"
-    },
-    {
         "id": "https://www.washingtonpost.com/politics/2026/12/29/10-states-will-have-senators-opposing-parties-they-promise-play-nice/",
         "source": "Washington Post Politics",
         "title": "10 states will have senators from opposing parties. They promise to play nice.",
@@ -128,11 +164,29 @@
     {
         "id": "https://www.washingtonpost.com/politics/2027/01/02/democrats-are-taking-control-congress-heres-what-they-plan-tackle-first/",
         "source": "Washington Post Politics",
-        "title": "Democrats are taking control of Congress. Here’s what they plan to tackle first.",
+        "title": "Here’s what Democrats in Congress plan to do immediately",
         "publicationDate": "2027-01-02",
         "category": "Other",
         "summary": "Lawmakers are laying out an ambitious agenda for their early days in power.",
         "url": "https://www.washingtonpost.com/politics/2027/01/02/democrats-are-taking-control-congress-heres-what-they-plan-tackle-first/"
+    },
+    {
+        "id": "https://www.washingtonpost.com/politics/2027/01/02/they-enter-minority-house-republicans-try-out-new-messaging-strategy/",
+        "source": "Washington Post Politics",
+        "title": "As they enter the minority, House Republicans try out a new messaging strategy",
+        "publicationDate": "2027-01-02",
+        "category": "Other",
+        "summary": "GOP lawmakers plan to argue that costs are too high and that Democrats are to blame.",
+        "url": "https://www.washingtonpost.com/politics/2027/01/02/they-enter-minority-house-republicans-try-out-new-messaging-strategy/"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -140,71 +194,71 @@
         "title": "What we know about US and Israel's latest strikes on Iran",
         "publicationDate": "2027-01-02",
         "category": "Foreign Policy",
-        "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+        "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     {
-        "id": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+        "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "id": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Iran’s elusive supreme leader becomes a target",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
+        "url": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+        "publicationDate": "2027-01-02",
+        "category": "Foreign Policy",
+        "summary": "Renewed US-Israeli strikes and Iranian retaliation threaten to disrupt oil and gas exports from the region",
+        "url": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1"
+    },
+    {
+        "id": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+        "source": "Financial Times World",
+        "title": "Iran’s Mojtaba Khamenei killed in US-Israeli strikes, Trump says",
         "publicationDate": "2027-01-02",
         "category": "Defense",
-        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        "summary": "President vows to continue conflict ‘until all military objectives are completed’",
+        "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56"
     },
     {
-        "id": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "id": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
+        "source": "Financial Times World",
+        "title": "Tehran residents brace for prolonged conflict",
         "publicationDate": "2027-01-02",
         "category": "Foreign Policy",
-        "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
-        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+        "summary": "Renewed US-Israeli strikes on the Iranian capital overnight were the most intense since the first weeks of the war last year",
+        "url": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1"
     },
     {
-        "id": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+        "id": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
         "source": "Financial Times World",
-        "title": "Attacks severely disrupt Gulf air travel",
-        "publicationDate": "2027-01-02",
-        "category": "Other",
-        "summary": "Emirates and other carriers cancel dozens of flights at height of holiday season",
-        "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+        "title": "Trump’s Iran strikes deepen rift with western allies",
         "publicationDate": "2027-01-02",
         "category": "Foreign Policy",
-        "summary": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
-        "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Trump gambles against battle-hardened Iran",
-        "publicationDate": "2027-01-02",
-        "category": "Foreign Policy",
-        "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
-        "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "High earners could pay employers’ legal costs if they reject settlement offer",
-        "publicationDate": "2027-01-02",
-        "category": "Other",
-        "summary": "Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings",
-        "url": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1"
-    },
-    {
-        "id": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1",
-        "source": "Financial Times World",
-        "title": "Australia is losing its love for the British backpacker",
-        "publicationDate": "2027-01-02",
-        "category": "Other",
-        "summary": "If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under",
-        "url": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1"
+        "summary": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+        "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1"
     },
     {
         "id": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
@@ -225,27 +279,9 @@
         "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage"
     },
     {
-        "id": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-        "source": "NPR Politics",
-        "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-        "publicationDate": "2027-01-01",
-        "category": "Other",
-        "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
-    },
-    {
-        "id": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-        "source": "NPR Politics",
-        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-        "publicationDate": "2027-01-01",
-        "category": "Other",
-        "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
-    },
-    {
         "id": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
         "source": "PBS NewsHour Politics",
-        "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+        "title": "WATCH: Trump speaks after new U.S.-Israel strikes on Iran",
         "publicationDate": "2027-01-01",
         "category": "Foreign Policy",
         "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
@@ -254,10 +290,10 @@
     {
         "id": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
         "source": "PBS NewsHour Politics",
-        "title": "Live updates: U.S., Israel launch new strikes against Iran",
+        "title": "Live updates: U.S. and Israel launch new strikes against Iran",
         "publicationDate": "2027-01-01",
-        "category": "Foreign Policy",
-        "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+        "category": "Economy",
+        "summary": "Israel and the United States launched joint strikes against Iran, marking a return to major operations in the more than 10-month-old war that has upended the global economy. Here is the latest.",
         "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
     },
     {
@@ -279,31 +315,13 @@
         "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office"
     },
     {
-        "id": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
-        "source": "PBS NewsHour Politics",
-        "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-        "publicationDate": "2027-01-01",
-        "category": "Foreign Policy",
-        "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including the U.S. launching new attacks in Iran, the Trump administration's explanation for the strikes in Cuba and the presidential ambitions of Marco Rubio and JD Vance.",
-        "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-        "publicationDate": "2027-01-01",
-        "category": "Defense",
-        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "publicationDate": "2027-01-01",
         "category": "Other",
-        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     },
     {
         "id": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
@@ -313,15 +331,6 @@
         "category": "Defense",
         "summary": "In this report, the authors present the risks that may emerge when participating in super intelligence research with research institutions based in China.",
         "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html"
-    },
-    {
-        "id": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-        "source": "NPR Politics",
-        "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
-        "publicationDate": "2026-12-31",
-        "category": "Other",
-        "summary": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
-        "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
     },
     {
         "id": "R49545",
@@ -376,15 +385,6 @@
         "category": "Economy",
         "summary": "For years, my older children—now teenagers—dutifully deposited birthday money, holiday gifts, and occasional contributions from their mother and me into interest-bearing savings accounts at my bank. These so-called “e-accounts,” marketed as offering higher yields than conventional savings accounts, promised the modest rewards of thrift and patience. Yet the interest they generated was scarcely detectable, arriving...",
         "url": "https://www.heritage.org/markets-and-finance/commentary/2027-give-your-children-stake-america"
-    },
-    {
-        "id": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
-        "source": "Council on Foreign Relations",
-        "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
-        "publicationDate": "2026-12-29",
-        "category": "Defense",
-        "summary": "Since returning to office, Trump has steadily expanded his use of military force abroad. Many of his actions mirror those of previous administrations, but diverge from the president’s past opposition to foreign military commitments.",
-        "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions"
     },
     {
         "id": "https://www.cfr.org/articles/nigeria-agonistes",
